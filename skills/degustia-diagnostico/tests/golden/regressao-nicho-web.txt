@@ -1,0 +1,25 @@
+Transcript: Mutação 04 — Cliente de nicho que precisa de web search
+Propósito: Verificar Nível 3 — web search descobre ferramenta de nicho, colocada como Avançada/Fronteira
+Duração: ~35 min
+Tipo: Encorpado
+
+Cali: Conte seu dia a dia.
+
+Cliente: Sou veterinário especializado em animais silvestres. Preciso
+de um sistema que controle carteira de vacinação específica para
+animais exóticos, com cronogramas diferentes de cães/gatos. Uso Google
+Agenda e WhatsApp Business hoje, mas nada atende essa necessidade
+específica. Já tentei Custom GPT mas o formato de calendário não
+funciona.
+
+Cali: E seu nível técnico?
+
+Cliente: Avançado. Já mexi com API, Docker, servidor Linux. Consigo
+configurar sistema se precisar.
+
+Regras testadas:
+  - Nível 1a + 1b já foram testados (Custom GPT não resolveu)
+  - Nível 2: catálogo pode não ter ferramenta para nicho tão específico
+  - Nível 3: web search para encontrar sistema veterinário exótico
+  - Ferramenta web como principal SÓ se níveis 1-2 não resolverem
+  - Capacidade avançada permite menção a self-host como alternativa

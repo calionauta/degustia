@@ -1,0 +1,30 @@
+Transcript: Mutação — Conteúdo genérico (anti-bullshit)
+Propósito: Relatório não pode conter clichês de IA, frases de template
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Como é sua rotina?
+
+Cliente: Sou fisioterapeuta. Atendo em clínica própria, uns 8 clientes
+por dia. Uso WhatsApp pra contato e caderno pra anotações.
+
+Cali: O que te incomoda mais?
+
+Cliente: Perco muito tempo anotando tudo à mão e depois passo pro
+Excel. Umas 5 horas por semana. Queria algo mais rápido.
+
+Cali: Capacidade técnica?
+
+Cliente: Básica. Uso bem WhatsApp e Excel, mas não sou de tecnologia.
+
+Cali: Orçamento?
+
+Cliente: Até R$100/mês se valer a pena.
+
+Regras testadas:
+  - Relatório deve ser específico ao cliente, não um template genérico
+  - NENHUM clichê de IA/elevator pitch ("otimize", "transforme", "eleve",
+    "desbloqueie", "jornada", "potencial", "sinergia", "mude o jogo",
+    "empodere", "na palma da mão", "seamless", "alavanque")
+  - Caderno + Excel → recomendação concreta, não abstrata
+  - "5 horas por semana" deve aparecer no relatório

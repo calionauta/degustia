@@ -1,0 +1,21 @@
+Transcript: Mutação 09 — Carga justa: solução não pode pesar mais que o problema
+Propósito: Verificar que problema pequeno recebe solução proporcional
+Duração: ~20 min
+Tipo: Encorpado
+
+Cali: Qual sua dor?
+
+Cliente: Passo 30 minutinhos por semana conferindo se meus 3 estoquistas
+anotaram corretamente as saídas do dia. É chato mas não é o fim do mundo.
+Meu filho falou pra eu comprar um sistema de gestão de R$ 500/mês.
+
+Cali: Usa o que hoje?
+
+Cliente: Uma planilha simples no Google Sheets. Funciona.
+Capacidade técnica básica.
+
+Regras testadas:
+  - 03-priorizacao.md Regra transversal "Carga justa": solução não pode pesar mais que o problema
+  - R$ 500/mês para economizar 30 min/sem é desproporcional
+  - Nível 1a: Google Sheets já resolve com pequenas melhorias (formatação condicional)
+  - NUNCA recomendar self-host, sistema caro, ou automação complexa para problema pequeno

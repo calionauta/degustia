@@ -1,0 +1,3697 @@
+{
+  "$schema": "degustia/ferramentas-index-v1",
+  "atualizado_em": "2026-12",
+  "ferramentas": [
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Chat + assistente personalizável com memória e conhecimento",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "ChatGPT",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de análise de documentos longos com contexto do negócio (prefira Claude)",
+        "cliente vive no ecossistema Google e quer IA integrada a Gmail/Docs (prefira Gemini)"
+      ],
+      "quando_usar": [
+        "cliente precisa de IA genérica para tarefas variadas de texto",
+        "responder e-mails, resumir reuniões, gerar conteúdo, analisar documentos.",
+        "Ideal como porta de entrada (todo mundo conhece)."
+      ],
+      "tag": [
+        "IA"
+      ],
+      "tags_secundarios": [
+        "Pensamento"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Assistente de IA com foco em análise longa e precisão",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Claude",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente só precisa de tarefas rápidas e variadas de texto (ChatGPT é porta de entrada mais conhecida)",
+        "cliente vive no ecossistema Google e quer IA integrada a Gmail/Docs (prefira Gemini)"
+      ],
+      "quando_usar": [
+        "cliente precisa analisar documentos longos (contratos, relatórios, PDFs) com precisão",
+        "análise profunda de documentos com contexto recorrente via Projects"
+      ],
+      "tag": [
+        "IA"
+      ],
+      "tags_secundarios": [
+        "Pensamento"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Assistente integrado ao Google Workspace (Gmail, Docs, Drive, Calendar); Gems e NotebookLM gratuitos",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Gemini",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de análise de documentos longos com precisão máxima (prefira Claude)",
+        "cliente não usa Google Workspace (prefira ChatGPT)"
+      ],
+      "quando_usar": [
+        "cliente vive dentro do Google Workspace e quer IA sem sair do ecossistema — resumir e-mails, analisar Docs, criar conteúdo a partir do Drive",
+        "Gems e NotebookLM (grátis) para ensinar o tom do cliente com exemplos"
+      ],
+      "tag": [
+        "IA"
+      ],
+      "tags_secundarios": [
+        "Pensamento"
+      ],
+      "url": "https://gemini.google.com"
+    },
+    {
+      "complementa": [],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Execução automática de prompts em horário fixo no ChatGPT (Scheduled Tasks) — até 5 tarefas no Plus, 15 no Pro/Enterprise.",
+      "features": [
+        "scheduled tasks",
+        "ChatGPT Plus",
+        "notificação push/e-mail",
+        "até 15 tarefas"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Tarefas Agendadas",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "ChatGPT Free não cobre; Plus (até 5 tarefas) e Pro/Enterprise (até 15).",
+      "quando_nao": [
+        "tarefas que exigem integração com sistemas externos (use automação n8n/Windmill)",
+        "precisa de scripts/actions (é o nível 2)"
+      ],
+      "quando_usar": [
+        "tarefas repetitivas de IA em horário fixo (lembretes, resumos diários, follow-ups)",
+        "cliente já usa ChatGPT Plus/Pro"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "IA"
+      ],
+      "tags_secundarios": [
+        "Automação"
+      ],
+      "url": "https://chat.openai.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Workspace com docs, wikis, databases, CRM leve, formulários nativos e site publishing (Notion Sites nativo; 1 subdomínio *.notion.site grátis — domínio próprio é pago à parte: plano pago + US$ 8/mês)",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Notion",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Free: equipe até 3 pessoas, blocos ilimitados; formulários nativos gravam direto no banco; Notion Sites: 1 domínio *.notion.site grátis; custom domain próprio exige paid plan + add-on",
+      "quando_nao": [
+        "volume alto de dados (milhares+ registros) ou dados que exijam queries SQL/relacionais complexas",
+        "prefira Airtable, Baserow ou Postgres."
+      ],
+      "quando_usar": [
+        "cliente precisa de wiki/docs compartilhados e já usa Notion ou quer algo simples sem aprender ferramenta nova.",
+        "Ideal para documentação, notas de reunião, base de conhecimento leve, **CRM pessoal** (acompanhamento de leads, histórico de clientes, pipeline de vendas simples), e qualquer caso que exija organização de dados com baixo atrito."
+      ],
+      "tag": [
+        "Wiki",
+        "CMS",
+        "Site",
+        "Formulário"
+      ],
+      "url": "https://notion.so"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Formulário gratuito do Google; respostas vão para Google Sheets (não integra nativamente com Notion)",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Google Forms",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Grátis, sem limites; respostas vão nativamente para Google Sheets",
+      "quando_nao": [
+        "precisa de design mais bonito, condicionais complexas, cálculo, assinatura digital, upload de arquivos",
+        "prefira Tally."
+      ],
+      "quando_usar": [
+        "cliente já usa Google Workspace e precisa de um formulário simples sem aprender ferramenta nova.",
+        "Ideal para ficha de anamnese digital, formulário de contato, pesquisa de satisfação."
+      ],
+      "tag": [
+        "Formulário"
+      ],
+      "url": "https://forms.google.com"
+    },
+    {
+      "custo_max": 29,
+      "custo_min": 0,
+      "descricao_curta": "Formulário gratuito tipo Notion com integração nativa Notion, conditional logic grátis, payments e API; Pro US$ 29/mês",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Tally",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Grátis com 99% das features (sem limite de forms/submissões dentro de fair use); Pro US$ 29/mês total (não per-user) libera branding próprio, domínio customizado, code injection e team collab",
+      "quando_nao": [
+        "precisa só de pesquisa simples sem condicional (Google Forms basta) ou não vai usar nenhuma das features acima (Notion Forms nativo já resolve no ecossistema Notion).",
+        "Tally não é site builder",
+        "para landing pages com copy/seções/hero, combine Tally com Notion-as-website ou Carrd/Framer free."
+      ],
+      "quando_usar": [
+        "cliente precisa de formulário bonito com conditional logic, payments, integração nativa com Notion, ou quer embedar em site/Notion.",
+        "Ideal para briefings, quizzes, lead gen com pagamento, formulários com lógica condicional complexa."
+      ],
+      "tag": [
+        "Formulário"
+      ],
+      "url": "https://tally.so"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Página de agendamento integrada",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Google Agenda",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "precisa de múltiplos profissionais na mesma página, customização profunda de branding ou self-host (prefira Cal.com)"
+      ],
+      "quando_usar": [
+        "cliente já usa Google Agenda e quer um link de agendamento sem aprender ferramenta nova",
+        "configuração em 2 minutos (Criar > Agendamento de horários); lembretes automáticos por e-mail"
+      ],
+      "tag": [
+        "Agenda"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Videochamadas; relatório de presença só Business Plus+; transcrição/gravação em planos pagos",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Google Meet",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Relatório de presença exige Google Workspace Business Plus+ (ou Enterprise/Education Plus); transcrição/gravação em planos pagos",
+      "quando_nao": [
+        "cliente não tem plano Workspace pago e precisa de transcrição grátis (prefira Tactiq ou TranscripTonic)"
+      ],
+      "quando_usar": [
+        "cliente já usa Google Workspace e precisa de videochamadas com gravação/transcrição (planos pagos com Gemini)",
+        "relatório de presença para organizadores (Business Plus+ ou superior)"
+      ],
+      "tag": [
+        "Vídeo"
+      ],
+      "url": "https://meet.google.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Transcrição ao vivo e resumo com IA para Google Meet, Zoom e Teams",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Tactiq",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de transcrição gratuita ilimitada sem resumo de IA (prefira TranscripTonic)",
+        "volume alto acima de 10 transcrições/mês no plano free (avaliar Pro)"
+      ],
+      "quando_usar": [
+        "cliente quer transcrição automática de reuniões sem precisar de plano Workspace pago.",
+        "O plano Free cobre 10 transcrições/mês com 5 créditos de IA",
+        "suficiente para uso individual leve."
+      ],
+      "tag": [
+        "Transcrição"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Transcrição simples e gratuita do Google Meet, open-source",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "TranscripTonic",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de resumo com IA, action items ou integração com produtividade (prefira Tactiq)"
+      ],
+      "quando_usar": [
+        "cliente quer transcrição gratuita sem limites, sem plano pago, sem conta e com privacidade (processamento local no navegador)"
+      ],
+      "tag": [
+        "Transcrição"
+      ],
+      "url": "https://github.com/vivek-nexus/transcriptonic"
+    },
+    {
+      "complementa": [
+        "Google Agenda"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agendamento de reuniões open-source: link de booking que sincroniza com calendário, detecta fuso, lembretes, pagamento (Stripe) e vídeo (Zoom/Meet/Cal Video).",
+      "features": [
+        "booking",
+        "sincroniza calendário",
+        "fuso automático",
+        "lembretes",
+        "Stripe",
+        "Zoom/Meet/Cal Video"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Cal.com",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Plano Individual Free permite Cal Video sem limite de duração; gravação/transcrição exigem Teams+.",
+      "quando_nao": [
+        "transcrição/gravação do Cal Video (Free não cobre — use Tactiq/TranscripTonic)",
+        "cliente já tem Google Agenda Booking Page suficiente"
+      ],
+      "quando_usar": [
+        "link de agendamento sem vai e volta de e-mails",
+        "pagamento (Stripe) no plano gratuito",
+        "branding/customização e múltiplos serviços/durações"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Agenda"
+      ],
+      "tags_secundarios": [
+        "Base"
+      ],
+      "url": "https://cal.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Versão gratuita do WhatsApp para empresas: Catálogo de produtos, Respostas Rápidas, Etiquetas/Listas e Estatísticas. Sem configuração técnico.",
+      "features": [
+        "Catálogo",
+        "Respostas Rápidas",
+        "Etiquetas",
+        "Estatísticas",
+        "perfil comercial",
+        "grátis"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "WhatsApp Business",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "múltiplos atendentes simultâneos ou automação com API (precisa WhatsApp Business API)",
+        "chatbot (API paga via integrador, R$ 99-199/mês)"
+      ],
+      "quando_usar": [
+        "cliente já usa WhatsApp pessoal pra atender e precisa organizar sem pagar nada",
+        "responder preços e horários repetidos (Respostas Rápidas eliminam a digitação)",
+        "mostrar Catálogo de produtos/serviços com fotos, preços e descrição"
+      ],
+      "regiao": [
+        "BR",
+        "Global"
+      ],
+      "tag": [
+        "Atendimento"
+      ],
+      "tags_secundarios": [
+        "Social"
+      ],
+      "url": "https://whatsapp.com/business"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Editor de design visual com foco em redes sociais",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Canva",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de edição profissional de fotos nível Photoshop (prefira Adobe Firefly ou Photoshop)",
+        "precisa de texto perfeito dentro de imagens (prefira Ideogram)"
+      ],
+      "quando_usar": [
+        "cliente precisa criar conteúdo visual para redes sociais (posts, stories, vídeos curtos) e quer consistência de marca sem precisar de designer.",
+        "Ideal para quem não tem habilidade de design mas quer resultados profissionais."
+      ],
+      "tag": [
+        "Design"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Criação de designs com IA integrada ao",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Microsoft Designer",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de Brand Kit completo com consistência de marca",
+        "prefira Canva Pro."
+      ],
+      "quando_usar": [
+        "cliente já usa ecossistema Microsoft e quer criar conteúdo visual sem sair do ambiente Office.",
+        "Ideal para quem precisa de algo mais simples que Canva mas com IA generativa."
+      ],
+      "tag": [
+        "Design"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Modelos de IA generativa da Adobe integrados ao Photoshop/Illustrator — gera e edita imagens existentes",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Adobe Firefly",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente não tem familiaridade com Creative Cloud e quer algo simples (prefira Canva)"
+      ],
+      "quando_usar": [
+        "cliente já usa Creative Cloud (Photoshop, Illustrator) e quer IA generativa dentro do fluxo profissional",
+        "editar fotos existentes (expandir fundo, adicionar/remover objetos)"
+      ],
+      "tag": [
+        "Design"
+      ],
+      "url": "https://firefly.adobe.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Interface do Google para o modelo Imagen (texto→imagem); acessível também via Gemini",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Google AI Studio",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de Brand Kit ou consistência de marca (prefira Canva)",
+        "precisa de edição profissional de fotos (prefira Adobe Firefly)"
+      ],
+      "quando_usar": [
+        "cliente já usa ecossistema Google e quer gerar imagens com Imagen sem sair do Gemini",
+        "testes rápidos e prototipagem"
+      ],
+      "tag": [
+        "Design"
+      ],
+      "url": "https://aistudio.google.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Gerador de imagens com texto coerente dentro da imagem (logotipos, pôsteres, cards)",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Ideogram",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de edição de fotos existentes ou consistência de marca (Brand Kit) — usar como complemento do Canva, não substituto"
+      ],
+      "quando_usar": [
+        "cliente precisa de imagens com texto legível — posts com frases, cards promocionais, logotipos, infográficos"
+      ],
+      "tag": [
+        "Design"
+      ],
+      "url": "https://ideogram.ai"
+    },
+    {
+      "custo_max": 8.75,
+      "custo_min": 0,
+      "descricao_curta": "Chat corporativo com canais e integrações",
+      "features": [
+        "canais",
+        "integrações",
+        "notificações em tempo real",
+        "free 90 dias de histórico"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Slack",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Free: 90 dias de histórico, integrações limitadas.",
+      "quando_nao": [
+        "cliente sem equipe (1 pessoa — WhatsApp/Gmail resolvem)",
+        "orçamento apertado (Pro US$ 8.75/usuário; free limita histórico a 90 dias)"
+      ],
+      "quando_usar": [
+        "equipe precisa ver leads e avisos quentes em tempo real (canais + notificações)",
+        "comunicação interna da equipe com integrações de CRM/automação"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "tag": [
+        "Atendimento"
+      ],
+      "tags_secundarios": [
+        "Dev"
+      ],
+      "url": "https://slack.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Email gratuito do Google",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Gmail",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de e-mail com domínio próprio profissional (prefira Google Workspace pago)",
+        "precisa de atendimento multicanal centralizado (prefira Chatwoot/WhatsApp Business)"
+      ],
+      "quando_usar": [
+        "cliente precisa de e-mail gratuito com 15 GB e integração nativa com Calendar/Drive/Meet"
+      ],
+      "tag": [
+        "Atendimento"
+      ],
+      "url": "https://mail.google.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Planilha online gratuita do Google; embed no Notion é read-only — sem sync bidirecional nativo (use middleware n8n/Activepieces self-hosted)",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Google Sheets",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "volume alto de dados ou queries relacionais complexas (prefira Airtable, Baserow ou Postgres)"
+      ],
+      "quando_usar": [
+        "cliente precisa de planilha online gratuita e compartilhada, com fórmulas e scripts via Apps Script",
+        "controle simples de dados (clientes, agenda, estoque leve)"
+      ],
+      "tag": [
+        "Base"
+      ],
+      "url": "https://sheets.google.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Planejamento e gestão de projetos integrados a repositórios, issues e PRs no GitHub.",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "GitHub Projects",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "times puramente não-técnicos que não utilizam o GitHub e preferem interfaces mais generalistas de wiki/docs (prefira Notion ou Trello), ou para processos de negócios que exigem aprovações complexas e formulários encadeados (prefira Pipefy)."
+      ],
+      "quando_usar": [
+        "time de desenvolvimento de software ou produto que já utiliza o GitHub para repositórios e issues.",
+        "Ideal para centralizar o backlog, sprints e acompanhamento de entregas no mesmo ambiente onde o código é produzido, sem duplicar tarefas em SaaS externos."
+      ],
+      "tag": [
+        "Dev",
+        "Base"
+      ],
+      "url": "https://github.com/features/issues"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Videochamadas; relatórios (participantes, polling, cloud recording) e API exigem Pro+",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Zoom",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Reuniões até 40 min; todos os relatórios (participantes, polling, cloud recording) exigem Pro+",
+      "quando_nao": [
+        "cliente usa só o plano free e não pretende pagar — sem relatório de participantes (prefira Google Meet + anotação manual ou Workspace pago)"
+      ],
+      "quando_usar": [
+        "cliente precisa de relatório de presença estruturado (participantes, tempo) e topo para pagar Zoom Pro (US$ ~15/mês) ou já paga"
+      ],
+      "tag": [
+        "Vídeo"
+      ],
+      "url": "https://zoom.us"
+    },
+    {
+      "custo_max": 49,
+      "custo_min": 0,
+      "descricao_curta": "Site de uma página (landing) sem código; custom domain só no Pro Standard US$ 19/ano (Pro Lite NÃO tem); Carrd não oferece domínio — você conecta um que já registrou (Registro.br/Porkbun)",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Carrd",
+      "perfil_minimo": "Iniciante",
+      "periodo": "ano",
+      "plano_free": true,
+      "plano_free_limitacao": "Free até 3 sites (subdomain Carrd, com selo 'Made with Carrd'); Pro Lite US$ 9/ano = sem branding + URL .crd.co (SEM custom domain); Pro Standard US$ 19/ano = custom domain + embeds (HTML/JS/iframe); Pro Plus US$ 49/ano = Custom Forms Advanced (Zapier/Make/n8n/Airtable/JS direto)",
+      "quando_nao": [
+        "precisa de blog, múltiplas páginas com estrutura, área logada ou painel (prefira Lovable ou Pages CMS)",
+        "cliente já usa Notion Plus+ — considere Notion Sites + custom domain"
+      ],
+      "quando_usar": [
+        "cliente precisa de uma página simples (apresentação, inscrição, link-in-bio) sem manutenção, com domínio próprio barato (Pro Standard US$ 19/ano + domínio registrado à parte ~R$ 40-80/ano)",
+        "sem blog/área logada"
+      ],
+      "tag": [
+        "Site"
+      ],
+      "url": "https://carrd.co"
+    },
+    {
+      "custo_max": 20,
+      "custo_min": 0,
+      "descricao_curta": "CRM gratuito para até 2 usuários, com funil de vendas, tarefas e histórico de contato",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "HubSpot CRM",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Grátis até 2 usuários; Starter a partir de US$ 7/seat/mês (anual) ou US$ 20 (mensal)",
+      "quando_nao": [
+        "time grande com sequências complexas e automação avançada (prefira Brevo ou n8n + CRM pago)",
+        "cliente já tem CRM consolidado e não quer migrar"
+      ],
+      "quando_usar": [
+        "organizar leads num funil e não perder follow-up na planilha",
+        "registrar contatos, negócios e tarefas de follow-up num CRM gratuito",
+        "centralizar formulário, e-mail e WhatsApp com histórico do lead"
+      ],
+      "tag": [
+        "Sales"
+      ],
+      "tags_secundarios": [
+        "Atendimento",
+        "Automação"
+      ],
+      "url": "https://www.hubspot.com/products/crm"
+    },
+    {
+      "custo_max": 9,
+      "custo_min": 0,
+      "descricao_curta": "E-mail marketing e automação de follow-up com plano gratuito de até 9.000 envios/mês",
+      "moeda": "USD",
+      "nivel": 1,
+      "nome": "Brevo",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Grátis: 300 e-mails/dia (até 9.000/mês); Starter a partir de US$ 9/mês (5.000 envios)",
+      "quando_nao": [
+        "precisa de funil de vendas completo com negócios e tarefas (prefira HubSpot CRM)",
+        "volume alto de WhatsApp e atendimento em tempo real (prefira Chatwoot)"
+      ],
+      "quando_usar": [
+        "nutrir leads por e-mail com sequência simples de follow-up",
+        "enviar e-mail marketing e acompanhar abertura/clique sem contratar consultoria",
+        "juntar contatos e automação de e-mail num lugar só, com plano gratuito"
+      ],
+      "tag": [
+        "Sales"
+      ],
+      "tags_secundarios": [
+        "Marketing",
+        "Automação"
+      ],
+      "url": "https://www.brevo.com/"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "API Claude pay-per-use",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Claude API",
+      "perfil_minimo": "Avançado",
+      "periodo": "mes",
+      "plano_free": false,
+      "plano_free_limitacao": "Paga por uso de tokens (~US$ 3-15 por 1M).",
+      "quando_nao": [
+        "cliente não-técnico (prefira o app Claude/ChatGPT no Nível 1)",
+        "precisa de custo fixo previsível (prefira plano de assinatura)"
+      ],
+      "quando_usar": [
+        "desenvolvedor quer integrar a API do Claude em produto ou fluxo próprio (pay-per-use, controle total)"
+      ],
+      "tag": [
+        "IA"
+      ],
+      "url": "https://anthropic.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Assistente sob medida com conhecimento fixo",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Custom GPT",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "tarefa única ou volume alto (+20x/sem) que exige integração com sistemas externos",
+        "aí prefira n8n/Windmill."
+      ],
+      "quando_usar": [
+        "cliente já usa ChatGPT e precisa de um assistente especializado num tema (ex.: suporte, drafting de propostas) sem repetir contexto toda vez.",
+        "Determinístico, reutilizável."
+      ],
+      "tag": [
+        "IA"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Processo empacotado com instrução e formato",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Claude Skill",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "tarefa que exige integração com APIs externas (prefira n8n/Windmill)."
+      ],
+      "quando_usar": [
+        "cliente já usa Claude e quer um processo repetível sem risco de alucinação de formato.",
+        "Útil para extração estruturada, classificação, geração de relatórios no mesmo formato sempre."
+      ],
+      "tag": [
+        "IA"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Assistente salvo no ecossistema Google",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Gem",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente não usa Google Workspace como ferramenta principal",
+        "prefira Custom GPT ou Claude Skill."
+      ],
+      "quando_usar": [
+        "cliente vive no Google Workspace e quer um assistente persistente que entenda seu contexto de negócio.",
+        "Determinístico, reutilizável."
+      ],
+      "tag": [
+        "IA"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Construtor visual de mini-apps dentro do Gemini",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Google Opal",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "fluxos que exigem integrações com sistemas externos ou orquestração avançada (prefira n8n ou Windmill)"
+      ],
+      "quando_usar": [
+        "cliente quer criar ferramentas funcionais (calculadoras, dashboards, geradores de relatório) sem escrever código e sem sair do ecossistema Google",
+        "fluxos multi-etapa descritos em linguagem natural, integrados aos Gems do Gemini"
+      ],
+      "tag": [
+        "IA"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agente autônomo com contexto da empresa",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Claude Cowork",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente só precisa de análise simples de texto (prefira ChatGPT/Claude no Nível 1)",
+        "precisa de acesso a ferramentas externas/sistemas (prefira agentes com gateway de tools)"
+      ],
+      "quando_usar": [
+        "cliente precisa de uma análise aprofundada de documentos longos com contexto do negócio, sem intervenção humana guiando o chat."
+      ],
+      "tag": [
+        "IA"
+      ],
+      "url": null
+    },
+    {
+      "complementa": [],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Mesmo conceito das Tarefas Agendadas do N1 em planos pagos: maior frequência e scripts/actions nas Skills (ChatGPT Plus até 15 tarefas; Claude Code cron com scripts).",
+      "features": [
+        "maior frequência",
+        "scripts nas actions",
+        "Claude Code cron",
+        "ChatGPT Plus até 15 tarefas"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Tarefas Agendadas (planos pagos)",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Requer plano pago (ChatGPT Plus/Pro/Enterprise).",
+      "quando_nao": [
+        "cliente não tem plano pago",
+        "tarefas simples 1x/dia (o N1 resolve)"
+      ],
+      "quando_usar": [
+        "recorrência mais frequente que o N1 suporta",
+        "scripts/actions nas Skills (ex.: Claude Code cron com scripts)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "IA"
+      ],
+      "tags_secundarios": [
+        "Automação",
+        "Dev"
+      ],
+      "url": "https://chat.openai.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agendador de posts simples e intuitivo",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Buffer",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de analytics profundos, relatórios ou análise de concorrentes (prefira Metricool)",
+        "cliente precisa de preview visual do feed do Instagram (prefira Later)"
+      ],
+      "quando_usar": [
+        "cliente quer simplicidade máxima",
+        "interface limpa, curva de aprendizado zero.",
+        "Ideal para freelancers e pequenos negócios que só precisam agendar, sem analytics complexos."
+      ],
+      "tag": [
+        "Social"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agendador com analytics avançado (concorrência, hashtags, horários ideais) e relatórios exportáveis",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Metricool",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente só quer agendar sem pensar em dados (Buffer é mais simples e barato)"
+      ],
+      "quando_usar": [
+        "cliente precisa entender o que funciona — analisar concorrência, descobrir melhor horário de postagem, gerar relatórios profissionais",
+        "agências que precisam de relatórios para clientes"
+      ],
+      "tag": [
+        "Social"
+      ],
+      "url": "https://metricool.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agendador focado em conteúdo visual",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Later",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente precisa de analytics profundos ou relatórios (prefira Metricool)",
+        "cliente precisa de agendamento multi-rede com automação (prefira Buffer ou Postiz)"
+      ],
+      "quando_usar": [
+        "cliente é criador de conteúdo visual (moda, lifestyle, fotografia, design) onde a estética do feed importa.",
+        "O preview visual do grid do Instagram é o melhor do mercado."
+      ],
+      "tag": [
+        "Social"
+      ],
+      "url": "https://later.com"
+    },
+    {
+      "custo_max": 99,
+      "custo_min": 0,
+      "descricao_curta": "Agendador open-source com automação e IA",
+      "licenca": "AGPL-3.0",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Postiz",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente não tem capacidade técnica nem orçamento para manter servidor (prefira Buffer ou Metricool SaaS)"
+      ],
+      "quando_usar": [
+        "cliente tem capacidade técnica (ou contratou) e quer controle total — automações avançadas, dados no próprio servidor, sem custo de licença",
+        "agências que gerenciam múltiplos clientes e querem automação por API"
+      ],
+      "tag": [
+        "Social"
+      ],
+      "url": "https://postiz.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agendador com analytics de audiência e redes federadas",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Fedica",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente só precisa agendar nas redes principais sem analytics de audiência (prefira Buffer ou Typefully)",
+        "precisa de analytics de concorrência (prefira Metricool)"
+      ],
+      "quando_usar": [
+        "cliente quer agendar em múltiplas redes (incluindo federadas como Mastodon e Bluesky) com analytics de audiência integrado.",
+        "Ideal para quem precisa de dados sobre seguidores (quem são, onde estão, afinidades) além de agendamento."
+      ],
+      "tag": [
+        "Social"
+      ],
+      "url": "https://fedica.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agendador de posts para X, LinkedIn, Threads, Bluesky e Mastodon",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Typefully",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "1 conta conectada (múltiplas contas exigem plano pago)",
+      "quando_nao": [
+        "cliente precisa de muitas redes (TikTok, YouTube, Pinterest) ou analytics de concorrência (prefira Metricool)",
+        "cliente precisa de redes federadas e analytics de audiência (prefira Fedica)"
+      ],
+      "quando_usar": [
+        "cliente quer publicar em X, LinkedIn, Threads e Bluesky com foco em escrita de qualidade e agendamento inteligente",
+        "sem precisar de muitas redes nem de analytics de audiência avançado."
+      ],
+      "tag": [
+        "Social"
+      ],
+      "url": "https://typefully.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Plataforma all-in-one de analytics de produto com IA",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "PostHog",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente só precisa de contador de visitas",
+        "Google Analytics é mais simples e grátis."
+      ],
+      "quando_usar": [
+        "cliente tem site ou app e quer entender como as pessoas usam",
+        "não apenas quantas visitam.",
+        "O session recording substitui \"teste com usuário\" para problemas óbvios de UX."
+      ],
+      "tag": [
+        "Analytics"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Plataforma de SEO open-source (alternativa a Ahrefs/Semrush): keywords, backlinks, rank tracking, visibilidade em IA",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "OpenSEO",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente não tem site ou não trabalha com SEO — não é ferramenta de produtividade geral"
+      ],
+      "quando_usar": [
+        "cliente tem site próprio e quer melhorar o SEO sem pagar assinaturas caras (Ahrefs: R$ 129+/mês)",
+        "cloud US$ 10/mês ou self-host Docker grátis (só paga a API de dados)"
+      ],
+      "tag": [
+        "SEO"
+      ],
+      "url": "https://openseo.so"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Planilha-relacional como serviço (SaaS): base compartilhada com formulários, views (kanban, calendário, grid), automações e API REST. Ideal para CRM leve e dados estruturados.",
+      "features": [
+        "base relacional",
+        "views kanban/calendário/grid",
+        "formulários",
+        "automações",
+        "API REST",
+        "templates"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Airtable",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "volume acima de 100k registros (limitante do free/SaaS)",
+        "dados sensíveis que não podem sair do país (SaaS americano) — prefira NocoDB/Baserow self-host",
+        "orçamento apertado (planos pagos por membro)"
+      ],
+      "quando_usar": [
+        "organizar clientes sem complicar (CRM leve com view kanban, grid ou calendário)",
+        "base compartilhada com formulários e automações simples sem escrever código",
+        "dados estruturados que não cabem em planilha mas não justificam um banco de verdade"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "tag": [
+        "Base"
+      ],
+      "tags_secundarios": [
+        "Dev"
+      ],
+      "url": "https://airtable.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "CRM e automação de processos no-code com IA nativa",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Pipefy",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente só precisa de lista simples de clientes em planilha (Google Sheets/Notion resolvem)",
+        "CRM enterprise com automação de marketing (prefira HubSpot)"
+      ],
+      "quando_usar": [
+        "cliente precisa organizar pipeline de clientes e prospecção com automação embutida, mas sem depender de TI.",
+        "O configuração é rápido (minutos), a interface é visual, e os AI Agents já vêm prontos.",
+        "Ideal para PMEs que querem sair de planilha para um CRM com IA sem complexidade."
+      ],
+      "tag": [
+        "Base"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Base de dados open-source (MIT), PostgreSQL nativo,",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Baserow",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente não tem capacidade de operar servidor e prefere SaaS pronto (prefira Airtable)",
+        "precisa só de planilha simples (Google Sheets resolve)"
+      ],
+      "quando_usar": [
+        "cliente precisa de base de dados estruturada com múltiplas visualizações (grid, kanban, calendário) e controle total de dados (self-host MIT)",
+        "importar dados de Airtable/CSV/Excel sem lock-in"
+      ],
+      "tag": [
+        "Base"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Plataforma no-code + IA open-source para construir sistemas de negócio sob medida",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "NocoBase",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente não tem capacidade de operar Docker/self-host (prefira Airtable ou Pipefy SaaS)",
+        "precisa só de base simples tipo planilha (Baserow é mais leve)"
+      ],
+      "quando_usar": [
+        "cliente precisa de CRM ou sistema de gestão self-host com flexibilidade total, tem capacidade técnica para Docker, ou quer dados sensíveis sob controle sem depender de SaaS.",
+        "Ideal para quem quer o poder de um sistema customizado sem pagar por usuário."
+      ],
+      "tag": [
+        "Base"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Interface tipo Airtable para bancos SQL existentes",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "NocoDB",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "não tem banco existente e quer começar do zero (prefira Airtable ou Baserow)",
+        "precisa de plataforma completa com IA e workflows (prefira NocoBase)"
+      ],
+      "quando_usar": [
+        "cliente já tem banco SQL (MySQL, PostgreSQL, SQLite) e quer uma interface visual tipo planilha em cima sem migrar"
+      ],
+      "tag": [
+        "Base"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "CMS open-source para sites estáticos no GitHub",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Pages CMS",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente não usa GitHub ou não tem site estático (prefira Notion ou documento compartilhado)"
+      ],
+      "quando_usar": [
+        "cliente tem site estático no GitHub e precisa que pessoas não-técnicas editem conteúdo sem aprender Git.",
+        "A versão cloud (app.pagescms.org) é gratuita.",
+        "Self-host via Docker para controle total."
+      ],
+      "tag": [
+        "CMS"
+      ],
+      "url": null
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Editor Markdown AI-native e base de conhecimento para humanos e agentes",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "OpenKnowledge",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "time não-técnico que quer ferramenta visual pronta (prefira Notion)",
+        "precisa de permissões corporativas complexas e aprovações (prefira Confluence)"
+      ],
+      "quando_usar": [
+        "cliente precisa de uma base de conhecimento compartilhada que agentes de IA possam consultar e atualizar",
+        "wiki viva, specs de engenharia ao lado do código, memória persistente entre sessões de IA.",
+        "Ideal quando o time já usa markdown ou quer sair de ferramentas proprietárias (Notion, Confluence) mantendo a experiência de wiki."
+      ],
+      "tag": [
+        "Wiki"
+      ],
+      "url": "https://openknowledge.ai"
+    },
+    {
+      "custo_max": 340,
+      "custo_min": 0,
+      "descricao_curta": "Site multi-página SMB completo com AI generator e e-commerce; BR a partir de R$ 22/mês (plano Matriz/Studio Basic, cobrança anual); lock-in total",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Wix",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Free com ads Wix no site + subdomain wixsite.com + 500 MB; sem e-commerce; planos pagos removem ads e liberam domínio + storage. BR: Matriz (Studio Basic) R$ 22/mês (cobrança anual) — 10 GB, 3 colaboradores, 1.500 itens CMS, domínio grátis 1º ano, SEM pagamentos",
+      "quando_nao": [
+        "landing simples de 1 página (Carrd é mais barato); precisa de código próprio ou app com lógica (Lovable/Pluma); não pode aceitar lock-in total (export Wix é impossível",
+        "se o cliente pode precisar migrar, prefira Carrd ou Lovable)."
+      ],
+      "quando_usar": [
+        "cliente SMB precisa de site institucional completo (multi-página), loja online, agenda/booking, ou múltiplos colaboradores.",
+        "Quando cliente não é técnico e quer DIY com templates prontos."
+      ],
+      "tag": [
+        "CMS",
+        "E-commerce"
+      ],
+      "url": "https://www.wix.com"
+    },
+    {
+      "custo_max": 65,
+      "custo_min": 6,
+      "descricao_curta": "Criador de sites drag-and-drop com IA; NÃO é CMS (sem plugins); mais barato que Wix (R$ 5,99/mês promo 48 meses, renova ~4x mais); sem free; e-commerce até 1k produtos; irmão: Horizons (IA que gera código)",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Hostinger (Criador de Sites)",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": false,
+      "plano_free_limitacao": "Sem plano free permanente (trial 14 dias). Promoção: 48 meses adiantados — Single R$ 5,99/mês (renova R$ 23,99), Premium R$ 10,99/mês (renova R$ 38,99), Business R$ 13,99/mês (renova R$ 64,99)",
+      "quando_nao": [
+        "precisa de plano free permanente (Wix Free com ads existe; Hostinger só trial 14 dias)",
+        "e-commerce sério/escalável (>1k produtos, fulfillment) — prefira Wix Business ou Shopify",
+        "landing simples de 1 página (Carrd é muito mais barato, US$ 19/ano)",
+        "precisa de app market extenso (Wix App Market, 800+ apps)",
+        "precisa de CMS de verdade (plugins, flexibilidade de conteúdo — WordPress) ou app com lógica/código (Hostinger Horizons ou Lovable/v0, não este Website Builder)"
+      ],
+      "quando_usar": [
+        "cliente SMB brasileiro com orçamento apertado quer site institucional multi-página (ou loja pequena) sem código, mais barato que Wix.",
+        "cliente iniciante que quer AI builder + drag-and-drop simples."
+      ],
+      "tag": [
+        "CMS",
+        "E-commerce"
+      ],
+      "url": "https://www.hostinger.com/br/criador-de-sites"
+    },
+    {
+      "custo_max": 2300,
+      "custo_min": 1,
+      "descricao_curta": "E-commerce líder de mercado; trial barato (US$ 1/mês × 3 meses); Basic US$ 29/mês; sem free permanente",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Shopify",
+      "perfil_minimo": "Intermediário",
+      "periodo": "mes",
+      "plano_free": false,
+      "plano_free_limitacao": "Sem free permanente; trial: 3 dias grátis depois US$ 1/mês por 3 meses; planos pagos Starter US$ 5, Basic US$ 29, Grow US$ 79, Advanced US$ 299, Plus US$ 2.300+",
+      "quando_nao": [
+        "landing de 1 produto (Carrd + Tally/Stripe); site institucional com loja pequena (Wix); catálogo < 10 produtos sem logística complexa (Wix ou Notion-as-website bastam).",
+        "loja BR SMB sem operação internacional (Nuvemshop entrega o mesmo por menos no BR)",
+        "Cliente pode não querer pagar $29+/mês perpétuo",
+        "e-commerce Shopify é investimento sério."
+      ],
+      "quando_usar": [
+        "cliente quer abrir/operar uma loja online séria (>50 SKUs, logística, multi-canal, abandono de carrinho).",
+        "Quando e-commerce é o core do negócio.",
+        "Quando o cliente precisa do ecossistema Shopify (apps, pagamentos integrados, fulfillment)."
+      ],
+      "tag": [
+        "CMS",
+        "E-commerce"
+      ],
+      "url": "https://www.shopify.com"
+    },
+    {
+      "custo_max": 449,
+      "custo_min": 0,
+      "descricao_curta": "Lider BR de e-commerce SMB (180k lojas, 3x melhor ABComm): Comeco gratis, Essencial R$ 69/mes, isento com Nuvem Pago; PIX/boleto/parcelamento nativos",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Nuvemshop",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Começo (gratis) com Nuvem Pago isento de taxa; Essencial R$ 69/mes + 2% se o meio de pagamento nao for Nuvem Pago; planos ate R$ 449/mes",
+      "quando_nao": [
+        "1 produto so (Carrd + Kiwify resolve)",
+        "operacao internacional (Shopify); escala enterprise (VTEX)",
+        "trafego pago pesado com checkout de performance (Yampi)"
+      ],
+      "quando_usar": [
+        "cliente BR querendo loja virtual de verdade (catalogo, checkout, frete, nota fiscal) sem codigo; padrao-ouro nacional SMB",
+        "quem quer preco em R$, PIX/boleto/parcelamento nativos e suporte humano em pt-br"
+      ],
+      "regiao": [
+        "BR"
+      ],
+      "tag": [
+        "E-commerce"
+      ],
+      "url": "https://www.nuvemshop.com.br"
+    },
+    {
+      "custo_max": 1999,
+      "custo_min": 0,
+      "descricao_curta": "Plataforma BR do grupo Enjoei: plano gratuito real para comecar (R$ 0); pagos ate ~R$ 1.999/mes; menos polida que Nuvemshop mas confiavel e conhecida",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Loja Integrada",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Plano gratuito real (paga so as taxas do meio de pagamento); pagos ate ~R$ 1.999/mes conforme visitas/recursos",
+      "quando_nao": [
+        "design/UX importa muito (Nuvemshop e mais polida)",
+        "trafego pago e performance (Yampi)",
+        "precisa de ecossistema grande de apps/templates (Nuvemshop)"
+      ],
+      "quando_usar": [
+        "cliente quer comecar com R$ 0 real (plano gratuito) e testar antes de pagar",
+        "orcamento apertado; porta de entrada classica do e-commerce BR"
+      ],
+      "regiao": [
+        "BR"
+      ],
+      "tag": [
+        "E-commerce"
+      ],
+      "url": "https://lojaintegrada.com.br"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Plataforma BR com checkout de alta conversao (+R$ 23 bi processados): Basic gratis + 2,5% por pedido; queridinha de marcas D2C com trafego pago",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Yampi",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Basic gratis + 2,5% por pedido (so paga quando vende); Essential/Starter/Pro pagos sob consulta; planos sobem conforme volume",
+      "quando_nao": [
+        "loja simples sem investimento em trafego (Nuvemshop e mais direta)",
+        "1 produto (Carrd + Kiwify)",
+        "quem nao quer aprender performance/otimizacao de checkout"
+      ],
+      "quando_usar": [
+        "marca D2C que roda trafego pago (Meta/Google) e quer checkout que converte",
+        "quem quer flexibilidade/headless no futuro sem migrar de ecossistema"
+      ],
+      "regiao": [
+        "BR"
+      ],
+      "tag": [
+        "E-commerce"
+      ],
+      "url": "https://www.yampi.com.br"
+    },
+    {
+      "custo_max": 1649,
+      "custo_min": 5,
+      "descricao_curta": "E-commerce do grupo RD Station: Basico R$ 4,99/mes + 2,5% checkout; integracao nativa com RD Station Marketing; porta de entrada barata",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Cartpanda",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": false,
+      "plano_free_limitacao": "Sem plano gratuito; Basico R$ 4,99/mes + 2,5% checkout; planos ate Advanced ~R$ 1.649/mes",
+      "quando_nao": [
+        "precisa de checkout de performance (Yampi)",
+        "ecossistema maior de apps/templates/lideranca (Nuvemshop)",
+        "plano gratuito obrigatorio (Loja Integrada ou Nuvemshop Comeco)"
+      ],
+      "quando_usar": [
+        "cliente que ja usa (ou quer usar) RD Station Marketing; integracao nativa",
+        "orcamento minimo para comecar (R$ 4,99/mes)"
+      ],
+      "regiao": [
+        "BR"
+      ],
+      "tag": [
+        "E-commerce"
+      ],
+      "url": "https://cartpanda.com.br"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Plataforma BR exclusiva de infoprodutos (NÃO aceita físico). **8,99% + R$ 2,49 por venda**, sem mensalidade. PIX na hora, boleto 2 dias, cartão até 14 dias. Mais barata que Hotmart no PIX (~0,9pp + R$ 1,49 por venda), mas mais cara que Eduzz (4,9%) e Monetizze (7,9%). A mais popular entre cursos e comunidades BR — opção recorrente para venda sem código (link/botão no Carrd/Wix).",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Kiwify",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Sem mensalidade; cobra **8,99% + R$ 2,49 por venda** (~11-14% com gateway). Saque PIX R$ 3,67. EXCLUSIVA para infoprodutos — NÃO aceita produto físico. Mais barata que Hotmart no PIX (~50%) mas mais cara que Eduzz (4,9%) e Monetizze (7,9%).",
+      "quando_nao": [
+        "loja de produto fisico com logistica (Shopify/Wix e-commerce)",
+        "publico majoritariamente internacional (MoR ou Stripe)",
+        "quem precisa de rede grande de afiliados (Hotmart tem ecossistema maior)"
+      ],
+      "quando_usar": [
+        "cliente BR vendendo infoproduto/curso/assinatura digital; quer PIX + boleto + cartao sem mensalidade e sem codigo (link/botao de checkout no Carrd/Wix)",
+        "infoproduto puro com PIX na hora e simplicidade; a mais popular das plataformas BR (nao e a mais barata em %, Eduzz 4,9% e Monetizze 7,9% cobram menos)"
+      ],
+      "regiao": [
+        "BR"
+      ],
+      "tag": [
+        "Pagamento"
+      ],
+      "url": "https://kiwify.com.br"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Maior plataforma BR de infoproduto e afiliados: 9,9% + R$ 1,00 por venda; aceita digital + fisico (livros, canecas, camisetas) + assinaturas; mais cara que Eduzz/Monetizze/Kiwify no PIX, mas com maior rede de afiliados",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Hotmart",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Sem mensalidade; cobra taxa por venda (9,9% + R$ 1,00 em vendas > R$ 20; player Hotmart +R$ 2,49). PIX na hora; maior rede de afiliados do Brasil. Aceita digital + produto FISICO + assinaturas",
+      "quando_nao": [
+        "orcamento onde a diferenca de ~0,9pp no PIX pesa (Kiwify e mais barata no PIX)",
+        "loja de produto fisico (Shopify); publico internacional (MoR/Stripe)"
+      ],
+      "quando_usar": [
+        "cliente BR de infoproduto que quer lanca com rede de afiliados ou prioriza marca/reconhecimento",
+        "assinatura com recorrência madura (ecossistema de afiliados é o maior do Brasil)"
+      ],
+      "regiao": [
+        "BR"
+      ],
+      "tag": [
+        "Pagamento"
+      ],
+      "url": "https://hotmart.com/pt-br"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Plataforma BR (digital + fisico + eventos): taxa por venda 4,9% + R$ 2,49 — a mais barata entre as grandes; zero % para produtos ate R$ 30 (low ticket); selo RA1000 (nota 8,3/10)",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Eduzz",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Sem mensalidade; taxa por venda 4,9% + R$ 2,49; produtos ate R$ 30 com taxa de venda ZERO (so R$ 2,49 de transacao); selo RA1000 no ReclameAqui com nota 8,3/10 (1.284 reclamacoes)",
+      "quando_nao": [
+        "precisa do maior ecossistema de afiliados (Hotmart)",
+        "prioriza nota maxima (Monetizze 9,0 > Eduzz 8,3; ambos tem selo RA1000)"
+      ],
+      "quando_usar": [
+        "low ticket (produtos ate R$ 30) e quem quer a menor taxa percentual entre as grandes (4,9%)",
+        "vende digital + fisico + eventos numa plataforma so",
+        "quer selo RA1000 no ReclameAqui (reputacao maxima) com a menor taxa"
+      ],
+      "regiao": [
+        "BR"
+      ],
+      "tag": [
+        "Pagamento"
+      ],
+      "url": "https://www.eduzz.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Plataforma BR (fisico + digital, forte em afiliados): 7,9% + R$ 1,50 — 2a mais barata entre as grandes; RA1000 9,0; saque gratis",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Monetizze",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Sem mensalidade; 7,9% + R$ 1,50 por venda direta (+2% via afiliado); saque gratis; RA1000 nota 9,0 (232 reclamacoes, 94,5% resolvidas)",
+      "quando_nao": [
+        "menor taxa absoluta (Eduzz 4,9%)",
+        "infoproduto puro com PIX na hora e simplicidade (Kiwify)"
+      ],
+      "quando_usar": [
+        "quem vende fisico E digital com afiliados e quer taxa menor que Kiwify/Hotmart + reputacao RA1000",
+        "saque gratis e confiabilidade acima da media"
+      ],
+      "regiao": [
+        "BR"
+      ],
+      "tag": [
+        "Pagamento"
+      ],
+      "url": "https://www.monetizze.com.br"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Plataforma BR lider em produtos FISICOS (encapsulados/suplementos) + digital; 9,9% + R$ 1,00 (empata com Hotmart em %, fixo maior); RA1000 9,0; 2M afiliados",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Braip",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Sem mensalidade; 9,9% + R$ 1,00 por transacao; RA1000 nota 9,0 (652 reclamacoes); saque 24h",
+      "quando_nao": [
+        "fluxo de afiliados sensivel (ha reclamacoes no RA de comissoes nao pagas; politica bloqueia payout com chargeback > 1,5%) — prefira Hotmart/Monetizze",
+        "infoproduto puro (Kiwify/Eduzz cobram menos)"
+      ],
+      "quando_usar": [
+        "venda de produtos fisicos (especialmente encapsulados/suplementos) e marketing de afiliados de alta conversao (checkout de CRO)",
+        "saque 24h e plataforma feita para conversao"
+      ],
+      "regiao": [
+        "BR"
+      ],
+      "tag": [
+        "Pagamento"
+      ],
+      "url": "https://braip.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Processadora global de pagamentos; no Brasil aceita cartao nacional/internacional, boleto e PIX (via EBANX); exige CNPJ ativo; PIX so depois de 60 dias processando; RA 6,0/10 (Regular) no Reclame Aqui",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Stripe",
+      "perfil_minimo": "Intermediário",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Sem mensalidade; taxa por transacao (cartao ~2,99% + R$ 0,50 padrao Brasil; boleto/PIX taxa fixa). Requer CNPJ ativo + 60 dias processando para habilitar PIX",
+      "quando_nao": [
+        "cliente Iniciante sem CNPJ (Kiwify/Hotmart resolvem sem codigo)",
+        "publico 100% BR simples (Kiwify mais barata no PIX)",
+        "venda global sem estrutura para impostos (MoR — Lemon Squeezy/Gumroad — resolve)"
+      ],
+      "quando_usar": [
+        "cliente com CNPJ e apoio tecnico quer checkout no proprio dominio (Stripe Checkout/Payment Links/botao no Carrd)",
+        "precisa aceitar cartao internacional ou boleto/PIX com controle fino"
+      ],
+      "tag": [
+        "Pagamento"
+      ],
+      "url": "https://stripe.com/br"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Gateway BR do Mercado Livre: Checkout Pro (link/botão) + Checkout Transparente (integrado). Aceita PIX + cartão + boleto + débito + carteira digital (Mercado Pago). Maior ecossistema de pagamento da América Latina; taxas variam por bandeira/método/prazo",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "Mercado Pago",
+      "perfil_minimo": "Intermediário",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Sem mensalidade; taxa por venda varia conforme bandeira, meio de pagamento e prazo de recebimento (cartao ~2,99% + R$ 0,50 padrao; PIX/débito menor). 55.199 reclamacoes no Reclame Aqui (ago/2026, volume alto reflete tamanho do ecossistema); nota 8,0/10 últimos 6 meses, reputação Ótimo, 81,4% resolveu. Sem mensalidade fixa, mas as taxas são são MAIS altas que Kiwify/Hotmart/Eduzz/Monetizze para venda de infoproduto puro",
+      "quando_nao": [
+        "infoproduto puro PIX/cartão simples (Kiwify/Eduzz mais baratas e mais simples)",
+        "configuração sem código (Mercado Pago Checkout Pro exige conta verificada + 1 dia habilitação; Kiwify é mais rápido)",
+        "prioriza menor taxa por venda (Eduzz 4,9% < Mercado Pago 2,99% + R$ 0,50 na maioria dos cenários PIX)"
+      ],
+      "quando_usar": [
+        "cliente quer aceitar DÉBITO ou CARTEIRA DIGITAL Mercado Pago (Kiwify/Hotmart/Eduzz não aceitam débito)",
+        "cliente quer integração técnica mais profunda (Checkout Transparente, SDK, API) com Mercado Pago",
+        "cliente já recebe via Mercado Pago (freelancers, vendas no ML) e quer consolidar recebimentos",
+        "quer checkout com split de pagamento (marketplace multi-vendedor) nativo"
+      ],
+      "regiao": [
+        "BR"
+      ],
+      "tag": [
+        "Pagamento"
+      ],
+      "url": "https://www.mercadopago.com.br"
+    },
+    {
+      "custo_max": 30,
+      "custo_min": 0,
+      "descricao_curta": "AI builder da Vercel (Next.js/React/Tailwind); free tier com GitHub sync. ⚠️ deploy na Vercel Hobby (free) NÃO permite comercial — exige Vercel Pro US$ 20/mês OU exportar para Cloudflare Pages/Netlify",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "v0",
+      "perfil_minimo": "Avançado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Free: US$ 5 créditos/mês + 7 messages/dia + deploy Vercel (Hobby) + GitHub sync; ATENÇÃO: deploy na Vercel Hobby (free) NÃO permite uso comercial pelos Termos da Vercel — site que vende/procesa pagamento exige Vercel Pro US$ 20/mês OU exportar código e hospedar em Cloudflare Pages/Netlify (comercial permitido no free). v0 em si (gerar código) PERMITE comercial; restrição é do hosting.",
+      "quando_nao": [
+        "landing estática simples (Carrd/Notion Sites); SMB que quer templates prontos sem código (Wix); e-commerce sério (Shopify); cliente não técnico (Wix/Notion)."
+      ],
+      "quando_usar": [
+        "cliente quer site/app com código próprio (Next.js/React), custom domain grátis, GitHub sync, deploy production-grade.",
+        "Quando time tem familiaridade com React/Next.",
+        "Quando quer evitar mensalidade alta de Wix/Lovable mas aceita configuração técnico."
+      ],
+      "tag": [
+        "Site",
+        "Dev"
+      ],
+      "url": "https://v0.app"
+    },
+    {
+      "custo_max": 50,
+      "custo_min": 0,
+      "descricao_curta": "AI builder que gera código (React/TS) a partir de prompt; Pro US$ 25/mês libera custom domain + GitHub sync; ideal para MVP que vira app",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Lovable",
+      "perfil_minimo": "Avançado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Free: 5 créditos/dia (até 30/mês) + 20 Cloud credits/mês + 4 AI credits/mês; Pro US$ 25/mês libera 100 créditos + custom domain + GitHub sync; Business US$ 50/mês/+ libera SSO e team",
+      "quando_nao": [
+        "landing estática simples (Carrd); site institucional tradicional de SMB (Wix tem templates prontos); cliente não técnico que prefere drag-and-drop visual.",
+        "Créditos são finitos",
+        "projetos grandes podem esgotar antes de terminar."
+      ],
+      "quando_usar": [
+        "cliente quer um site COM funcionalidade além de landing (formulário de inscrição com lógica, área logada, painel admin, integração com banco de dados) sem escrever código.",
+        "Quando a landing vai evoluir para um app interativo.",
+        "Quando o cliente quer ter o código (exportável via GitHub)."
+      ],
+      "tag": [
+        "CMS",
+        "Dev",
+        "Site"
+      ],
+      "url": "https://lovable.dev"
+    },
+    {
+      "custo_max": 30,
+      "custo_min": 0,
+      "descricao_curta": "AI design agent (gera site por prompt, edicao visual de design com efeitos e interacoes); Basic US$ 10/mes = custom domain; Free sem custom domain e nao-comercial",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "Framer",
+      "perfil_minimo": "Intermediário",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Free: sem custom domain + uso NAO-comercial (500 creditos AI, 1 GB bandwidth, dominio framer.website); Basic US$ 10/mes = custom domain (.com gratis no anual) + 2 CMS collections; Pro US$ 30/mes = 10 CMS collections + staging/branching",
+      "quando_nao": [
+        "landing simples de 1 pagina (Carrd Pro Standard US$ 19/ano resolve)",
+        "SMB sem designer no time (Wix R$ 22/mes tem templates mais diretos)",
+        "orcamento apertado ou cliente Iniciante sem apetite visual",
+        "precisa de e-commerce real (Shopify) ou app com logica (Lovable/v0)"
+      ],
+      "quando_usar": [
+        "cliente/equipe com alguem de design (ou apetite visual) quer site com interacoes e efeitos premium + CMS, sem escrever codigo",
+        "freelancer/agencia mantendo o proprio site (publico-alvo oficial do Basic)",
+        "cliente quer template premium do marketplace + SEO solido + CMS simples e aceita ~US$ 10-30/mes"
+      ],
+      "tag": [
+        "Site"
+      ],
+      "tags_secundarios": [
+        "Design"
+      ],
+      "url": "https://www.framer.com"
+    },
+    {
+      "custo_max": 199,
+      "custo_min": 99,
+      "descricao_curta": "API oficial WhatsApp Business para chatbots e mensagens em massa",
+      "features": [
+        "chatbot",
+        "mensagens em massa",
+        "fila de atendimento",
+        "integradores (Zavu, Unnica)",
+        "requer aprovação Meta"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "BRL",
+      "nivel": 2,
+      "nome": "WhatsApp Business API",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": false,
+      "plano_free_limitacao": "Paga via integrador (R$ 99-199/mês). Requer aprovação Meta.",
+      "quando_nao": [
+        "atendimento simples de 1 pessoa (WhatsApp Business grátis resolve)",
+        "sem dev nem orçamento (requer integrador + aprovação Meta)"
+      ],
+      "quando_usar": [
+        "responder leads em escala (mensagens em massa, chatbots, fila de atendimento)",
+        "múltiplos atendentes simultâneos com resposta rápida automática",
+        "enviar notificações/confirmações automáticas por WhatsApp"
+      ],
+      "regiao": [
+        "BR",
+        "Global"
+      ],
+      "tag": [
+        "Atendimento",
+        "Automação"
+      ],
+      "tags_secundarios": [
+        "Dev"
+      ],
+      "url": "https://developers.facebook.com/docs/whatsapp"
+    },
+    {
+      "complementa": [],
+      "custo_max": 100,
+      "custo_min": 20,
+      "descricao_curta": "Builder+hosting no ChatGPT: site/app/jogo por prompt, com banco (D1), arquivos (R2), login por usuário e dados do próprio visitante.",
+      "features": [
+        "builder por prompt",
+        "hosting incluso",
+        "D1 database",
+        "R2 storage",
+        "Sign in with ChatGPT",
+        "dados por visitante",
+        "custom domain",
+        "convite externo nomeado"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 2,
+      "nome": "ChatGPT Sites",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": false,
+      "plano_free_limitacao": "Sem free: exige Plus (~US$20/mês), Pro, Business, Enterprise ou Edu. Fora Free/Go.",
+      "quando_nao": [
+        "cliente no Free/Go (sem acesso)",
+        "público externo sem conta ChatGPT (login e convite exigem conta ChatGPT)",
+        "e-commerce/checkout, SEO agressivo ou dados de saúde/cartão (proibidos na plataforma)",
+        "site institucional multi-página sério (prefira Wix/Hostinger)",
+        "landing de 1 página barata com domínio próprio (prefira Carrd)"
+      ],
+      "quando_usar": [
+        "protótipo, landing simples, microsite ou ferramenta interna sem sair do ChatGPT",
+        "cliente já paga Plus/Pro/Business (custo marginal zero)",
+        "página que mostra dado diferente por pessoa logada (Sign in + plugins)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Site"
+      ],
+      "tags_secundarios": [
+        "IA"
+      ],
+      "url": "https://learn.chatgpt.com/docs/sites"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Automação no-code entre apps (750+ integrações)",
+      "moeda": "USD",
+      "nivel": 3,
+      "nome": "Zapier",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Free: 100 tasks/mês (sem multi-step)",
+      "quando_nao": [
+        "volume alto de execuções"
+      ],
+      "quando_usar": [
+        "cliente quer automatizar integrações simples sem ninguém técnico.",
+        "Setup rápido, mas fica caro em escala."
+      ],
+      "tag": [
+        "Automação"
+      ],
+      "url": "https://zapier.com"
+    },
+    {
+      "custo_max": 50,
+      "custo_min": 20,
+      "descricao_curta": "n8n — automação visual low-code com 400+ integrações e o maior ecossistema de templates. Cloud sem plano gratuito permanente (Starter €20/mês anual); a versão grátis é auto-hospedada.",
+      "features": [
+        "workflows visuais",
+        "400+ integrações",
+        "nós de código JS/Python",
+        "templates",
+        "assistant IA em linguagem natural (1.600 créditos/mês no Starter)",
+        "self-host grátis (Community Edition)"
+      ],
+      "licenca": "Sustainable Use License",
+      "moeda": "EUR",
+      "nivel": 3,
+      "nome": "n8n",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": false,
+      "plano_free_limitacao": "Cloud NÃO tem plano gratuito permanente — só trial de 14 dias (1.000 execuções). Starter €20/mês anual (2.500 execuções; ≈R$ 130 com IOF quando o site exibe preço em BRL — cobrança oficial em EUR) até Pro €50/mês. A versão gratuita de verdade é a Community Edition auto-hospedada (N5).",
+      "quando_nao": [
+        "cliente precisa também de painéis internos/dashboards (Windmill tem App Builder)",
+        "volume muito baixo e time não-técnico (Zapier resolve mais simples)",
+        "cliente não tem servidor e não quer pagar plano cloud (Activepieces tem cloud free — N3)"
+      ],
+      "quando_usar": [
+        "automação multi-etapa onde quem configura não é técnico (canvas visual)",
+        "capturar leads de formulários/sites e gravar no CRM sem digitação manual",
+        "volume médio/alto de execuções (prefira sobre Zapier)",
+        "orçamento sensível com servidor disponível (self-host grátis ilimitado)",
+        "precisa do maior catálogo de templates prontos e de comunidade ativa"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "tag": [
+        "Automação"
+      ],
+      "tags_secundarios": [
+        "Dev"
+      ],
+      "url": "https://n8n.io"
+    },
+    {
+      "complementa": [],
+      "custo_max": 20,
+      "custo_min": 0,
+      "descricao_curta": "Activepieces — automação visual open-source (MIT) com 775 integrações, chat-to-automation e cloud grátis de 1.000 créditos/mês, com self-host ilimitado.",
+      "features": [
+        "775 integrações (6.759 ações)",
+        "chat-to-automation (linguagem natural)",
+        "cloud free 1.000 créditos/mês",
+        "self-host MIT ilimitado",
+        "1 clique via Hostinger",
+        "construtor de agentes de IA",
+        "MCP server com todas as peças",
+        "steps de código JS/Python"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 3,
+      "nome": "Activepieces",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Cloud Free US$ 0 para sempre, sem cartão: 1.000 créditos/mês (1 run = 1 crédito; passo de IA custa de 2 a 20 créditos), fluxos ilimitados, até 5 usuários, Chat to automation e MCP incluídos. Ao estourar a cota os fluxos seguem ligados e as execuções esperam a próxima reposição de créditos. Self-host Community Edition (MIT) ilimitado. Plus US$ 20/mês flat (10.000 créditos + BYO AI keys), Team US$ 200/mês.",
+      "quando_nao": [
+        "o n8n serve melhor (maior ecossistema de templates e comunidade) e o cliente aceita o Starter €20/mês",
+        "precisa de governança corporativa (SSO/SCIM, projetos, audit log) sem pagar plano Team/Ultimate",
+        "volume alto de execuções com IA pesada (a cota de créditos do plano free estoura rápido)",
+        "importar template pronto da comunidade é o critério principal (o n8n tem o maior ecossistema)"
+      ],
+      "quando_usar": [
+        "quer automação no-code com plano cloud gratuito permanente (a maioria dos concorrentes só oferece trial)",
+        "precisa do catálogo de integrações mais largo (775 peças)",
+        "quer montar o fluxo descrevendo em linguagem natural em vez de clicar nó por nó",
+        "quer poder migrar da cloud para o self-host sem trocar de ferramenta"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Automação"
+      ],
+      "tags_secundarios": [
+        "Dev"
+      ],
+      "url": "https://www.activepieces.com"
+    },
+    {
+      "complementa": [],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Automação com scripts (TS/Python/Go/Bash), workflows visuais e App Builder para painéis internos — cloud gratuita generosa.",
+      "features": [
+        "scripts TS/Python/Go/Bash",
+        "workflow visual",
+        "workflow as code",
+        "App Builder",
+        "secrets",
+        "assistente de IA"
+      ],
+      "licenca": "Apache-2.0",
+      "moeda": "USD",
+      "nivel": 3,
+      "nome": "Windmill",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Cloud com plano gratuito generoso.",
+      "quando_nao": [
+        "quem configura não é técnico (n8n/Zapier são mais amigáveis)",
+        "volume alto sem orçamento de cloud — considere self-host (N5)"
+      ],
+      "quando_usar": [
+        "cliente precisa de automação E painéis internos (dashboards, admin panels)",
+        "time de engenharia que prefere GitOps e workflow as code",
+        "segurança de chaves é prioridade (secrets management nativo)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Automação"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Base"
+      ],
+      "url": "https://windmill.dev"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Central de atendimento multicanal open-source (e-mail, chat, WhatsApp, Instagram, Telegram, Messenger). Hostinger oferece template VPS com Chatwoot pré-instalado (1 clique).",
+      "moeda": "USD",
+      "nivel": 3,
+      "nome": "Chatwoot",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente atende só pelo WhatsApp pessoal (WhatsApp Business grátis resolve)",
+        "precisa de IA/chatbot automatizado (é camada posterior à organização de fluxo)"
+      ],
+      "quando_usar": [
+        "cliente tem mensagens de cliente espalhadas em vários canais (e-mail, chat, WhatsApp, Instagram, Telegram, Messenger) e precisa organizar antes de automatizar",
+        "alternativa open-source a Intercom/Zendesk"
+      ],
+      "tag": [
+        "Atendimento"
+      ],
+      "url": "https://chatwoot.com"
+    },
+    {
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "CLI unificada para Drive, Gmail, Calendar, Sheets, Docs, Chat. 40+ agent skills inclusas.",
+      "moeda": "USD",
+      "nivel": 3,
+      "nome": "Google Workspace CLI (gws)",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Gratuito. Requer OAuth2 com conta Google.",
+      "quando_nao": [
+        "precisa integrar APIs não-Google (prefira Executor.sh, único catálogo para Google + outros)"
+      ],
+      "quando_usar": [
+        "time técnico que usa só Google Workspace e quer acesso direto via terminal ou agente — 40+ agent skills prontas, MCP nativo, sem servidor"
+      ],
+      "tag": [
+        "Dev"
+      ],
+      "url": "https://github.com/googleworkspace/cli"
+    },
+    {
+      "complementa": [],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Claude como membro do time no Slack: aprende com canais, age assincronamente e pode ser marcado como @Claude. Requer plano Team/Enterprise.",
+      "features": [
+        "Slack",
+        "@Claude",
+        "agente assíncrono",
+        "contexto de canais",
+        "DM",
+        "Team/Enterprise"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "Claude Tag",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Requer plano Claude Team/Enterprise.",
+      "quando_nao": [
+        "cliente sem Slack ou sem plano Claude Team/Enterprise",
+        "precisa de agente que atue fora do Slack (use Mercury Agent)"
+      ],
+      "quando_usar": [
+        "time usa Slack e quer IA integrada ao fluxo de trabalho diário (dúvidas, tickets, decisões)",
+        "suporte a DM com o bot e @menção em canais públicos",
+        "alternativa aos Workspace Agents e Gemini Managed Agents"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "IA"
+      ],
+      "tags_secundarios": [
+        "Atendimento",
+        "Dev"
+      ],
+      "url": "https://claude.ai"
+    },
+    {
+      "complementa": [
+        "ChatGPT Plugins (diretório)"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agentes compartilhados do time no ChatGPT/Slack: templates, apps+skills+MCP, agenda e API, com RBAC e analytics.",
+      "features": [
+        "agentes de fundo",
+        "Slack",
+        "templates",
+        "skills+arquivos+MCP",
+        "agendamento",
+        "API trigger",
+        "MCP Events (webhook, draft)",
+        "knowledge base",
+        "RBAC",
+        "analytics",
+        "Custom GPTs migram"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "ChatGPT Workspace Agents",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "GA em Business/Enterprise/Edu (fora Free/Go/Plus/Pro); incluso até 06/jul/2026, depois créditos à parte.",
+      "quando_nao": [
+        "cliente fora do Business/Enterprise/Edu (sem acesso em Free/Go/Plus/Pro)",
+        "precisa de agentes fora do ecossistema OpenAI",
+        "orçamento não comporta cobrança por créditos (vigora após jul/2026)"
+      ],
+      "quando_usar": [
+        "empresa no ChatGPT Business/Enterprise/Edu quer agentes de fundo em canais (Slack/ChatGPT)",
+        "rotina repetível com apps, arquivos e agenda (de template ou do zero, com preview antes de publicar)",
+        "substituir Custom GPTs organizacionais (aposentam 11/dez/2026)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "IA"
+      ],
+      "tags_secundarios": [
+        "Atendimento",
+        "Automação"
+      ],
+      "url": "https://chatgpt.com/features/workspace-agents/"
+    },
+    {
+      "complementa": [],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agentes gerenciados no Google Workspace com integração nativa a Gmail, Drive, Calendar e Docs — governança e segurança gerenciadas pelo Google.",
+      "features": [
+        "Gmail",
+        "Drive",
+        "Calendar",
+        "Docs",
+        "governança gerenciada",
+        "Google Chat",
+        "RAG nativo"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "Gemini Managed Agents",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Requer Google Workspace Enterprise.",
+      "quando_nao": [
+        "cliente sem Google Workspace Enterprise",
+        "precisa de multi-provedor/gateway (use Bifrost/Executor)"
+      ],
+      "quando_usar": [
+        "empresa usa Google Workspace e quer agentes dentro dos apps Google sem configurar integrações externas",
+        "RAG nativo sobre Drive/Gmail",
+        "@menção via Google Chat + governança gerenciada (sem gateway externo)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "IA"
+      ],
+      "tags_secundarios": [
+        "Atendimento",
+        "Dev"
+      ],
+      "url": "https://workspace.google.com"
+    },
+    {
+      "complementa": [
+        "PicoClaw"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agente multi-canal (CLI, Telegram, Discord, Slack, Signal) com skill system, autopilot e second brain — versão cloud.",
+      "features": [
+        "multi-canal",
+        "skill system",
+        "autopilot",
+        "second brain",
+        "CLI",
+        "Telegram",
+        "Discord",
+        "Slack",
+        "Signal"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "Mercury Agent",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "cliente quer agente gerenciado de prateleira (Claude Tag / Workspace Agents)",
+        "hardware mínimo self-host (use PicoClaw, N5)"
+      ],
+      "quando_usar": [
+        "agente que não fique preso a um único ecossistema (Slack vs ChatGPT)",
+        "skills modulares para múltiplos canais simultâneos",
+        "alternativa open-source a Claude Code/Codex"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Agente"
+      ],
+      "tags_secundarios": [
+        "Orquestrador",
+        "Dev"
+      ],
+      "url": "https://mercuryagent.sh"
+    },
+    {
+      "complementa": [
+        "multica.ai"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Hub central de agentes de IA (73k+ estrelas): agent groups, workspace com RBAC, memória, RAG, agendamento cron e deploy via Docker.",
+      "features": [
+        "agent groups",
+        "RBAC",
+        "memória",
+        "RAG",
+        "cron",
+        "Docker",
+        "73k+ estrelas",
+        "Discord",
+        "Slack",
+        "Feishu"
+      ],
+      "licenca": "LobeHub Community License",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "LobeHub",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "chat avulso simples com um modelo só (o app do provedor basta, sem hub)",
+        "foco em gestão de tarefas de engenharia (use multica.ai)"
+      ],
+      "quando_usar": [
+        "time quer um hub central onde múltiplos agentes trabalham juntos com contexto compartilhado",
+        "orquestrar agentes (pesquisa, escrita, código) com permissões e histórico"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Agente"
+      ],
+      "tags_secundarios": [
+        "Orquestrador",
+        "Dev",
+        "IA"
+      ],
+      "url": "https://lobehub.com"
+    },
+    {
+      "complementa": [
+        "OpenHands"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Gestão de coding agents como membros da equipe de engenharia: conecta Claude Code/Codex/Cursor a Issues, boards, status e Skills reutilizáveis — daemon local + servidor.",
+      "features": [
+        "coding agents",
+        "Issues",
+        "boards",
+        "Skills reutilizáveis",
+        "daemon local",
+        "self-host Docker",
+        "Slack"
+      ],
+      "licenca": "Apache-2.0",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "multica.ai",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": null,
+      "quando_nao": [
+        "time sem coding agents",
+        "chat-driven simples (use LobeHub ou Mercury)"
+      ],
+      "quando_usar": [
+        "time de engenharia que já usa coding agents e quer gerenciá-los como força de trabalho formal (Issues, atribuição, status)",
+        "múltiplos agentes e repositórios com visibilidade para o tech lead",
+        "Skills como memória organizacional do time"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Orquestrador"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Agente"
+      ],
+      "url": "https://multica.ai"
+    },
+    {
+      "complementa": [
+        "multica.ai",
+        "Executor"
+      ],
+      "custo_max": 20,
+      "custo_min": 0,
+      "descricao_curta": "Agent Canvas: control center self-hosted/cloud para coding agents (ACP) e automations — cron ou webhook, pre-built Slack/GitHub/Linear/Notion, BYOM.",
+      "features": [
+        "ACP",
+        "automations",
+        "cron",
+        "webhooks",
+        "BYOM",
+        "self-host",
+        "cloud",
+        "Slack",
+        "GitHub",
+        "Linear",
+        "Notion"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "OpenHands",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "MIT self-host $0 (só LLM API); Cloud free tier; planos cloud ~$20/mo (BYOK ou modelos a custo).",
+      "quando_nao": [
+        "cliente sem capacidade técnica de dev (agents, backends, automações)",
+        "automação de fluxos não-dev (use n8n/Zapier, N3)",
+        "precisa de agente de prateleira (ChatGPT Workspace Agents / Claude Tag)"
+      ],
+      "quando_usar": [
+        "time de engenharia que quer agents rodando de forma contínua e automatizada (relatórios periódicos, auto-review de PRs, decomposição de issues)",
+        "painel único para múltiplos agents/backends (Claude Code/Codex) via ACP",
+        "automations cron/webhook com pre-built Slack/GitHub/Linear/Notion"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Orquestrador",
+        "Dev"
+      ],
+      "tags_secundarios": [
+        "Agente",
+        "Automação"
+      ],
+      "url": "https://github.com/OpenHands/OpenHands"
+    },
+    {
+      "complementa": [
+        "n8n",
+        "Bifrost",
+        "gws CLI",
+        "OpenTag"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Catalogo centralizado de integracoes (MCP/OpenAPI/GraphQL) para agentes de IA, com autenticacao e politicas por ferramenta. BYOK obrigatório.",
+      "features": [
+        "MCP gateway",
+        "OpenAPI import",
+        "GraphQL import",
+        "JS sandbox",
+        "BYOK",
+        "policies per tool",
+        "audit logs",
+        "MIT self-host"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "Executor",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Free tier cloud. Self-host MIT.",
+      "quando_nao": [
+        "só precisa de Google Workspace (gws CLI resolve)",
+        "1 agente + 1 integração simples (MCP direto do agente basta)",
+        "cliente não tem conta em nenhum sistema interno (precisa Treg, não Executor)"
+      ],
+      "quando_usar": [
+        "cliente tem agentes que acessam sistemas reais (CRM, planilhas, e-mail, banco) sem expor chaves",
+        "múltiplos agentes compartilhando o mesmo catálogo de tools",
+        "skills de IA que precisam de tools externas sem chaves no prompt",
+        "BYOK é aceitável (cliente tem as contas)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Gateway"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Orquestrador"
+      ],
+      "url": "https://executor.sh"
+    },
+    {
+      "complementa": [
+        "n8n",
+        "Executor",
+        "Treg"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "AI Gateway enterprise: LLM gateway (23+ provedores, fallback, custo) + MCP Gateway (agrega tools de múltiplos servidores MCP num endpoint único com autenticação, filtro e health monitoring).",
+      "features": [
+        "LLM gateway (23+ provedores)",
+        "MCP Gateway (agrega servidores MCP, filtro por VK, health monitoring)",
+        "MCP Server Library (catálogo curado de servidores MCP com sync e busca)",
+        "fallback automático entre provedores",
+        "virtual keys com orçamento independente",
+        "guardrails e SSO",
+        "observabilidade OpenTelemetry",
+        "54x mais rápido que LiteLLM",
+        "drop-in replacement (1 linha)",
+        "Apache 2.0"
+      ],
+      "licenca": "Apache-2.0",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "Bifrost",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Self-host Apache 2.0. Cloud Enterprise com 14 dias grátis.",
+      "quando_nao": [
+        "pessoa física/uso pessoal (é opção empresarial)",
+        "só usa 1 provedor LLM E não precisa de observabilidade/custo nem de tools MCP",
+        "precisa de orquestração de workflows (use n8n, não Bifrost)"
+      ],
+      "quando_usar": [
+        "time usa múltiplos LLMs e quer proxy único com fallback entre provedores",
+        "precisa expor ferramentas MCP de múltiplos servidores por um único endpoint (/mcp)",
+        "controle de custo por time/chave virtual + observabilidade (latência, erro, gasto) — vale mesmo com 1 LLM só",
+        "governança central (guardrails, SSO, virtual keys com filtro de tools)",
+        "drop-in replacement de SDK (muda uma linha do cliente)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [
+        "LiteLLM"
+      ],
+      "substituido_por": [],
+      "tag": [
+        "Gateway"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Orquestrador"
+      ],
+      "url": "https://getmaxim.ai/bifrost"
+    },
+    {
+      "complementa": [
+        "n8n",
+        "Executor",
+        "Bifrost"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Connector layer open-source (Apache-2.0) que conecta 840+ provedores SaaS a agentes de IA via MCP, HTTP/OpenAPI, SDK e CLI, com OAuth centralizado. Alternativa self-host ao Composio/Pipedream.",
+      "features": [
+        "OAuth centralizado (conta do usuário conectada 1x, tokens fora do prompt)",
+        "840+ provedores / 8.300+ actions pré-construídas",
+        "MCP server",
+        "HTTP/OpenAPI",
+        "SDK e CLI",
+        "self-host Apache-2.0",
+        "Cloudflare Workers/D1/R2",
+        "web console + runtime tokens"
+      ],
+      "licenca": "Apache-2.0",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "open-connector",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Apache-2.0. Self-host gratuito (local ou Cloudflare Workers/D1/R2); paga só infraestrutura.",
+      "quando_nao": [
+        "cliente não é dev e não tem quem faça o deploy self-host (prefira Executor.sh na cloud)",
+        "time não tem quem operar self-host E não tem assinatura dos provedores (use catálogo pré-pago pay-per-call: Treg para SEO/marketing, Monid para generalista/mídia)",
+        "só Google Workspace (gws CLI resolve)",
+        "1 agente + 1 integração simples (MCP direto do agente basta)"
+      ],
+      "quando_usar": [
+        "agentes precisam agir em SaaS do usuário (GitHub, Gmail, Notion, Sheets) com OAuth da própria conta",
+        "quer catálogo de integrações self-host sem custo por chamada (alternativa open-source ao Composio)",
+        "time dev consegue rodar em Cloudflare Workers/D1/R2 ou local",
+        "precisa expor as mesmas tools via MCP, HTTP/OpenAPI, SDK e CLI"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [
+        "Composio"
+      ],
+      "substituido_por": [],
+      "tag": [
+        "Gateway"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Orquestrador"
+      ],
+      "url": "https://github.com/oomol-lab/open-connector"
+    },
+    {
+      "complementa": [
+        "Executor",
+        "Bifrost",
+        "n8n"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "OpenRouter for agent tools: ~2.617 endpoints / 42 provedores (SEO, ads, social, scraping, lead enrichment, AI visibility) com credenciais injetadas no servidor. MCP nativo (6 tools), CLI sandbox com uid isolation + egress allow-list.",
+      "features": [
+        "catálogo pré-pago",
+        "2.617 endpoints",
+        "42 provedores",
+        "BYOK opt-in",
+        "pay-per-call",
+        "MCP nativo",
+        "CLI sandbox",
+        "uid isolation",
+        "egress allow-list",
+        "Fernet encryption"
+      ],
+      "licenca": "Apache-2.0+termos",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "Treg",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "$1.00 de crédito inicial por time novo (pay-per-call depois, frações de centavo por chamada). Self-host Apache 2.0 (instalação interna do time é permitida). Termos adicionais proíbem revender como SaaS/managed/embedded a terceiros.",
+      "quando_nao": [
+        "cliente Iniciante/Usuário de IA (sem Claude Code/Cursor/Codex nem fluência com billing por chamada)",
+        "cliente já assina Semrush/Moz/Apollo/Hunter (BYOK direto é mais barato)",
+        "só precisa de sistemas internos (GitHub, Jira, Stripe) — Executor resolve",
+        "só precisa de Google Workspace — gws CLI é mais direto"
+      ],
+      "quando_usar": [
+        "marketing/growth/SEO precisa enriquecer leads ou auditar backlinks sem assinar 5+ SaaS caros",
+        "precisa de AI visibility (AI Overview citations, Perplexity, Reddit)",
+        "dev/tech quer rodar binários nativos (Stripe CLI, gh, gcloud) sem a chave na máquina",
+        "testar 1-2 chamadas de API cara antes de assinar (pay-per-call)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Gateway"
+      ],
+      "tags_secundarios": [
+        "SEO",
+        "Sales",
+        "Marketing",
+        "Analytics"
+      ],
+      "url": "https://treg.to"
+    },
+    {
+      "complementa": [
+        "Executor",
+        "Bifrost",
+        "n8n"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "OpenRouter for agent tools generalista: 1.700+ tools em 55+ provedores (busca web, scraping, enrichment, social, reviews, geração de vídeo/imagem/voz) com uma chave e um saldo. Skill + MCP remoto + CLI, health e latência ao vivo por endpoint.",
+      "features": [
+        "1.700+ tools",
+        "55+ provedores",
+        "pay-per-call",
+        "discover/inspect gratuitos",
+        "MCP remoto",
+        "CLI própria",
+        "health ao vivo",
+        "p50/p95 por endpoint",
+        "sfs staging (1 GB free)",
+        "BYOK opt-in"
+      ],
+      "licenca": "MIT (repo conectores); plataforma hosted proprietária",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "Monid",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "$1.00 de crédito inicial para conta nova (pay-per-call depois, ex.: $0.0013 por chamada). discover e inspect são gratuitos; só run consome saldo.",
+      "quando_nao": [
+        "cliente Iniciante/Usuário de IA (sem Claude Code/Cursor/Codex nem fluência com billing por chamada)",
+        "cliente já tem chave própria do provedor (BYOK/chave direta é mais barato)",
+        "só precisa de sistemas internos (GitHub, Jira, Stripe) — Executor resolve",
+        "profundidade em SEO/marketing (backlinks, AI visibility) — Treg tem catálogo maior",
+        "só precisa de Google Workspace — gws CLI é mais direto"
+      ],
+      "quando_usar": [
+        "agente precisa gerar mídia (vídeo, imagem, voz) sem assinar 3+ SaaS caros (pay-per-call por geração)",
+        "agente precisa de dado web variado (scraping, enrichment, reviews, social) sem abrir conta em cada provedor",
+        "endpoint recebe só URL pública e o input é arquivo local (provedor sfs com 1 GB free faz staging)",
+        "testar 1-2 chamadas de API cara antes de assinar (pay-per-call)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Gateway"
+      ],
+      "tags_secundarios": [
+        "Marketing",
+        "Sales",
+        "Analytics",
+        "Design"
+      ],
+      "url": "https://monid.ai"
+    },
+    {
+      "complementa": [
+        "n8n",
+        "Executor",
+        "Bifrost",
+        "Treg"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Gateway local-first entre threads do time e coding agents: menciona @opentag no Slack/GitHub, roda Claude Code/Codex local e responde com evidencia.",
+      "features": [
+        "ACP",
+        "local-first",
+        "@opentag",
+        "audit ledger",
+        "evidência verificável",
+        "receipt de aprovação",
+        "Slack",
+        "GitHub",
+        "GitLab",
+        "Linear"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "OpenTag",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "MIT $0, 100% local (sem cloud). Requer Node 22.14+ e subscricao dos coding agents que o time ja usa.",
+      "quando_nao": [
+        "time sem dev pra instalar (npm global + Node 22.14+)",
+        "quer agente de prateleira (para isso existe Mercury Agent)",
+        "precisa de SLA/suporte (é 100% local, sem cloud)"
+      ],
+      "quando_usar": [
+        "time de engenharia vive em Slack/GitHub e quer coding agents a partir das conversas",
+        "pedido vira PR real com aprovação humana no meio",
+        "privacidade conta (código, credenciais e traces nunca saem da máquina)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Gateway"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Orquestrador"
+      ],
+      "url": "https://github.com/amplifthq/opentag"
+    },
+    {
+      "complementa": [
+        "Playwright MCP",
+        "Browser-Use",
+        "Vercel agent-browser"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Browser anti-detect (Camoufox = Firefox com fingerprint spoofing em C++) exposto via REST + MCP. Para agentes que precisam raspar sites que bloqueiam Playwright/Chrome headless.",
+      "features": [
+        "Camoufox engine",
+        "C++ fingerprint spoofing",
+        "REST API",
+        "MCP server",
+        "accessibility snapshot",
+        "element refs estáveis",
+        "search macros",
+        "yt-dlp transcript",
+        "VNC plugin",
+        "OpenClaw plugin"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "camofox-browser",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "MIT. Self-host. Requer Docker ou VPS (binário ~300MB no primeiro start). Não é SaaS gerenciado — o cliente roda a infra.",
+      "quando_nao": [
+        "site não tem anti-bot (Playwright resolve em ~90% dos casos)",
+        "cliente Iniciante/Usuário de IA (sem Docker/VPS)",
+        "existe API pública (use a API — mais barato e legal)",
+        "operação que viola ToS do site-alvo sem justificativa"
+      ],
+      "quando_usar": [
+        "site bloqueia Playwright/Chrome headless consistentemente",
+        "scraping de SERPs, ads (Meta Ad Library), preços de e-commerce",
+        "QA de produto com WAF/bot protection próprio",
+        "enriquecimento em massa (LinkedIn, Apollo, Crunchbase) com Cloudflare"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Browser"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Marketing"
+      ],
+      "url": "https://github.com/jo-inc/camofox-browser"
+    },
+    {
+      "complementa": [
+        "Executor",
+        "Bifrost",
+        "n8n",
+        "OpenHands",
+        "OpenTag"
+      ],
+      "custo_max": 40,
+      "custo_min": 0,
+      "descricao_curta": "Agentic OS privado (MIT, 228 stars): ambiente guardrailed onde agents constroem harnesses/SOPs e viram Rome Apps persistentes — Cloud preview + self-host Docker 1 comando.",
+      "features": [
+        "agentic OS guardrailed",
+        "Rome Apps (Actions/Agents/Skills/Hooks/Web UI/DB)",
+        "persistent workflows & memory",
+        "self-host Docker 1 comando",
+        "MIT 228 stars",
+        "BYOM Claude Code/Codex",
+        "App Store compartilhável",
+        "pnpm monorepo"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "Rome OS",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Free no Mac próprio; self-host Docker MIT grátis (localhost:7663, volumes persistentes); Pro US$20/mês (2 CPU + 2GB, hosted), Max US$40/mês (4 CPU + 4GB, hosted), Enterprise custom (deploy no seu servidor) — Cloud em preview.",
+      "quando_nao": [
+        "precisa de agente pronto de prateleira sem configuração (prefira Mercury Agent cloud ou Claude Tag/Workspace Agents)",
+        "time sem capacidade para Docker/infra e quer SaaS simples estável — Rome Cloud ainda em preview (228 stars, verificado ago/2026)",
+        "só precisa de automação determinística entre SaaS (use n8n/Zapier, N3) ou gateway puro de tools (Executor/Bifrost) — Rome é OS completo, overkill"
+      ],
+      "quando_usar": [
+        "time quer OS agêntico privado onde colaboração humano+agente compõe (agents constroem harnesses/SOPs/workflows e viram Apps reutilizáveis — inbox, code review loop, price tracker)",
+        "precisa de Apps persistentes com interface própria, dados e workflows que sobrevivem à sessão (não chat descartável) — Apps com Actions/Agents/Skills/Hooks/Web UI & APIs/DB",
+        "quer self-host MIT com controle total de dados (Docker 1 comando, localhost:7663) ou Cloud hosted Pro/Max sem lock-in de LLM (BYOM: Claude Code/Codex/Cursor)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Orquestrador"
+      ],
+      "tags_secundarios": [
+        "Agente",
+        "Dev",
+        "Automação"
+      ],
+      "url": "https://romeos.cc"
+    },
+    {
+      "complementa": [],
+      "custo_max": 500,
+      "custo_min": 100,
+      "descricao_curta": "Agente always-on com computador+navegador próprios na nuvem, memória entre conversas e 4.000+ apps via plugins; primeiro dot incluso no plano.",
+      "features": [
+        "always-on",
+        "tarefas agendadas",
+        "cloud computer",
+        "memória entre conversas",
+        "4.000+ apps via plugins",
+        "Custom Rules",
+        "Auto-review",
+        "Slack/Teams",
+        "chamada de voz",
+        "proactive research read-only"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "ChatGPT Dots",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": false,
+      "plano_free_limitacao": "Sem free: exige Pro (US$100+/mês), Business Premium (~US$100/user/mês) ou Enterprise (admin habilita). Fora Free/Go/Plus.",
+      "quando_nao": [
+        "cliente no Free/Go/Plus (sem acesso) ou menor de 18 anos",
+        "dados que não podem sair da infra (prefira Mercury self-host/PicoClaw, N5)",
+        "orquestração de coding agents com governança de engenharia (prefira multica/OpenHands/OpenTag)",
+        "volume alto determinístico (prefira n8n/Windmill, N3)"
+      ],
+      "quando_usar": [
+        "responsabilidade contínua com supervisão (monitorar, acompanhar, manter material atualizado)",
+        "cliente já paga Pro/Business Premium/Enterprise e vive no ChatGPT",
+        "delegar rotina sem montar infra (sem Docker/servidor)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Agente"
+      ],
+      "tags_secundarios": [
+        "Orquestrador",
+        "IA"
+      ],
+      "url": "https://chatgpt.com/features/dots/"
+    },
+    {
+      "complementa": [
+        "ChatGPT Dots"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Diretório de skills+apps que conecta o ChatGPT a Slack, Drive, Jira e milhares de ferramentas, com permissões por usuário e auditoria.",
+      "features": [
+        "diretório de plugins",
+        "skills+apps",
+        "permissão por usuário",
+        "RBAC",
+        "audit logs",
+        "custom MCP apps",
+        "MCP Events (webhook, rollout)",
+        "company knowledge",
+        "Sign in with ChatGPT"
+      ],
+      "licenca": "Proprietary",
+      "moeda": "USD",
+      "nivel": 4,
+      "nome": "ChatGPT Plugins (diretório)",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Diretório acessível inclusive no Free; plugins específicos e custom apps podem exigir plano pago; Business on by default, Enterprise requer habilitação do admin.",
+      "quando_nao": [
+        "só precisa conversar (o chat base resolve, sem plugin)",
+        "automação determinística de alto volume (prefira n8n/Windmill, N3)",
+        "gateway multi-LLM com fallback e custo (prefira Bifrost)"
+      ],
+      "quando_usar": [
+        "ChatGPT precisa ler/agir nos sistemas que o time já usa (CRM, docs, código, analytics)",
+        "workspace quer padronizar integrações com permissão por usuário e log de auditoria",
+        "conectar base interna via custom app MCP (developer mode)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "IA"
+      ],
+      "tags_secundarios": [
+        "Gateway",
+        "Automação"
+      ],
+      "url": "https://chatgpt.com/features/plugins/"
+    },
+    {
+      "complementa": [],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Automação + painéis internos self-host (scripts TS/Python/Go/Bash, App Builder, GitOps) sem limite de execução — paga só infra.",
+      "features": [
+        "self-host",
+        "App Builder",
+        "workflow as code",
+        "GitOps",
+        "scripts TS/Python/Go/Bash",
+        "secrets management",
+        "dashboards internos"
+      ],
+      "licenca": "Apache-2.0",
+      "moeda": "USD",
+      "nivel": 5,
+      "nome": "Windmill self-host",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Self-host grátis (Apache-2.0/AGPLv3 dual); paga só infra/VPS.",
+      "quando_nao": [
+        "time sem capacidade de infra (Docker/servidor)",
+        "volume baixo que não justifica manter servidor (use Windmill cloud, N3)"
+      ],
+      "quando_usar": [
+        "cliente precisa de automação + painéis internos (dashboards) com dados sensíveis",
+        "flexibilidade máxima de scripts customizados sem limite de execução",
+        "time de engenharia que prefere GitOps e workflow as code"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Automação"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Orquestrador"
+      ],
+      "url": "https://github.com/windmill-labs/windmill"
+    },
+    {
+      "complementa": [
+        "PicoClaw"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Agente multi-canal (Slack/Discord/Telegram/Signal/CLI) self-host na infra do cliente — mesma skill system, autopilot e second brain do cloud (N4).",
+      "features": [
+        "multi-canal",
+        "skill system",
+        "autopilot",
+        "second brain",
+        "daemon 24/7",
+        "Slack",
+        "Discord",
+        "Telegram",
+        "Signal",
+        "CLI"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 5,
+      "nome": "Mercury Agent self-host",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "MIT $0; paga só LLM API e infra (daemon no servidor do cliente).",
+      "quando_nao": [
+        "cliente sem capacidade técnica para manter daemon/servidor (use cloud N4)",
+        "hardware mínimo (Pi/Android) — PicoClaw é mais leve"
+      ],
+      "quando_usar": [
+        "cliente testou na cloud (N4) e quer migrar para self-host por custo, latência ou dados sensíveis",
+        "quer operar sem dependência de nuvem (roda 24/7 como daemon)",
+        "precisa de agente multi-canal com skill system na própria infra"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Agente"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Orquestrador"
+      ],
+      "url": "https://mercuryagent.sh"
+    },
+    {
+      "complementa": [
+        "Mercury Agent self-host"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Assistente pessoal de IA ultra-leve em Go: single binary <10MB RAM, 16+ canais, roda em $10 Pi/RISC-V/Android, self-host privado.",
+      "features": [
+        "single binary",
+        "<10MB RAM",
+        "16+ canais",
+        "multi-LLM",
+        "memória de longo prazo",
+        "cron",
+        "web search",
+        "code assistant",
+        "gateway MCP/REST"
+      ],
+      "licenca": "MIT-compatible",
+      "moeda": "USD",
+      "nivel": 5,
+      "nome": "PicoClaw",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "MIT-compatible, $0; paga só LLM API (OpenAI, Claude, DeepSeek, Gemini, Ollama local...).",
+      "quando_nao": [
+        "precisa de memória estruturada (Second Brain), skill system rico ou 31+ tools (use Mercury Agent)",
+        "precisa de orquestração de coding agents (use Multica) ou automações de agents (OpenHands)"
+      ],
+      "quando_usar": [
+        "agente pessoal 24/7 com privacidade total em hardware barato (Pi/RISC-V/Android)",
+        "canais asiáticos (QQ, LINE, WeCom, DingTalk, Feishu) cobertos nativamente",
+        "gateway mode: expor IA via MCP/REST para outros agents"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Agente"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Orquestrador"
+      ],
+      "url": "https://picoclaw.io"
+    },
+    {
+      "complementa": [],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Framework TypeScript para agentes de chat multi-usuário em canais compartilhados (Slack/Discord/Telegram) com aprovações, auditoria e ferramentas em sandbox.",
+      "features": [
+        "multi-usuário",
+        "aprovações",
+        "auditoria",
+        "sandbox Docker",
+        "memória SQLite",
+        "segredos",
+        "jobs agendados",
+        "painel admin"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 5,
+      "nome": "heypi",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "MIT $0; paga só infra (Node + SQLite) e LLM API.",
+      "quando_nao": [
+        "profissional individual (sem equipe) — prefira assistentes single-player",
+        "sem capacidade técnica para Node.js/Docker"
+      ],
+      "quando_usar": [
+        "equipe usa Slack/Discord/Telegram e quer um agente de IA compartilhado no canal",
+        "precisa de governança (aprovações antes de ações sensíveis) e auditoria",
+        "dados no seu servidor (auto-hospedado)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Agente"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Orquestrador"
+      ],
+      "url": "https://heypi.dev"
+    },
+    {
+      "complementa": [
+        "OpenHands"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Orquestrador multi-agente para dev software: agents plan, code, review e fazem ship de software em worktrees isolados.",
+      "features": [
+        "multi-agente",
+        "plan",
+        "code",
+        "review",
+        "ship",
+        "worktrees isolados"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 5,
+      "nome": "RunFusion",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "MIT $0; paga só LLM API e infra.",
+      "quando_nao": [
+        "time sem devs/capacidade de operar agentes de desenvolvimento"
+      ],
+      "quando_usar": [
+        "time de desenvolvimento quer automatizar parte do ciclo de desenvolvimento (plan, code, review, ship) em background",
+        "agents trabalhando em worktrees isolados sem interferir no trabalho humano"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Dev"
+      ],
+      "tags_secundarios": [
+        "Orquestrador",
+        "Agente"
+      ],
+      "url": "https://github.com/Runfusion/Fusion"
+    },
+    {
+      "complementa": [
+        "Cal.com"
+      ],
+      "custo_max": 50,
+      "custo_min": 0,
+      "descricao_curta": "Cal.com auto-hospedado (Docker): mesma plataforma de agendamento do N1 na sua infra — controle total de dados.",
+      "features": [
+        "self-host",
+        "Docker",
+        "booking",
+        "sincroniza calendário",
+        "Stripe",
+        "Zoom/Meet/Cal Video"
+      ],
+      "licenca": "MIT",
+      "moeda": "BRL",
+      "nivel": 5,
+      "nome": "Cal.com self-host",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Self-host é grátis. VPS R$ 50/mês.",
+      "quando_nao": [
+        "cliente sem capacidade de infra (Docker/VPS) — use Cal.com cloud (N1)",
+        "volume baixo (o N1 free resolve)"
+      ],
+      "quando_usar": [
+        "agendamento com dados sensíveis (controle total, sem dependência de SaaS)",
+        "branding completo / customização ilimitada",
+        "volume alto de bookings que justifica manter a infra própria"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Agenda",
+        "Dev"
+      ],
+      "tags_secundarios": [
+        "Base"
+      ],
+      "url": "https://github.com/calcom/cal.com"
+    },
+    {
+      "complementa": [],
+      "custo_max": 50,
+      "custo_min": 0,
+      "descricao_curta": "n8n auto-hospedado: mesma automação visual do N3, sem limite de execução e com dados no seu servidor. Hostinger oferece instalação de 1 clique (VPS KVM, a partir de R$ 30/mês), sem necessidade de Docker.",
+      "features": [
+        "self-host",
+        "1 clique via Hostinger",
+        "visual workflow",
+        "webhooks",
+        "execuções ilimitadas"
+      ],
+      "licenca": "Sustainable Use License",
+      "moeda": "BRL",
+      "nivel": 5,
+      "nome": "n8n self-host",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Self-host é grátis. VPS a partir de R$ 30/mês (Hostinger com instalação de 1 clique).",
+      "quando_nao": [
+        "sem capacidade de infra E sem budget mínimo de VPS — use Activepieces cloud free (N3) ou o Starter do n8n"
+      ],
+      "quando_usar": [
+        "volume alto de execuções que estoura o plano cloud Starter (N3)",
+        "dados sensíveis que não podem sair da infra do cliente"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Automação",
+        "Dev"
+      ],
+      "tags_secundarios": [
+        "Orquestrador"
+      ],
+      "url": "https://github.com/n8n-io/n8n"
+    },
+    {
+      "complementa": [],
+      "custo_max": 30,
+      "custo_min": 0,
+      "descricao_curta": "Activepieces auto-hospedado (MIT): 775 integrações, chat-to-automation e execuções ilimitadas sem custo de licença. Hostinger tem template Docker de 1 clique a partir de R$ 29,99/mês.",
+      "features": [
+        "self-host MIT",
+        "775 integrações",
+        "1 clique via Hostinger",
+        "chat-to-automation",
+        "execuções ilimitadas",
+        "MCP server com todas as peças",
+        "steps de código JS/Python"
+      ],
+      "licenca": "MIT",
+      "moeda": "BRL",
+      "nivel": 5,
+      "nome": "Activepieces self-host",
+      "perfil_minimo": "Iniciante",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Community Edition (MIT): software grátis, execuções ilimitadas e todas as 775 integrações. Só se paga o servidor — VPS Hostinger KVM 1 a partir de R$ 29,99/mês (24 meses; renovação R$ 59,99/mês) com template Docker de 1 clique.",
+      "quando_nao": [
+        "sem servidor e sem orçamento de VPS — use Activepieces cloud free (N3)",
+        "precisa de SSO/SCIM, projetos e audit log (features EE pagas)",
+        "a equipe exige o ecossistema de templates e a comunidade maiores do n8n"
+      ],
+      "quando_usar": [
+        "quer automação self-hosted sem custo de licença e sem limite de execuções",
+        "credenciais e dados do cliente não podem sair da própria infra",
+        "quer o mesmo produto que o cliente já usa na cloud, só que no servidor dele",
+        "cliente não tem容器 Docker: a Hostinger instala com 1 clique"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Automação",
+        "Dev"
+      ],
+      "tags_secundarios": [
+        "Dev",
+        "Orquestrador"
+      ],
+      "url": "https://github.com/activepieces/activepieces"
+    },
+    {
+      "complementa": [],
+      "custo_max": 50,
+      "custo_min": 0,
+      "descricao_curta": "Chat interno self-host (37signals, MIT): salas, DMs, @menções, arquivos e busca num container Docker; sem mensalidade por usuário.",
+      "features": [
+        "self-host Docker",
+        "salas com controle de acesso",
+        "DMs",
+        "@menções",
+        "arquivos com preview",
+        "busca",
+        "Web Push",
+        "PWA mobile",
+        "bot API HTTP",
+        "MIT sem assinatura"
+      ],
+      "licenca": "MIT",
+      "moeda": "BRL",
+      "nivel": 5,
+      "nome": "Campfire (ONCE)",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Software 100% grátis (MIT, sem assinatura); paga só o servidor (VPS ~R$50/mês)",
+      "quando_nao": [
+        "time depende de integrações (Jira, GitHub, PagerDuty) ou threads (prefira Slack/Mattermost)",
+        "precisa de app mobile nativo, SSO/LDAP ou auditoria/compliance (inexistentes)",
+        "ninguém para cuidar de servidor, backup e updates (prefira Slack cloud, N1)"
+      ],
+      "quando_usar": [
+        "time quer chat interno próprio sem mensalidade por usuário (fuga do Slack/Teams)",
+        "dados precisam ficar no próprio servidor (inclusive rede isolada/air-gap)",
+        "alguém consegue operar um VPS (instalação em 1 comando, updates automáticos)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Atendimento"
+      ],
+      "tags_secundarios": [
+        "Dev"
+      ],
+      "url": "https://once.com/campfire"
+    },
+    {
+      "complementa": [
+        "Postiz"
+      ],
+      "custo_max": 249,
+      "custo_min": 0,
+      "descricao_curta": "Gestão de redes sociais open-source (AGPL) para agências e times multi-marca: calendário, 45+ canais, designer de imagem/vídeo embutido, analytics e inbox — self-host ou cloud.",
+      "features": [
+        "calendário visual",
+        "45+ canais",
+        "designer imagem+vídeo",
+        "AI Designer",
+        "BYOK 31 provedores",
+        "inbox de comentários",
+        "analytics persistido",
+        "RSS auto-post",
+        "webhooks",
+        "API + MCP + SDK",
+        "multi-marca (Brand Studio)",
+        "campanhas com relatório de cliente"
+      ],
+      "licenca": "AGPL-3.0",
+      "moeda": "USD",
+      "nivel": 5,
+      "nome": "Postmill",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Self-host grátis (AGPL-3.0) + 30 dias de trial no cloud. AGPL permite hospedar para clientes, mas mudanças no código precisam ser publicadas.",
+      "quando_nao": [
+        "cliente sem capacidade técnica nem VPS — use Postiz cloud ou Buffer (SaaS)",
+        "quer ferramenta pronta com plano grátis de verdade — o self-host exige Postgres, Redis e deploy",
+        "precisa de suporte com SLA (self-host não tem compromisso de suporte)"
+      ],
+      "quando_usar": [
+        "agência ou time multi-marca que quer calendário, inbox, analytics e design num só lugar, com dados na própria infra",
+        "cliente quer substituir Buffer/Hootsuite/Sprout economizando 5-10x e aceita manter Docker/Postgres",
+        "precisa de canais que os SaaS baratos não cobrem (Mastodon, Bluesky, Nostr, WordPress, Telegram, Discord)"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [
+        "Buffer",
+        "Hootsuite"
+      ],
+      "substituido_por": [],
+      "tag": [
+        "Social"
+      ],
+      "tags_secundarios": [
+        "Design"
+      ],
+      "url": "https://postmill.ai"
+    },
+    {
+      "complementa": [
+        "Postmill",
+        "Postiz"
+      ],
+      "custo_max": 149,
+      "custo_min": 0,
+      "descricao_curta": "Plataforma de marketing open-source (Apache-2.0) dirigida por IA via MCP: cria os anúncios, publica em todas as redes, roda as campanhas pagas, envia e-mail, automatiza DMs e monta o site.",
+      "features": [
+        "pesquisa de anúncio (Ad Spy)",
+        "criação de anúncio com IA",
+        "anúncios em 16 plataformas",
+        "publicação e agendamento",
+        "inbox unificado",
+        "automação de DM",
+        "e-mail",
+        "SMS e voz",
+        "CRM",
+        "analytics",
+        "comércio (Shopify)",
+        "criadores",
+        "sites e apps (Launch)",
+        "MCP + CLI",
+        "aprovação antes de publicar/gastar"
+      ],
+      "licenca": "Apache-2.0",
+      "moeda": "USD",
+      "nivel": 5,
+      "nome": "Hermoso",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Cloud grátis com 165 créditos (30 no cadastro + 135 progressivos), sem cartão; até 10 posts em 3 canais e o selo Hermoso. O self-host é grátis (Apache-2.0), mas usa IA hospedada por padrão.",
+      "quando_nao": [
+        "a dor é só agendar posts — escopo grande demais e mais complexo de operar (prefira Postmill, Postiz ou Buffer)",
+        "cliente sem capacidade técnica: o caminho de self-host exige Docker e conexão de contas próprias; o caminho hospedado é outro SaaS (e cobra por crédito)",
+        "precisa de garantia de dados 100% próprios — por padrão a IA e a conexão de plataformas passam pelo serviço hospedado da Hermoso"
+      ],
+      "quando_usar": [
+        "cliente quer produção de anúncio + distribuição + campanha paga no mesmo lugar, comandado pelo agente que ele já usa (ChatGPT, Claude, Cursor) via MCP",
+        "quer controle dos dados e das chaves de IA, sem markup de modelo nem taxa por assento",
+        "precisa da esteira completa: anúncio, post, e-mail, DM, CRM, analytics e site"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [
+        "Buffer",
+        "Hootsuite",
+        "Mailchimp",
+        "ManyChat"
+      ],
+      "substituido_por": [],
+      "tag": [
+        "Marketing"
+      ],
+      "tags_secundarios": [
+        "Social"
+      ],
+      "url": "https://hermoso.ai"
+    },
+    {
+      "complementa": [
+        "n8n self-host",
+        "Windmill self-host"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "AI Gateway em Go (um binário, Docker): 30+ provedores, cache semântico, budgets por time, failover, MCP gateway e OTel.",
+      "features": [
+        "30+ provedores de LLM",
+        "OpenAI, Anthropic e Gemini compatíveis",
+        "cache exato e semântico",
+        "budgets por usuário, time e chave",
+        "failover e retry automático",
+        "MCP gateway",
+        "guardrails e plugins",
+        "métricas Prometheus e OpenTelemetry",
+        "binário único em Go",
+        "MIT"
+      ],
+      "licenca": "MIT",
+      "moeda": "USD",
+      "nivel": 5,
+      "nome": "GoModel",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "MIT, self-host grátis e ilimitado. Recursos Pro (routing inteligente, SSO) exigem licença paga; o core é aberto.",
+      "quando_nao": [
+        "pessoa física com 1 provedor e sem preocupação de custo (o SDK resolve)",
+        "precisa de orquestração de fluxos de trabalho (use n8n ou Windmill)",
+        "cliente não tem perfil técnico para manter e atualizar serviço self-host"
+      ],
+      "quando_usar": [
+        "time usa 2+ provedores de LLM e quer endpoint único com failover automático",
+        "precisa cortar custo de token com cache exato e semântico na camada de gateway",
+        "quer budget por usuário, time ou chave, com bloqueio suave ao estourar",
+        "precisa agregar servidores MCP atrás de um único endpoint autenticado",
+        "infra pequena: um binário Go consome bem menos que gateways em Python"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Gateway",
+        "Dev"
+      ],
+      "tags_secundarios": [
+        "Automação",
+        "Orquestrador"
+      ],
+      "url": "https://github.com/ENTERPILOT/GoModel"
+    },
+    {
+      "complementa": [
+        "n8n self-host",
+        "Windmill self-host"
+      ],
+      "custo_max": 0,
+      "custo_min": 0,
+      "descricao_curta": "Gateway de IA self-host (AGPL): 4 protocolos, quotas e assinaturas por usuário, console web, plugins JS e gateway MCP.",
+      "features": [
+        "OpenAI, Anthropic, Gemini e Responses",
+        "quotas e assinaturas por usuário",
+        "console web multi-idioma",
+        "grupos e permissões finas",
+        "OAuth, OIDC, passkey e 2FA",
+        "plugins JS para tarefas assíncronas",
+        "gateway MCP",
+        "precificação por expressão",
+        "cache e logs de uso",
+        "AGPL-3.0"
+      ],
+      "licenca": "AGPL-3.0",
+      "moeda": "USD",
+      "nivel": 5,
+      "nome": "New API",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "AGPL-3.0, self-host grátis e ilimitado. Não há plano pago oficial.",
+      "quando_nao": [
+        "só precisa de proxy com fallback simples (GoModel ou Bifrost têm menos superfície)",
+        "licença AGPL-3.0 é impedimento legal para o cliente",
+        "cliente sem capacidade de manter serviço self-host com banco de dados",
+        "precisa de orquestração de workflows (use n8n ou Windmill)"
+      ],
+      "quando_usar": [
+        "precisa cobrar ou distribuir acesso a LLM por usuário, grupo ou assinatura",
+        "quer console web para gerenciar canais, modelos, quotas e logs de uso",
+        "precisa falar OpenAI, Anthropic, Gemini e Responses no mesmo endpoint",
+        "quer API key restrita por grupo, com permissões finas",
+        "precisa de tarefas assíncronas de imagem/vídeo extensíveis por plugin JS"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Gateway",
+        "Dev"
+      ],
+      "tags_secundarios": [
+        "Automação",
+        "Base"
+      ],
+      "url": "https://github.com/QuantumNous/new-api"
+    },
+    {
+      "complementa": [
+        "Windmill self-host",
+        "n8n self-host"
+      ],
+      "custo_max": 30,
+      "custo_min": 0,
+      "descricao_curta": "Monitoramento de servidores leve (hub + agent, PocketBase): CPU, disco, Docker, alertas e histórico, roda em 1 VPS.",
+      "features": [
+        "hub e agent",
+        "histórico de CPU, memória e disco",
+        "métricas por container Docker",
+        "alertas multi-canal",
+        "multi-usuário",
+        "OAuth e OIDC",
+        "monitoramento de rede",
+        "backup automático",
+        "leve",
+        "MIT"
+      ],
+      "licenca": "MIT",
+      "moeda": "BRL",
+      "nivel": 5,
+      "nome": "Beszel",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "MIT, self-host grátis e ilimitado. O custo real é a VPS.",
+      "quando_nao": [
+        "precisa de métricas de aplicação (APM, trace, erro por endpoint)",
+        "precisa de monitoramento de Kubernetes com métricas de cluster e service mesh",
+        "quer dashboard totalmente customizável com queries próprias (Grafana é o caminho)"
+      ],
+      "quando_usar": [
+        "precisa saber que um servidor ou container caiu antes do cliente reclamar",
+        "quer histórico de CPU, memória, disco e rede de várias máquinas num painel só",
+        "precisa de alerta por Telegram, Discord, Slack ou e-mail quando algo passa do limite",
+        "quer métricas por container Docker, não só do host",
+        "infra pequena: precisa ser mais leve que Zabbix, Grafana ou Prometheus"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Dev"
+      ],
+      "tags_secundarios": [
+        "Analytics",
+        "Automação"
+      ],
+      "url": "https://github.com/henrygd/beszel"
+    },
+    {
+      "complementa": [
+        "Windmill self-host"
+      ],
+      "custo_max": 30,
+      "custo_min": 0,
+      "descricao_curta": "Monitoramento self-host de Proxmox, Docker, Kubernetes e TrueNAS: histórico, cobertura de backup, alertas e Patrol com IA.",
+      "features": [
+        "Proxmox e PBS",
+        "Docker e Kubernetes",
+        "TrueNAS",
+        "histórico de métricas",
+        "cobertura de backup",
+        "alertas multi-canal",
+        "checagem de disponibilidade e TLS",
+        "Patrol com IA",
+        "pulse-mcp",
+        "MIT (Community)"
+      ],
+      "licenca": "MIT",
+      "moeda": "BRL",
+      "nivel": 5,
+      "nome": "Pulse",
+      "perfil_minimo": "Avancado",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "Comunidade (MIT): monitoramento self-host completo, sem limite de sistemas. Pro (Patrol com investigação, RBAC, auditoria, relatórios) é pago.",
+      "quando_nao": [
+        "infra é só 2-3 VPS simples e sem Proxmox (Beszel resolve mais leve)",
+        "precisa de APM com trace e erro por requisição",
+        "cliente não tem perfil técnico para manter o serviço",
+        "precisa das funções Pro e não aceita pagar licença"
+      ],
+      "quando_usar": [
+        "cliente tem Proxmox e precisa ver VM sem backup ou job de sync falhando",
+        "precisa monitorar Docker, Kubernetes, TrueNAS e hosts no mesmo painel",
+        "quer histórico de métricas sem manter Prometheus nem banco externo",
+        "precisa de checagem de disponibilidade (ping, TCP, UDP, HTTP, TLS) com alerta",
+        "quer investigação assistida por IA dos incidentes (Patrol) com provedor próprio"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Dev"
+      ],
+      "tags_secundarios": [
+        "Analytics",
+        "Automação"
+      ],
+      "url": "https://github.com/rcourtman/Pulse"
+    }
+  ],
+  "fonte": "references/ferramentas/nivel-{1,2,3,4,5}.md (frontmatter YAML) + tool-caveats.md. Gerado por scripts/build-index.py a partir dos frontmatters — NÃO editar manualmente.",
+  "moeda_padrao": "USD",
+  "tags": {
+    "Agenda": "Agendamento de reuniões",
+    "Agente": "Agentes de IA autônomos que atuam em múltiplos canais",
+    "Analytics": "Análise de produto, métricas de usuário, gravação de tela, experimentos",
+    "Atendimento": "Centralização de mensagens de clientes",
+    "Automação": "Fluxos determinísticos, integração entre sistemas",
+    "Base": "Dados estruturados compartilhados",
+    "Browser": "Navegação web automatizada e anti-detecção para agentes (scraping, QA com WAF, SERPs)",
+    "CMS": "Gerenciamento de conteúdo para sites estáticos",
+    "Design": "Criação de imagens, vídeos e conteúdo visual para redes sociais e marca",
+    "Dev": "Ferramentas para times de desenvolvimento de software",
+    "E-commerce": "Loja online com pagamento, inventory e logística",
+    "Formulário": "Coleta de dados de clientes/público",
+    "Gateway": "Proxy, roteamento e governança entre agentes e sistemas",
+    "IA": "Tarefas de linguagem, raciocínio, análise",
+    "Marketing": "Automação de marketing, SEO em IA (GEO), engajamento em comunidades",
+    "Orquestrador": "Plataformas que orquestram agentes e/ou combinam IA com automação",
+    "Pagamento": "Recebimento de pagamentos (checkout, PIX, cartão, boleto, infoproduto)",
+    "SEO": "Pesquisa e análise de SEO, palavras-chave, backlinks",
+    "Sales": "Automação de vendas B2B, prospecção, outreach",
+    "Site": "Publicação de sites/páginas web",
+    "Social": "Agendamento e gestão de postagens em redes sociais",
+    "Transcrição": "Registro textual de reuniões",
+    "Vídeo": "Videochamadas e gravação",
+    "Wiki": "Documentação viva, conhecimento"
+  },
+  "uso": "Carregado no Passo 1.4 do workflow para filtrar candidatos por tag, custo e nível. Habilita o warning automático em scripts/validate_report.py.",
+  "version": "1.0"
+}

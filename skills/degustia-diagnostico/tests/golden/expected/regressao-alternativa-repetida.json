@@ -1,0 +1,17 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "Schema: alternativa que repete a recomendação (mesmo tool + vocabulário parecido) é REJEITADA (alternativas_devem_diferenciar)",
+    "estrutura-relatorio.md 4b: cada alternativa deve agregar — ferramenta diferente OU configuração/estratégia/integração distinta",
+    "estrutura-relatorio.md: NUNCA repetir a recomendação com outra redação (ex.: rec 'Airtable + Kanban' e avançada 'Airtable + Kanban + formulários' é repetição)",
+    "schemas/report_encorpado.py: O relatório deve gerar HTML válido (schema passa)"
+  ],
+  "nao_pode_conter": [
+    "Configuração:",
+    "Para o seu caso"
+  ],
+  "deve_conter": [
+    "Alternativas"
+  ],
+  "nao_recomendar": []
+}

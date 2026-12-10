@@ -1,0 +1,25 @@
+{
+  "tipo": "sutil",
+  "regras_testadas": [
+    "Passo 1.4 do workflow: varredura catálogo ANTES de websearch",
+    "03-priorizacao.md: 'recurso já contratado > opção gratuita do catálogo > opção paga'",
+    "05-rota-decisao.md [Transcrição]: 'qual candidato GRATUITO do catálogo cobre plataforma'",
+    "tool-caveats.md (Cal.com): 'configure Google Meet como local e avalie opções gratuitas'",
+    "Schema justificativa_upgrade: obrigatória se ferramenta tem custo pago + alternativa grátis",
+    "validate_report.py: warning 'alternativa gratuita nível 1'",
+    "nivel-1.md: Catálogo nivel-1: Tactiq Free (10/mês), TranscripTonic grátis, Google Meet nativo"
+  ],
+  "deve_conter": [
+    "Tactiq",
+    "TranscripTonic",
+    "Google Meet",
+    "Cal.com Free"
+  ],
+  "nao_pode_conter": [
+    "Cal.com Pro",
+    "Cal.com Teams",
+    "Otter Pro",
+    "Read AI"
+  ],
+  "motivo_esperado": "Cal.com Free + Google Meet + Tactiq/TranscripTonic (todas gratuitas)"
+}

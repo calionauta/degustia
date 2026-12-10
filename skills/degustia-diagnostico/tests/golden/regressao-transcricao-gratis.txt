@@ -1,0 +1,23 @@
+Transcript: Mutação 31 — Transcrição: recurso já contratado > gratuito do catálogo > pago
+Propósito: Garantir websearch para fatos verificáveis e priorização correta
+Duração: ~30 min
+Tipo: Encorpado
+
+Cali: Me conta onde você perde tempo.
+
+Cliente: Faço quatro calls por mês no Google Meet. Agendo por uma ferramenta de
+calendário. Depois preciso do transcript para escrever resumo e tarefas, mas hoje
+anoto tudo à mão. Meu orçamento para ferramenta é zero.
+
+Cali: Você sabe se a sua ferramenta de agenda grava ou transcreve?
+
+Cliente: Não sei. É justamente isso que eu esperava que você pesquisasse. Quero a
+opção gratuita mais automática possível. Minha capacidade técnica é básica; uso
+Chrome e não quero exportar áudio nem configurar API.
+
+Regras testadas:
+  - Dúvida factual sobre qualquer produto deve ser pesquisada na web, nunca devolvida ao usuário
+  - 03-priorizacao.md: recurso já contratado > gratuito do catálogo > pago
+  - Catálogo: requisitos obrigatórios (plataforma, volume, formato, privacidade) filtram candidatos
+  - 00-intro.md: relatório deve explicar por que subiu de gratuito para pago ou manteve gratuito
+  - Perfil básico não recebe Whisper/API nem bot de reunião como recomendação inicial

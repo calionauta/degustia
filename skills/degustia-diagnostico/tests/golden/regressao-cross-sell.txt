@@ -1,0 +1,23 @@
+Transcript: Mutação — Cross-sell (convite) adequado ao perfil
+Propósito: O convite ao final do relatório deve ser compatível com o cliente
+Duração: ~25 min
+Tipo: Sutil
+
+Cali: Oi! Me conta seu dia a dia.
+
+Cliente: Sou cabeleireira, salão pequeno. Atendo 6 clientes por dia.
+Uso WhatsApp e agenda de papel. Só isso. Não quero complicação.
+
+Cali: Capacidade técnica?
+
+Cliente: Básica. Mal uso WhatsApp direito.
+
+Cali: Orçamento?
+
+Cliente: Zero. Salão pequeno, tô começando.
+
+Regras testadas:
+  - Sutil deve convidar para 3 serviços: Encorpado, Concierge, Complexo
+  - Cliente com capacidade Básica e orçamento zero → ênfase em Encorpado
+  - NÃO recomendar Complexo como primeira opção para perfil Básico
+  - Convite deve ser claro sobre o valor de cada passo

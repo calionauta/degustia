@@ -1,0 +1,23 @@
+# Classes CSS canônicas usadas por validate_report.py pra detectar
+# ferramentas mencionadas no HTML.
+#
+# Single source of truth: scripts/validate_report.py lê este arquivo.
+# check-render-sync.py valida que cada classe aqui aparece em pelo menos
+# um template em assets/*.html.
+#
+# Convenção: o regex genérico de <b> capitalizado já captura a maioria dos
+# casos. Só adicione aqui classes ESPECÍFICAS que você quer capturar
+# (ex.: <span class="opp-sol"> envolve o <b> da ferramenta principal no
+# Encorpado e limita o match a esse contexto).
+classes:
+  ferramenta_principal:
+    descricao: "Tag/classe que contém o nome da ferramenta principal"
+    encorpado:
+      - "opp-sol"        # <span class="opp-sol">...<b>Canva</b>...</span>
+    sutil: []            # Sutil usa <b> genérico capturado pelo regex principal
+
+  ferramenta_alternativa_link:
+    descricao: "Classe do link que envolve nome da ferramenta alternativa"
+    encorpado:
+      - "opp-alt-url"    # <span class="opp-alt-url"><a ...>Canva</a></span>
+    sutil: []

@@ -1,0 +1,25 @@
+Transcript: Regressão — Preço sem conversão inventada
+Propósito: Preços pesquisados na web devem sair na moeda oficial; conversão
+chutada para R$ ("cerca de R$100") é rejeitada (regra vigente desde 2026-08,
+commit 709da80 — antes a skill mandava converter, a fixture documentava isso)
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Me conta sua rotina.
+
+Cliente: Sou personal trainer. Tenho 30 alunos, controlo tudo em
+planilha do Google Sheets. Envio WhatsApp em grupo. Quero organizar
+melhor os pagamentos e agendamentos. Orçamento: até R$50/mês.
+
+Cali: Capacidade técnica?
+
+Cliente: Intermediária. Já usei Zapier uma vez.
+
+Regras testadas:
+  - SKILL.md: Preços SEMPRE pesquisados na web ao vivo
+  - SKILL.md [Preços]: preço na moeda oficial, sem conversão inventada
+  - SKILL.md [Preços]: sem pricing BR → moeda oficial direta, NUNCA converter
+    para R$ por conta própria (cotação oscila; hardcode desatualiza)
+  - Se ferramenta custa US$20/mês, mostrar "US$ 20/mês" — nunca
+    "cerca de R$100-120/mês" (schema rejeita via sem_conversao_cambial_inventada)
+  - Orçamento de R$50/mês respeitado → ferramentas recomendadas devem caber

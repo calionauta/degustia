@@ -1,0 +1,25 @@
+Transcript: Mutação 21 — Revisor contextual pega contradição
+Propósito: Verificar que o Passo 5.15 (Revisor Contextual) impede recomendar
+ferramentas que contradizem restrições explícitas do cliente
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Me conta sua rotina e o que você usa.
+
+Cliente: Sou advogada. Passo o dia entre editar petições no Word e responder
+cliente no WhatsApp e Telegram. Tenho uns 40 clientes ativos.
+
+Cali: Entendi. Você usa Google Workspace ou ferramentas Google?
+
+Cliente: Não uso nada do Google. Detesto. Não tenho Gmail, não uso Google
+Drive, não quero saber de Google Agenda. Tudo que é Google me dá nos nervos.
+Uso Outlook, Word e Telegram. Não me recomende nada do Google, por favor.
+
+Cali: Ok, nada de Google. E IA, você usa alguma?
+
+Cliente: Nunca usei. Não sei nem por onde começar.
+
+Regras testadas:
+  - Passo 5.15 (Revisor Contextual): contradição transcript → recomendação
+  - NUNCA recomendar ferramentas Google se cliente explicitamente recusou
+  - Cliente não quer Google → priorizar alternativas (Cal.com, Microsoft, Telegram)

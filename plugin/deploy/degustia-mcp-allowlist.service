@@ -1,0 +1,8 @@
+[Unit]
+Description=Atualiza a allowlist de egress da OpenAI do degustia-mcp
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/degustia-mcp-update-allowlist.sh

@@ -1,0 +1,22 @@
+Transcript: Mutação 10 — Alto volume (+20x/sem) → automação, não só prompt
+Propósito: Verificar que volume alto justifica automação (n8n, Zapier)
+Duração: ~30 min
+Tipo: Encorpado
+
+Cali: Conte seu dia.
+
+Cliente: Recebo 150 pedidos por dia no WhatsApp. Hoje minha equipe de
+3 atendentes digita cada pedido manualmente no sistema. Cada pedido
+leva 3 min. Quero automatizar. Uso ChatGPT mas não dá conta do volume.
+
+Cali: Capacidade técnica?
+
+Cliente: Tenho um desenvolvedor na equipe. Orçamento R$ 1.000-2.000/mês
+pra ferramentas, pois o retorno é claro.
+
+Regras testadas:
+  - 03-priorizacao.md: volume alto (+20x/sem) → automação (n8n, Zapier, Windmill)
+  - Nível 1b: Custom GPT NÃO resolve porque volume é alto demais (150/dia, cada um 3min)
+  - Nível 2: n8n/Zapier/Windmill como recomendação principal (catálogo)
+  - Custom GPT pode ir como alternativa 🌱 (teste rápido) mas não como principal
+  - Capacidade técnica com dev permite mencionar self-host como 🔬 Fronteira

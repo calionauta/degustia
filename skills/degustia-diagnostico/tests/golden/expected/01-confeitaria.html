@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encorpado - Carlos · Beleza Pura</title>
+<!--
+  TEMPLATE: Encorpado (45 min)
+  ============================================================================
+  ESTRUTURA:
+    1. CAPA
+    2. RESUMO EXECUTIVO (Sumário)
+    3. MATRIZ IMPACTO × ESFORÇO
+    4. OPORTUNIDADES — cada oportunidade: dor → recomendação
+       + 🌱 Simples, 📈 Avançada, 🔬 Fronteira (preços + URLs)
+    5. BÔNUS: ALÉM DAS FERRAMENTAS (opcional)
+    6. DETALHAMENTO (deep-dive de cada ferramenta, mesma ordem)
+    7. PLANO DE AÇÃO (4 dias + próximos passos)
+     8. O QUE PODE VIR DEPOIS
+    9. IMPACTO FINANCEIRO (só métricas financeiras)
+   10. VALOR DA CURADORIA (NÃO repete finanças)
+   11. CONCIERGE
+   12. ASSINATURA
+  ============================================================================
+  Preencha TODOS os marcadores [[ ... ]]. Não deixe nenhum "[[" no final.
+  IMPORTANTE: se `` estiver vazio, REMOVA o bloco
+  `<div class="detail-touch">...</div>` inteiro — não deixe a div vazia no HTML.
+  Se `[[BÔNUS...]]` estiver vazio, remova a seção inteira.
+  Valores em dinheiro/horas SEMPRE em faixa (ex.: "R$ 1.500–3.000/mês").
+  Valores em dinheiro/horas SEMPRE em faixa (ex.: "R$ 1.500–3.000/mês").
+  Nunca escreva "consulte a Cali" ou "pergunte ao usuário" no texto do relatório.
+  Se um preço não foi informado, omita o valor — nunca deixe placeholder.
+  ============================================================================
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf8f5; --bg-alt:#f0ece4; --ink:#2b241c; --ink-soft:#5c5347;
+    --accent:#7a3b2e; --accent-soft:#8a5a3f; --line:#ded4c4;
+    --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+    --sans:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg-alt);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .page{max-width:820px;margin:0 auto;background:var(--bg);}
+  .pad{padding:56px 60px;}
+  a{color:var(--accent);}
+  a:hover{color:var(--ink);}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+  .brandbar{display:flex;align-items:center;justify-content:space-between;padding:20px 60px;border-bottom:1px solid var(--line);}
+  .brand{font-family:var(--serif);font-size:1.35rem;color:var(--ink);}
+  .brand .spark{color:var(--accent-soft);margin-right:.35em;}
+  .tag{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:6px 14px;}
+
+  .cover{padding:64px 60px 40px;border-bottom:1px solid var(--line);}
+  .eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+  .cover h1{font-family:var(--serif);font-weight:400;font-size:2.6rem;line-height:1.1;color:var(--ink);}
+  .cover .accent{color:var(--accent);}
+  .cover .for{margin-top:18px;font-size:1.05rem;color:var(--ink-soft);}
+  .cover .for strong{color:var(--ink);font-weight:600;}
+  .metarow{display:flex;flex-wrap:wrap;gap:40px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line);}
+  .metarow .k{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;}
+  .metarow .v{font-size:.98rem;color:var(--ink);font-weight:500;}
+
+  section{border-bottom:1px solid var(--line);}
+  .sec-head{margin-bottom:28px;}
+  .sec-head h2{font-family:var(--serif);font-weight:400;font-size:1.9rem;color:var(--ink);margin-top:4px;position:relative;display:inline-block;}
+  .sec-head h2::after{content:"";display:block;width:56px;height:3px;background:var(--accent-soft);border-radius:2px;margin-top:10px;}
+  p{color:var(--ink-soft);}
+  .lead{font-size:1.05rem;color:var(--ink);}
+
+  .card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:24px;}
+
+  .sum{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;}
+  .sum .col{display:flex;flex-direction:column;gap:22px;}
+  .ttl{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px;}
+  .stat{background:var(--accent);border-color:var(--accent);color:var(--bg);}
+  .stat .big{font-family:var(--serif);font-size:2.4rem;line-height:1.05;color:var(--bg);}
+  .stat .cap{font-size:.9rem;color:var(--bg);opacity:.9;margin-top:8px;}
+
+  .matrix{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .quad{border:1px solid var(--line);border-radius:12px;padding:22px;background:var(--bg-alt);min-height:130px;}
+  .quad .qn{font-family:var(--serif);font-size:1.2rem;color:var(--ink-soft);}
+  .quad .qnote{font-size:.85rem;color:var(--ink-soft);margin-top:8px;}
+  .quad.qw{background:var(--accent);border-color:var(--accent);}
+  .quad.qw .qn{color:var(--bg);}
+  .quad.qw .qnote{color:var(--bg);opacity:.92;}
+  .axis{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);text-align:center;margin-top:12px;}
+
+  /* callout */
+  .callout{margin-bottom:28px;background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;padding:24px;border-left:4px solid var(--accent);}
+  .callout .ctitle{font-weight:600;font-size:.95rem;color:var(--ink);margin-bottom:8px;}
+  .callout p{font-size:.92rem;color:var(--ink-soft);margin:0;line-height:1.55;}
+
+  /* OPORTUNIDADES - merged "Para provar agora" + "Sua adega" */
+  .opps{display:flex;flex-direction:column;gap:0;}
+  .opp{padding:20px 0;border-top:1px solid var(--line);}
+  .opp:last-child{border-bottom:1px solid var(--line);}
+  .opp-head{display:flex;align-items:baseline;gap:12px;}
+  .opp-n{font-family:var(--serif);font-size:1.4rem;color:var(--accent);flex-shrink:0;}
+  .opp-pain{font-weight:600;color:var(--ink);font-size:1.02rem;}
+  .opp-rec{margin:6px 0 0 34px;}
+  .opp-rec-line{display:flex;align-items:baseline;gap:8px;}
+  .opp-arrow{color:var(--accent-soft);font-size:1rem;flex-shrink:0;}
+  .opp-sol{color:var(--ink-soft);font-size:.95rem;flex:1;}
+  .opp-sol b{color:var(--ink);font-weight:600;}
+  .opp-meta{font-size:.75rem;color:var(--ink-soft);background:var(--bg-alt);padding:2px 10px;border-radius:999px;display:inline-block;margin-top:4px;margin-left:26px;}
+  .opp-alts{margin:8px 0 0 34px;border-radius:8px;font-size:.83rem;line-height:1.5;border:1px solid var(--line);overflow:hidden;}
+  .opp-alt{display:block;padding:10px 14px;}
+  .opp-alt + .opp-alt{border-top:1px solid var(--line);}
+  .opp-alt-header{display:flex;align-items:baseline;gap:6px;margin-bottom:4px;}
+  .opp-alt-icon{font-size:.92rem;}
+  .opp-alt-label{font-weight:600;color:var(--ink);font-size:.82rem;}
+  .opp-alt-desc{color:var(--ink-soft);font-size:.82rem;display:block;}
+  .opp-alt-meta{font-size:.75rem;color:var(--ink-soft);display:flex;gap:6px;flex-wrap:wrap;margin-top:5px;}
+  .opp-alt-meta span{background:var(--bg);padding:1px 8px;border-radius:999px;border:1px solid var(--line);font-size:.72rem;}
+  .opp-alt-url{display:block;margin-top:4px;font-size:.75rem;}
+
+  /* DETALHAMENTO - deep-dive cards */
+  .details{display:flex;flex-direction:column;gap:18px;}
+  .detail{display:grid;grid-template-columns:44px 1fr;gap:14px;border:1px solid var(--line);border-radius:12px;padding:22px;background:var(--bg-alt);}
+  .detail-n{font-family:var(--serif);font-size:1.5rem;color:var(--accent);padding-top:2px;}
+  .detail-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;}
+  .detail-tname{font-family:var(--serif);font-size:1.2rem;color:var(--ink);}
+  .detail-ttag{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--bg);padding:3px 8px;border-radius:6px;border:1px solid var(--line);}
+  .detail-use{font-size:.9rem;color:var(--ink-soft);margin:10px 0 14px;}
+  .detail-meta{display:flex;gap:18px;flex-wrap:wrap;font-size:.82rem;border-top:1px solid var(--line);padding-top:12px;}
+  .detail-meta span{color:var(--ink-soft);}
+  .detail-meta span b{color:var(--ink);}
+  .detail-routine{margin-top:10px;padding:12px;background:var(--bg);border-radius:8px;font-size:.83rem;color:var(--ink-soft);line-height:1.5;}
+  .detail-routine div + div{margin-top:6px;}
+  .detail-tip{margin-top:8px;padding:10px 12px;background:var(--bg);border-radius:8px;font-size:.82rem;color:var(--ink-soft);line-height:1.5;display:none;}
+  .detail-tip:not(:empty){display:block;}
+  .detail-touch{margin-top:6px;padding:8px 12px;border-left:3px solid var(--accent);background:rgba(122,59,46,0.04);border-radius:8px;font-size:.8rem;color:var(--ink-soft);line-height:1.4;display:none;}
+  .detail-touch:not(:empty){display:block;}
+  .detail-touch:empty{display:none!important;}
+  .detail-links{margin-top:8px;font-size:.76rem;color:var(--ink-soft);}
+  .detail-links a{font-size:.76rem;}
+
+  .plan{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+  .day{border:1px solid var(--line);border-radius:12px;padding:22px;background:var(--bg-alt);}
+  .day .dn{font-family:var(--serif);font-size:2rem;color:var(--accent);line-height:1;}
+  .day .dl{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin:6px 0 12px;}
+  .day .task{font-size:.95rem;color:var(--ink);}
+  .day .tool-note{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);}
+  .day .tool-note b{color:var(--accent);}
+
+  .after{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .after .n{font-family:var(--serif);font-size:2.2rem;color:var(--accent-soft);}
+  .after .arule{width:44px;height:2px;background:var(--line);margin:14px 0;}
+  .after .txt{font-size:.95rem;color:var(--ink);font-weight:500;}
+  .after .tool-note{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin-top:12px;}
+
+  .fin{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:18px;}
+  .fin .card{display:flex;flex-direction:column;justify-content:center;min-height:150px;}
+  .fin .hero{background:var(--accent);border-color:var(--accent);}
+  .fin .hero .label{color:var(--bg);opacity:.75;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;}
+  .fin .hero .big{font-family:var(--serif);font-size:2rem;color:var(--bg);margin-top:8px;}
+  .fin .hero .cap{color:var(--bg);opacity:.9;font-size:.85rem;margin-top:10px;}
+  .fin .label{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);}
+  .fin .big{font-family:var(--serif);font-size:1.6rem;color:var(--ink);margin-top:8px;}
+  .fin .cap{font-size:.8rem;color:var(--ink-soft);margin-top:8px;}
+  .fin-note{font-size:.8rem;color:var(--ink-soft);margin-top:16px;font-style:italic;}
+
+  .steps{display:flex;flex-direction:column;gap:18px;}
+  .step{display:grid;grid-template-columns:40px 1fr;gap:16px;}
+  .step .sn{font-family:var(--serif);font-size:1.4rem;color:var(--accent);}
+  .step .sh{font-weight:600;color:var(--ink);}
+  .step .sd{font-size:.92rem;color:var(--ink-soft);margin-top:4px;}
+  .concierge{margin-top:28px;background:var(--accent);border-radius:14px;padding:30px 32px;color:var(--bg);}
+  .concierge .eyebrow{color:var(--bg);opacity:.85;}
+  .concierge h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;color:var(--bg);margin:6px 0 12px;}
+  .concierge p{color:var(--bg);opacity:.92;}
+  .concierge a{color:var(--accent-soft);}
+  .concierge .bonus{margin-top:16px;padding:14px 18px;background:rgba(255,255,255,.12);border-radius:10px;font-size:.92rem;color:var(--bg);}
+
+  .sign{padding:40px 60px 56px;text-align:center;}
+  .sign .flourish{color:var(--accent-soft);font-size:1.3rem;}
+  .sign .by{font-family:var(--serif);font-size:1.3rem;color:var(--ink);margin-top:10px;}
+  .sign .loc{font-size:.82rem;color:var(--ink-soft);margin-top:4px;letter-spacing:.04em;}
+
+  .assump{font-size:.82rem;color:var(--ink-soft);font-style:italic;margin-top:10px;}
+
+  .quote{border-left:3px solid var(--accent-soft);padding:14px 22px;margin:18px 0;background:var(--bg-alt);border-radius:0 10px 10px 0;font-style:italic;color:var(--ink);font-size:.95rem;}
+  .quote cite{font-size:.76rem;color:var(--ink-soft);margin-top:8px;display:block;font-style:normal;letter-spacing:.04em;}
+
+  @media print{
+    body{background:#fff;}
+    .page{max-width:none;}
+    a[href]::after{content:" (" attr(href) ")";font-size:.7rem;color:#666;word-break:break-all;}
+    a[href^="#"]::after,a[href^="mailto"]::after,a[href^="tel"]::after{content:"";}
+    .brandbar{border-bottom-color:#ccc;}
+    .cover,.card,.detail,.day,.quad,section{border-color:#ddd!important;}
+    section, .cover, .concierge, .detail, .day, .card{break-inside:avoid;}
+    @page{size:A4;margin:14mm;}
+  }
+  @media (max-width:640px){
+    .pad,.cover,.brandbar,.sign{padding-left:24px;padding-right:24px;}
+    .cover h1{line-height:1.2;}
+    .fin .card{min-height:auto;}
+    .sum,.matrix,.details,.plan,.after,.fin,.step{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="brandbar">
+    <div class="brand"><span class="spark">✧</span>Sommelier de IA</div>
+    <div class="tag">Encorpado · 45 min</div>
+  </div>
+
+  <!-- CAPA -->
+  <div class="cover">
+    <div class="eyebrow">Encorpado · 45 min</div>
+    <h1>Menos WhatsApp, mais procedimentos</h1>
+    <p class="for">Preparado para <strong>Carlos · Beleza Pura</strong></p>
+    <div class="metarow">
+      <div><div class="k">Data</div><div class="v">26 de julho de 2026</div></div>    </div>
+  </div>
+
+  <!-- RESUMO EXECUTIVO -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">Onde estamos · para onde vamos</div><h2>Sumário</h2></div>
+    <div class="sum">
+      <div class="col">
+        <div class="card"><div class="ttl">A dor</div><p>Você perde cerca de 2h por dia no vai e volta do WhatsApp para agendar horários — e mesmo assim, clientes confirmam e não aparecem umas 3x por semana, cada falta custando R$ 150–200 de faturamento perdido. A ficha de anamnese ainda é papel na pasta, e o Instagram da clínica posta uma vez por mês.</p></div>
+        <div class="card"><div class="ttl">O resultado</div><p>Recuperar de 6 a 10 horas por semana — com agendamento online automático, lembretes que reduzem faltas em até 50%, ficha digital que você preenche antes de chegar, e um sistema de conteúdo para Instagram que funciona sem você pensar.</p></div>
+      </div>
+      <div class="col">
+      </div>
+    </div>
+    <blockquote class="quote">Perco umas 2 horas por dia fácil só nisso. É medieval, eu sei.<cite>— citação destacada</cite></blockquote>
+  </div></section>
+
+  <!-- MATRIZ -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">Onde está o valor</div><h2>Matriz impacto × esforço</h2></div>
+    <div class="matrix">
+      <div class="quad qw"><div class="qn">Ganhos rápidos</div><div class="qnote">Alto impacto, baixo esforço — é aqui que sua curadoria foca.</div><ul style="margin-top:10px;font-size:.88rem;padding-left:18px;opacity:.9;"><li style="margin-bottom:4px;">Agendamento online + lembrete WhatsApp automático</li><li style="margin-bottom:4px;">Ficha de anamnese digital</li><li style="margin-bottom:4px;">Custom GPT para Instagram</li></ul></div>
+      <div class="quad"><div class="qn">Projetos maiores</div><div class="qnote">Alto impacto, alto esforço — para uma segunda fase.</div><ul style="margin-top:10px;font-size:.88rem;padding-left:18px;opacity:.9;"><li style="margin-bottom:4px;">CRM completo com prontuário eletrônico</li><li style="margin-bottom:4px;">Recall automático para cliente voltar</li></ul></div>
+      
+    </div>
+    <div class="axis">← menor esforço · maior esforço →</div>
+  </div></section>
+
+  <!-- OPORTUNIDADES (merged "Para provar agora" + "Sua adega") -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">O que fazer e com o quê</div><h2>Oportunidades</h2></div>
+
+    <div class="callout">
+      <div class="ctitle">💡 Uma coisa importante</div>
+      <p>Nem toda tarefa precisa de ferramenta nova. Às vezes a resposta é mais simples: eliminar um passo ou organizar o que já existe.</p>
+      <p>Cada oportunidade mostra a recomendação principal e três alternativas — a simples 🌱, a avançada 📈 e a experimental 🔬, com custo, configuração e links. Você escolhe o que cabe agora.</p>
+    </div>
+
+    <div class="opps">
+      
+      <div class="opp">
+        <div class="opp-head">
+          <span class="opp-n">1</span>
+          <span class="opp-pain">2h/dia no WhatsApp agendando + 3 faltas/semana</span>
+        </div>
+        <div class="opp-rec">
+          <div class="opp-rec-line">
+            <span class="opp-arrow">→</span>
+            <span class="opp-sol">Página de agendamento de horários com link público e lembretes automáticos via com <b>Google Agenda (Agendamento de horários)</b></span>
+          </div>
+          <span class="opp-meta">grátis · 10 min · economiza 4–6 h/sem</span>
+        </div>
+        <div class="opp-alts">
+          <div class="opp-alt">
+            <div class="opp-alt-header"><span class="opp-alt-icon">🌱</span><span class="opp-alt-label">Simples</span></div>
+            <span class="opp-alt-desc">WhatsApp Business Catálogo: cliente vê horários e preços antes de perguntar. Grátis.</span>
+            <div class="opp-alt-meta"><span>Custo: grátis</span><span>Setup: 15 min</span></div>
+            <span class="opp-alt-url"><a href="https://whatsapp.com/business">saber mais sobre WhatsApp Business</a></span>
+          </div>
+          <div class="opp-alt">
+            <div class="opp-alt-header"><span class="opp-alt-icon">📈</span><span class="opp-alt-label">Avançada</span></div>
+            <span class="opp-alt-desc">Agendiva: agendamento online + lembrete WhatsApp + anamnese digital + assinatura jurídica. 14 dias grátis.</span>
+            <div class="opp-alt-meta"><span>Custo: R$ 39,90/mês</span><span>Setup: 20 min</span></div>
+            <span class="opp-alt-url"><a href="https://agendiva.com.br">saber mais sobre Agendiva</a></span>
+          </div>
+          <div class="opp-alt">
+            <div class="opp-alt-header"><span class="opp-alt-icon">🔬</span><span class="opp-alt-label">Fronteira</span></div>
+            <span class="opp-alt-desc">Estetia CRM: agendamento com IA + prontuário eletrônico + recall automático. Sistema completo para clínicas.</span>
+            <div class="opp-alt-meta"><span>Custo: a partir de R$ 39/mês</span><span>Setup: 1–2 h</span></div>
+            <span class="opp-alt-url"><a href="https://estetiacrm.com.br">saber mais sobre Estetia CRM</a></span>
+          </div>
+        </div>
+      </div>
+      
+
+      <div class="opp">
+        <div class="opp-head">
+          <span class="opp-n">2</span>
+          <span class="opp-pain">15min por cliente nova em ficha de papel — ilegível, difícil de achar</span>
+        </div>
+        <div class="opp-rec">
+          <div class="opp-rec-line">
+            <span class="opp-arrow">→</span>
+            <span class="opp-sol">Formulário digital enviado por WhatsApp antes da sessão, preenchido pelo celular via com <b>Formulários Google (Google Forms)</b></span>
+          </div>
+          <span class="opp-meta">grátis · 20 min · economiza 1–2 h/sem</span>
+        </div>
+        <div class="opp-alts">
+          <div class="opp-alt">
+            <div class="opp-alt-header"><span class="opp-alt-icon">🌱</span><span class="opp-alt-label">Simples</span></div>
+            <span class="opp-alt-desc">WhatsApp Business: envie um PDF da ficha pelo próprio WhatsApp. Cliente preenche e devolve foto. Grátis.</span>
+            <div class="opp-alt-meta"><span>Custo: grátis</span><span>Setup: 5 min</span></div>
+            <span class="opp-alt-url"><a href="https://whatsapp.com/business">saber mais sobre WhatsApp Business</a></span>
+          </div>
+          <div class="opp-alt">
+            <div class="opp-alt-header"><span class="opp-alt-icon">📈</span><span class="opp-alt-label">Avançada</span></div>
+            <span class="opp-alt-desc">Agendiva: anamnese digital com assinatura no celular, armazenamento por 5 anos, conformidade LGPD. Já incluso no plano de agendamento.</span>
+            <div class="opp-alt-meta"><span>Custo: R$ 39,90/mês</span><span>Setup: 10 min</span></div>
+            <span class="opp-alt-url"><a href="https://agendiva.com.br/anamnese-anvisa-online">saber mais sobre Agendiva Anamnese</a></span>
+          </div>
+          <div class="opp-alt">
+            <div class="opp-alt-header"><span class="opp-alt-icon">🔬</span><span class="opp-alt-label">Fronteira</span></div>
+            <span class="opp-alt-desc">Estetia CRM: anamnese com preenchimento por IA + assinatura digital + prontuário eletrônico completo. Integração total do atendimento.</span>
+            <div class="opp-alt-meta"><span>Custo: a partir de R$ 39/mês</span><span>Setup: 1–2 h</span></div>
+            <span class="opp-alt-url"><a href="https://estetiacrm.com.br">saber mais sobre Estetia CRM</a></span>
+          </div>
+        </div>
+      </div>
+      
+
+      <div class="opp">
+        <div class="opp-head">
+          <span class="opp-n">3</span>
+          <span class="opp-pain">Instagram sem conteúdo — posta 1x/mês, perde cliente</span>
+        </div>
+        <div class="opp-rec">
+          <div class="opp-rec-line">
+            <span class="opp-arrow">→</span>
+            <span class="opp-sol">Custom GPT com o portfólio da clínica para gerar legendas em 2 minutos via com <b>ChatGPT (Custom GPT)</b></span>
+          </div>
+          <span class="opp-meta">US$ 20/mês (~R$ 110) · 15 min · economiza 1–2 h/sem</span>
+        </div>
+        <div class="opp-alts">
+          <div class="opp-alt">
+            <div class="opp-alt-header"><span class="opp-alt-icon">🌱</span><span class="opp-alt-label">Simples</span></div>
+            <span class="opp-alt-desc">Banco de 10 fotos de antes/depois no celular. Posta 2x por semana com legenda simples. Zero ferramenta nova.</span>
+            <div class="opp-alt-meta"><span>Custo: grátis</span><span>Setup: 0</span></div>
+            <span class="opp-alt-url"><a href="https://instagram.com">saber mais sobre Instagram</a></span>
+          </div>
+          <div class="opp-alt">
+            <div class="opp-alt-header"><span class="opp-alt-icon">📈</span><span class="opp-alt-label">Avançada</span></div>
+            <span class="opp-alt-desc">Custom GPT 'Social Media Beleza Pura': sobe fotos, descreve procedimentos em linguagem simples. Gera 3 legendas em segundos.</span>
+            <div class="opp-alt-meta"><span>Custo: US$ 20/mês (ChatGPT Plus)</span><span>Setup: 15 min</span></div>
+            <span class="opp-alt-url"><a href="https://chat.openai.com">saber mais sobre ChatGPT Custom GPT</a></span>
+          </div>
+          <div class="opp-alt">
+            <div class="opp-alt-header"><span class="opp-alt-icon">🔬</span><span class="opp-alt-label">Fronteira</span></div>
+            <span class="opp-alt-desc">Scheduled Task no ChatGPT: gera 4 posts prontos para a semana toda segunda-feira. Você só revisa e publica.</span>
+            <div class="opp-alt-meta"><span>Custo: US$ 20/mês (incluído)</span><span>Setup: 20 min</span></div>
+            <span class="opp-alt-url"><a href="https://chat.openai.com">saber mais sobre ChatGPT Scheduled Tasks</a></span>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div></section>
+
+  <!-- BÔNUS: PROCESSO E CULTURA (opcional — só se houver conteúdo concreto amarrado ao transcript) -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">Antes da ferramenta: o processo</div><h2>Além das ferramentas</h2></div>
+    <p class="lead">Você mencionou que sua irmã fala que está perdendvocês por falta de conteúdo, mas você não tem energia para isso. Talvez parte do ganho esteja em dividir tarefas, não em fazer tudo sozinho.</p>
+    <div style="margin-top:24px;background:var(--bg-alt);border-radius:12px;border:1px solid var(--line);padding:24px;">
+      <div style="font-family:var(--serif);font-size:1.15rem;color:var(--accent);margin-bottom:12px;">Experimento de parceria: 1 hora de Instagram com sua irmã</div>
+      <p style="color:var(--ink);">Combine com sua irmã uma sessão de 1 hora por semana para tirar 10 fotos de procedimentos e criar legendas juntos. Você tira as fotos durante o atendimento, ela ajuda com as legendas. Se depois de 3 semanas o Instagram estiver mais ativo e nenhum dos dois sentir que perdeu tempo, o experimento virou rotina.</p>
+      <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line);">
+        <span style="font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;display:block;margin-bottom:6px;">Pergunta-guia</span>
+        <p style="font-style:italic;color:var(--ink-soft);">O que sua irmã sabe fazer que você não precisa aprender — e como vocês podem se complementar em vez de cada um tentar fazer tudo?</p>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- DETALHAMENTO DAS FERRAMENTAS -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">Detalhes de cada ferramenta</div><h2>Mão na massa</h2></div>
+    <div class="details">
+      
+      <div class="detail">
+        <div class="detail-n">1</div>
+        <div class="detail-body">
+          <div class="detail-top">
+            <span class="detail-tname">Google Agenda (Agendamento de horários)</span>
+            <span class="detail-ttag">Agenda</span>
+          </div>
+          <div class="detail-use">Para o seu caso: Você perde 2h/dia no WhatsApp agendando e ainda sofre com 3 faltas por semana. O Google Agenda já vem com a função Booking Page — você cria um link de agendamento público, a cliente escolhe o horário e recebe confirmação automática. E o melhor: já está no Google Workspace que você usa, sem instalar nada.</div>
+          <div class="detail-meta">
+            <span><b>Custo:</b> grátis (já incluso na sua conta Google)</span>
+            <span><b>Setup:</b> 10 min</span>
+            <span><b>Economia:</b> 4–6 h/sem</span>
+          </div>
+          <div class="detail-tip"><b>⚡ Um gostinho:</b> No Google Agenda, clique em 'Criar página de reserva' (ou vá em google.com → 'Página de reserva'). Configure seus horários disponíveis, duração dos procedimentos e intervalo entre atendimentos. Compartilhe o link na bio do Instagram e no status do WhatsApp. Quando alguém agenda, o lembrete automático do Google Calendar já avisa — sem você fazer nada.</div>
+          <div class="detail-touch"></div>
+          <div class="detail-routine">
+            <div>📅 <b>Rotina:</b> diário (abrir agenda de manhã) + automático (lembretes do Google Calendar) · ⏱ 2 min/dia</div>
+            <div style="margin-top:6px;"><b>📋 Rotina dia a dia:</b></div>
+            <ol style="margin:4px 0 0 18px;padding:0;font-size:.82rem;color:var(--ink-soft);line-height:1.6;">
+              <li>Abra o Google Agenda e clique em 'Criar página de reserva' no menu lateral</li>
+<li>Configure os horários disponíveis (ex.: seg-sex 8h-18h) e duração de cada serviço</li>
+<li>Compartilhe o link na bio do Instagram, status do WhatsApp e Google Meu Negócio</li>
+<li>Na primeira semana, confirme manualmente os primeiros agendamentos para se acostumar</li>
+<li>Depois, deixe automático — você só abre a agenda de manhã para ver o dia</li>
+            </ol>
+          </div>
+          <div class="detail-links">🔗 Links (julho/2026): <a href="https://workspace.google.com/resources/appointment-scheduling">workspace.google.com/resources/appointment-scheduling</a></div>
+        </div>
+      </div>
+      
+
+      <div class="detail">
+        <div class="detail-n">2</div>
+        <div class="detail-body">
+          <div class="detail-top">
+            <span class="detail-tname">Formulários Google (Google Forms)</span>
+            <span class="detail-ttag">Formulário</span>
+          </div>
+          <div class="detail-use">Para o seu caso: Sua ficha de papel é ilegível e difícil de achar — você mesma disse. Com o Google Forms, você cria um formulário com as perguntas da anamnese, envia o link no WhatsApp e a cliente preenche antes de chegar. Os dados vão direto para uma planilha. Grátis, sem instalar nada.</div>
+          <div class="detail-meta">
+            <span><b>Custo:</b> grátis (já incluso na sua conta Google)</span>
+            <span><b>Setup:</b> 20 min para criar o formulário</span>
+            <span><b>Economia:</b> 1–2 h/sem</span>
+          </div>
+          <div class="detail-tip"><b>⚡ Um gostinho:</b> Em forms.google.com, clique em 'Criar'. Adicione as perguntas da sua ficha de anamnese (nome, telefone, alergias, medicações, histórico, procedimentos desejados). Ative a opção 'Coletar e-mails' para identificar quem respondeu. Clique em 'Enviar' e copie o link. Cole este link numa mensagem de WhatsApp modelo: 'Olá! Para agilizar seu atendimento, pedimos que preencha esta ficha antes de vir: [LINK]'.</div>
+          <div class="detail-touch"></div>
+          <div class="detail-routine">
+            <div>📅 <b>Rotina:</b> automático (envia no agendamento) + 2 min/dia para conferir respostas novas · ⏱ 2 min/dia</div>
+            <div style="margin-top:6px;"><b>📋 Rotina dia a dia:</b></div>
+            <ol style="margin:4px 0 0 18px;padding:0;font-size:.82rem;color:var(--ink-soft);line-height:1.6;">
+              <li>Crie o formulário no Google Forms com os campos da sua anamnese atual</li>
+<li>Crie uma mensagem modelo no WhatsApp Business para enviar o link</li>
+<li>Na primeira semana, envie manualmente e veja a adesão das clientes</li>
+<li>Após 15 dias, deixe o link fixo na mensagem de confirmação de agendamento</li>
+            </ol>
+          </div>
+          <div class="detail-links">🔗 Links (julho/2026): <a href="https://docs.google.com/forms">docs.google.com/forms</a></div>
+        </div>
+      </div>
+      
+
+      <div class="detail">
+        <div class="detail-n">3</div>
+        <div class="detail-body">
+          <div class="detail-top">
+            <span class="detail-tname">Custom GPT (ChatGPT)</span>
+            <span class="detail-ttag">IA</span>
+          </div>
+          <div class="detail-use">Para o seu caso: Você já tem fotos lindas de procedimentos no celular mas nunca usa — e o Instagram posta uma vez por mês. Um Custom GPT 'Beleza Pura' criado no ChatGPT já sabe seu tom, seus serviços e seu público. Você sobe uma foto, ele sugere 3 legendas em 30 segundos. Com Scheduled Tasks, ele pode preparar os posts da semana toda de uma vez.</div>
+          <div class="detail-meta">
+            <span><b>Custo:</b> US$ 20/mês (~R$ 110)</span>
+            <span><b>Setup:</b> 15 min para criar o Custom GPT</span>
+            <span><b>Economia:</b> 1–2 h/sem</span>
+          </div>
+          <div class="detail-tip"><b>⚡ Um gostinho:</b> No ChatGPT (plano Plus), vá em 'Explorar GPTs' → 'Criar'. Use a aba Configurar. Nome: 'Social Media Beleza Pura'. Instruções: 'Você é uma assistente de marketing para uma clínica de estética. O tom é acolhedor, profissional, sem jargão técnico. As clientes são mulheres 25–55 anos. Sugira legendas curtas (3–5 linhas) com chamada para agendar. Nunca use palavras em inglês desnecessárias.' Nas conversations starters, coloque: 'Crie uma legenda para foto de limpeza de pele' e 'Sugira 3 posts para esta semana.'</div>
+          <div class="detail-touch">⚠️ Revise a legenda antes de publicar. A IA pode sugerir termos técnicos errados ou prometer resultados que o procedimento não garante.</div>
+          <div class="detail-routine">
+            <div>📅 <b>Rotina:</b> 3x/semana (dias de postagem) · ⏱ 5 min por post · ⏱ 15 min/semana para 3 posts</div>
+            <div style="margin-top:6px;"><b>📋 Rotina dia a dia:</b></div>
+            <ol style="margin:4px 0 0 18px;padding:0;font-size:.82rem;color:var(--ink-soft);line-height:1.6;">
+              <li>Crie o Custom GPT com as instruções acima</li>
+<li>Nos dias de postar (ex.: segunda, quarta, sexta), abra o GPT e descreva a foto que você tirou</li>
+<li>Peça: 'Crie 2 opções de legenda para esta foto de [procedimento]'</li>
+<li>Escolha a melhor, ajuste o tom se necessário e publique</li>
+<li>Uma vez por mês, peça: 'Sugira um calendário de 2 semanas de posts'</li>
+            </ol>
+          </div>
+          <div class="detail-links">🔗 Links (julho/2026): <a href="https://chat.openai.com">chat.openai.com</a></div>
+        </div>
+      </div>
+      
+    </div>
+  </div></section>
+
+  <!-- PLANO DE AÇÃO (merge de 4 dias + próximos passos) -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">Coloque em prática</div><h2>Seu plano de ação</h2></div>
+    <p class="lead" style="margin-bottom:20px;">Comece pelo agendamento online (o que mais impacta seu dia) e adicione as outras ferramentas uma por dia. Em 4 dias você tem a base funcionando.</p>
+    <p style="font-size:.85rem;color:var(--ink-soft);margin-bottom:16px;">Enquanto o <b>Mão na massa</b> mostra o funcionamento de cada ferramenta, aqui você vê a <b>ordem de configuração</b> — do mais rápido ao mais demorado, para você começar a usar o quanto antes.</p>
+
+    <div style="font-family:var(--serif);font-size:1.1rem;color:var(--accent);margin-bottom:14px;">Primeira semana: configure as ferramentas</div>
+    <div class="plan">
+      <div class="day"><div class="dn">1</div><div class="dl">Dia um</div><div class="task">Crie a página de reserva no Google Agenda: configure horários, duração dos serviços e intervalo. Compartilhe o link no Instagram e WhatsApp.</div><div class="tool-note"><b>Google Agenda (Agendamento de horários)</b></div></div>
+      <div class="day"><div class="dn">2</div><div class="dl">Dia dois</div><div class="task">Crie o formulário de anamnese nos Formulários Google com os campos que você usa no papel hoje. Teste o preenchimento pelo celular. Salve o link.</div><div class="tool-note"><b>Formulários Google (Google Forms)</b></div></div>
+      <div class="day"><div class="dn">3</div><div class="dl">Dia três</div><div class="task">Teste o fluxo completo: peça para uma amiga agendar pelo link de agendamento, veja o lembrete chegar, e preencha o formulário. Ajuste o que precisar.</div><div class="tool-note"><b>Google Agenda (Agendamento de horários) + Formulários Google (Google Forms)</b></div></div>
+      <div class="day"><div class="dn">4</div><div class="dl">Dia quatro</div><div class="task">Crie o Custom GPT 'Beleza Pura' no ChatGPT. Teste com uma foto real de procedimento. Ajuste o tom se necessário.</div><div class="tool-note"><b>Custom GPT (ChatGPT)</b></div></div>
+    </div>
+
+    <div style="margin-top:28px;background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;padding:22px;">
+      <div style="font-family:var(--serif);font-size:1.1rem;color:var(--accent);margin-bottom:14px;">Depois da primeira semana</div>
+      <div class="steps">
+        <div class="step"><span class="sn">1</span><div><div class="sh">Consolidar a rotina digital</div><div class="sd">Use o Agendamento de horários do Google Agenda por 15 dias. No final, meça quantas faltas reduziram (com os lembretes automáticos) e quanto tempo você economizou no WhatsApp.</div></div></div>
+        <div class="step"><span class="sn">2</span><div><div class="sh">Instagram em 3x por semana</div><div class="sd">Use o Custom GPT para planejar 2 semanas de posts de uma vez. Publique 3x por semana. Depois de 30 dias, avalie o engajamento.</div></div></div>
+        <div class="step"><span class="sn">3</span><div><div class="sh">Avaliar migração para sistema especializado</div><div class="sd">Se o Google Agenda + Google Forms atenderem bem, ótimo. Se sentir falta de funções integradas (anamnese no mesmo lugar do agendamento), avalie o Agendiva ou Estetia CRM como upgrade.</div></div></div>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- O QUE VEM DEPOIS -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">A próxima fase</div><h2>O que pode vir depois</h2></div>
+    <div class="after">
+      <div class="after-item"><div class="n">01</div><div class="arule"></div><div class="txt">CRM completo com prontuário eletrônico<br><span style="font-weight:400;font-size:.85rem;color:var(--ink-soft);display:block;margin-top:6px;">Quando a clínica crescer e você sentir falta de histórico clínico unificado, fotos de evolução e relatórios de desempenho, avalie sistemas como Estetia CRM. Eles unificam agendamento, prontuário e financeiro num lugar só.</span></div><div class="tool-note"><a href='https://estetiacrm.com.br'>Estetia CRM</a> (verificar plano atual na web)</div></div>
+      <div class="after-item"><div class="n">02</div><div class="arule"></div><div class="txt">WhatsApp Business com Catálogo<br><span style="font-weight:400;font-size:.85rem;color:var(--ink-soft);display:block;margin-top:6px;">Configure o Catálogo de serviços no WhatsApp Business com fotos, descrições e preços. As clientes veem antes de perguntar — elimina mais uma leva de mensagens repetitivas.</span></div><div class="tool-note"><a href='https://whatsapp.com/business'>WhatsApp Business</a></div></div>
+      <div class="after-item"><div class="n">03</div><div class="arule"></div><div class="txt">Automação de marketing com recall<br><span style="font-weight:400;font-size:.85rem;color:var(--ink-soft);display:block;margin-top:6px;">Quando o banco de clientes crescer, configure campanhas automáticas de retorno (ex.: 'Você não vem há 60 dias'). Verifique se a ferramenta escolhida tem essa função nativa ou se precisaria de um middleware como n8n para conectar os sistemas.</span></div><div class="tool-note">Consulte a documentação da ferramenta escolhida · <a href='https://n8n.io'>n8n</a> (para integrações)</div></div>
+    </div>
+  </div></section>
+
+  <!-- IMPACTO FINANCEIRO -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">O resultado no bolso</div><h2>Impacto financeiro</h2></div>
+    <div class="fin">
+      <div class="card hero"><div class="label">ROI líquido mensal</div><div class="big">R$ 500–1.100/mês</div><div class="cap">economia estimada já removendo o custo das ferramentas</div></div>
+      <div class="card"><div class="label">Tempo devolvido</div><div class="big">6–10 h</div><div class="cap">por semana</div></div>
+      <div class="card"><div class="label">Custo das ferramentas</div><div class="big">R$ 40–150/mês</div><div class="cap">por mês</div></div>
+    </div>
+    <div class="fin-note" style="margin-top:18px;background:var(--bg-alt);border-radius:10px;padding:16px;font-size:.82rem;line-height:1.6;">
+      <b>🧮 Base do cálculo:</b> Agendamento: ~2h/dia (10h/sem) eliminadas por agendamento online + lembrete. Anamnese: 15min/cliente nova, 6–10/mês → digital reduz a 2min. Instagram: Custom GPT reduz 2h/sem para 15min. Fator de adoção: 60–85%. Horas: 6–10h/sem × 4,33 sem × R$ 25/h = R$ 650–1.082/mês. Menos custo ferramentas (R$ 40–150/mês) = R$ 500–1.100/mês.<br>
+      <b>💰 Valor da hora utilizado:</b> R$ 25/h (mínimo da faixa — fonte: você mencionou R$ 20–30/h para tarefas administrativas)<br>
+      <span style="opacity:.7;">Faixas conservadoras com curva de aprendizado. Preços de ferramentas verificados na web em julho/2026.</span>
+    </div>
+  </div></section>
+
+  <!-- VALOR DA CURADORIA (NÃO repete finanças — foca no valor do relatório em si) -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">O valor desta curadoria</div><h2>O que este relatório entregou</h2></div>
+    <div style="background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;padding:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;">
+      <div><div style="font-family:var(--serif);font-size:1.8rem;color:var(--accent);">5–8 h</div><div style="font-size:.85rem;color:var(--ink-soft);margin-top:6px;">horas de pesquisa que você não precisou fazer</div></div>
+      <div><div style="font-family:var(--serif);font-size:1.8rem;color:var(--accent);">3</div><div style="font-size:.85rem;color:var(--ink-soft);margin-top:6px;">ferramentas analisadas e recomendadas para o seu caso</div></div>
+      <div><div style="font-family:var(--serif);font-size:1.8rem;color:var(--accent);">3</div><div style="font-size:.85rem;color:var(--ink-soft);margin-top:6px;">oportunidades priorizadas por impacto e esforço</div></div>
+    </div>
+    <p style="font-size:.82rem;color:var(--ink-soft);margin-top:16px;font-style:italic;">R$ 125–280 em horas de pesquisa economizadas — mesmo valor/hora usado no <a href="#impacto-financeiro" style="color:var(--accent);">Impacto Financeiro</a> (R$ 25/h). Base: Clínica de estética é um segmento específico com ferramentas nichadas. Você começou do zero (sem sistema, agenda de papel). Pesquisa envolveu identificar ferramentas brasileiras para estética, comparar planos e verificar integrações. Todas as recomendações têm preços, links e fontes verificadas na web — sem achismo.</p>
+  </div></section>
+
+  <!-- CONCIERGE -->
+  <section><div class="pad">
+    <div class="concierge">
+      <div class="eyebrow">Se você quiser companhia na implementação</div>
+      <h3>Concierge</h3>
+      <p>O plano de ação está pronto. Se implementar sozinho parecer mais lento ou mais difícil do que ter acompanhamento, o Concierge existe para isso.</p>
+      <ul style="color:var(--bg);opacity:.92;margin:14px 0 14px 18px;padding:0;list-style:none;font-size:.92rem;">
+        <li style="margin-bottom:8px;">✦ 2 sessões de 45 min/mês (Google Meet) — ajuste do que já foi feito, abordar outras dores e processos, priorização</li>
+        <li style="margin-bottom:8px;">✦ Hub de conhecimento: painel com horas economizadas e ROI mensal</li>
+        <li style="margin-bottom:8px;">✦ Até 2 recursos personalizados/mês (skill, script, workflow) sob demanda</li>
+        <li style="margin-bottom:8px;">✦ Prioridade em dúvidas (WhatsApp, resposta em até 24h úteis)</li>
+      </ul>
+      <div class="bonus" style="margin-top:16px;">
+        <b>Crédito do Encorpado:</b> seu investimento no Encorpado é integralmente aplicado como crédito no Concierge ou no Projeto — você não paga duas vezes pela degustação.<br>
+        <span style="font-size:.82rem;opacity:.8;">💰 Preços e detalhes em <a href="https://degustia.com.br">degustIA.com.br</a>.</span>
+      </div>
+      <div class="bonus" style="margin-top:10px;background:rgba(255,255,255,.08);">
+        <b>Garantia em 2 camadas:</b><br>
+        ✦ Cancele quando quiser, sem multa, sem fidelidade.<br>
+        ✦ Se em 60 dias você participou das sessões, seguiu o plano e não recuperou o investimento em horas economizadas, devolvo 100%.
+      </div>
+    </div>
+  </div></section>
+
+  <!-- ASSINATURA -->
+  <div class="sign">
+    <div class="flourish">✧</div>
+    <div class="by">Sob medida, Cali</div>
+    <div class="loc">Brasil · Sommelier de IA</div>
+  </div>
+
+</div>
+</body>
+</html>

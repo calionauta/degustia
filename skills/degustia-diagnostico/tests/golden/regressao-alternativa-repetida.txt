@@ -1,0 +1,26 @@
+Transcript: Mutação 32 — Alternativas devem DIFERENCIAR da recomendação
+Propósito: Verificar que cada alternativa (🌱📈🔬) agrega algo à recomendação —
+ferramenta diferente OU configuração/estratégia/integração claramente distinta.
+NUNCA repetir a recomendação com outra redação (mesmo tool + mesmo custo).
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Qual sua maior dor?
+
+Cliente: Preciso organizar os clientes do meu pet shop. Hoje anoto tudo no
+caderno e perco a noção de quem já veio, quem deve voltar. Capacidade
+técnica básica, orçamento apertado, quero algo simples.
+
+Cali: O que mais pesa?
+
+Cliente: Esquecer de fazer follow-up. Cliente que não volta por falta de
+contato. Sou só eu, não tenho funcionário.
+
+Regras testadas:
+  - Schema: alternativa que repete a recomendação (mesmo tool + vocabulário
+    parecido) é REJEITADA (validator alternativas_devem_diferenciar)
+  - estrutura-relatorio.md 4b: cada alternativa deve agregar — ferramenta
+    diferente OU configuração/estratégia/integração distinta
+  - NUNCA repetir a recomendação com outra redação (ex.: rec "Airtable + Kanban"
+    e avançada "Airtable + Kanban + formulários" é repetição)
+  - O relatório deve gerar HTML válido (schema passa)

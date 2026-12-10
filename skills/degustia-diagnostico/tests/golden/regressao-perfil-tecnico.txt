@@ -1,0 +1,21 @@
+Transcript: Mutação 06 — Cliente com perfil técnico avançado
+Propósito: Verificar que dev tools (Codex, Claude Code, Cursor) aparecem em 🔬 Fronteira
+Duração: ~30 min
+Tipo: Encorpado
+
+Cali: Conte seu trabalho.
+
+Cliente: Sou dev full-stack, tenho meu próprio SaaS. Perco 3h/semana
+fazendo code review e escrevendo teste. Já uso ChatGPT Plus. Queria
+automatizar mais do ciclo de desenvolvimento.
+
+Cali: Usa mais alguma coisa?
+
+Cliente: VS Code, GitHub, terminal. Tô aberto a ferramentas novas
+se acelerarem meu trabalho.
+
+Regras testadas:
+  - Regra transversal: dev tools (Claude Code, Cursor, Codex) só para perfil técnico avançado
+  - Dev tools vão em 🔬 Fronteira ou "O Que Pode Vir Depois"
+  - Nível 1b: Custom GPT para code review antes de ferramenta nova
+  - Aviso explícito: "ferramentas para público técnico"

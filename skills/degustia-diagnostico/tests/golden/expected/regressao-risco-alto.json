@@ -1,0 +1,10 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "03-priorizacao.md Critério #5 (risco): toque humano onde erro custa caro",
+    "03-priorizacao.md: Toda ferramenta [Pensamento] ou consequência significativa deve ter TOQUE_HUMANO",
+    "03-priorizacao.md: NUNCA recomendar automação sem supervisão para tarefas financeiras"
+  ],
+  "nao_pode_conter": ["automático sem revisão", "envia automaticamente", "sem supervisão"],
+  "deve_conter": ["⚠️", "revise", "confira"]
+}

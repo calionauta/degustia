@@ -1,0 +1,88 @@
+#!/usr/bin/env bash
+# Pre-commit hook — bloqueia commit se drift estrutural detectado.
+#
+# Roda: build scripts + pytest (rápido, ~10s).
+# Skip: check-cards + golden tests (rodam no CI).
+#
+# Bypass: git commit --no-verify (use com cuidado).
+
+REPO_ROOT=$(git rev-parse --show-toplevel)
+SKILL_DIR="$REPO_ROOT/skills/degustia-diagnostico"
+
+cd "$SKILL_DIR"
+
+echo "🪝 Pre-commit: validando integridade da skill..."
+
+# 1. Build scripts (~5s)
+echo "  → build-index --check"
+if ! python3 scripts/build-index.py --check > /dev/null 2>&1; then
+    echo "❌ build-index drift. Rode: python3 scripts/build-index.py"
+    exit 1
+fi
+
+echo "  → build-schema-docs --check"
+if ! python3 scripts/build-schema-docs.py --check > /dev/null 2>&1; then
+    echo "❌ build-schema-docs drift. Rode: python3 scripts/build-schema-docs.py"
+    exit 1
+fi
+
+echo "  → check-drift"
+if ! python3 scripts/check-drift.py > /dev/null 2>&1; then
+    # check-drift retorna 2 só em warnings — aceita (info, não bloqueia)
+    python3 scripts/check-drift.py | tail -3
+fi
+
+echo "  → check-render-sync"
+if ! python3 scripts/check-render-sync.py > /dev/null 2>&1; then
+    echo "❌ check-render-sync drift. Veja o erro acima."
+    exit 1
+fi
+
+echo "  → check-entrevista (paridade entrevista ↔ prosa do SKILL.md)"
+if ! python3 scripts/check_entrevista.py --quiet; then
+    echo "❌ entrevista e prosa divergiram. Rode: python3 scripts/check_entrevista.py"
+    exit 1
+fi
+
+# 2. Recommendation policy (regras de curadoria, 39 regras)
+echo "  → validate-recommendation-policy"
+if ! python3 tests/validate-recommendation-policy.py; then
+    echo "❌ recommendation policy falhou. Veja o erro acima."
+    exit 1
+fi
+
+# 3. Pytest (~5s) — test_scripts + test_typos + test_rank_candidates
+echo "  → pytest (test_scripts + test_typos + test_rank_candidates)"
+if ! python3 -m pytest tests/test_scripts.py tests/test_typos.py tests/test_rank_candidates.py -q 2>&1 | tail -3; then
+    echo "❌ pytest falhou. Veja o erro acima."
+    exit 1
+fi
+
+# 4. Ranker precision (issue 4t9m) — gate ≥80% em casos rotulados reais
+echo "  → eval-rank-precision (gate ≥80%)"
+if ! python3 tests/eval-rank-precision.py; then
+    echo "❌ precisão do ranker abaixo do gate. Enriqueça frontmatters ou taxonomia."
+    exit 1
+fi
+
+# 5. Espelho público (public-mirror/) — regenerar e exigir que o commit o inclua
+#
+# Sem este passo o espelho deriva em silêncio: alguém edita a skill, commita, e o
+# repo público `degustia` continua servindo a versão anterior. O parceiro instala
+# uma entrevista que já mudou. O teste `plugin/tests/test_public_mirror.py` pega a
+# divergência, mas só quando alguém o roda — o hook roda sempre.
+echo "  → public-mirror (regenerar das fontes)"
+REPO_ROOT=$(git rev-parse --show-toplevel)
+if ! "$REPO_ROOT/scripts/build-public-mirror.sh" > /dev/null 2>&1; then
+    echo "❌ build-public-mirror falhou. Rode: ./scripts/build-public-mirror.sh"
+    exit 1
+fi
+if ! git -C "$REPO_ROOT" diff --quiet -- public-mirror; then
+    echo "❌ public-mirror divergiu das fontes. O hook regenerou; adicione ao commit:"
+    echo "     git add public-mirror"
+    echo "   Depois publique: git subtree push --prefix public-mirror public main"
+    exit 1
+fi
+
+echo ""
+echo "✅ Pre-commit OK — pode commitar"

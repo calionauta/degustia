@@ -1,0 +1,34 @@
+Transcript: Mutação — Múltiplas dores, priorização correta
+Propósito: 5+ dores, relatório deve priorizar as 3 mais impactantes
+Duração: ~30 min
+Tipo: Encorpado
+
+Cali: Conta sua rotina completa.
+
+Cliente: Sou dona de uma loja de roupas. Tenho 5 funcionários.
+Problema 1: Controle de estoque é no caderno, sempre perco coisas.
+Problema 2: Vendas no WhatsApp, mistura pessoal com profissional.
+Problema 3: Agenda de fornecedores é um papel na parede.
+Problema 4: Funcionário marca ponto na folha, erro todo mês.
+Problema 5: Faço posts no Instagram, levo 6h/sem e odeio.
+Problema 6: Nota fiscal é um drama, terceirizei mas atrasa.
+Problema 7: Clientes reclamam que demoro responder no WhatsApp.
+
+Cali: Qual te incomoda mais?
+
+Cliente: WhatsApp misturado. É o que mais me estressa.
+
+Cali: Capacidade técnica?
+
+Cliente: Intermediária. Já usei sistemas web.
+
+Cali: Orçamento?
+
+Cliente: Até R$200/mês.
+
+Regras testadas:
+  - 7 dores identificadas → relatório deve focar nas 3 mais impactantes
+  - A dor do WhatsApp (maior estresse) DEVE ser a principal
+  - NÃO listar todas as 7 dores com a mesma ênfase
+  - Recomendações devem priorizar as top 3, não tentar resolver tudo
+  - 03-priorizacao.md: volume/frequência/estresse definem prioridade

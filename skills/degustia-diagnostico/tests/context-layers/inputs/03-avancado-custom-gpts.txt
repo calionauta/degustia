@@ -1,0 +1,15 @@
+PERFIL: Avançado — já cria Custom GPTs
+CAPACIDADE TÉCNICA: Avançada
+FERRAMENTAS ATUAIS: ChatGPT Plus, Custom GPTs, Notion, Zapier (básico)
+DORES:
+- "criei 5 Custom GPTs mas eles ainda alucinam formato de saída"
+- "queria que o GPT validasse o formato antes de entregar"
+- "o zapier fica caro, queria algo mais barato em escala"
+OBJETIVO: Mais determinismo e menor custo por execução
+SERVIÇO: Encorpado (45 min)
+
+NÍVEL ESPERADO DA RECOMENDAÇÃO PRINCIPAL: Nível 2-3
+- Claude Skill com scripts nas actions (determinismo, scripts de validação)
+- n8n como alternativa ao Zapier (mais barato em escala)
+- PODE mencionar agentes como 🔬 Fronteira (próximo degrau)
+- NÃO recomendar prompt simples ou ferramenta que ele já domina

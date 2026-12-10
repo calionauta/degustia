@@ -1,0 +1,15 @@
+{
+  "tipo": "sutil",
+  "regras_testadas": [
+    "03-priorizacao.md Nível 1a: Google Agenda antes de ferramenta nova (mesmo em Sutil)",
+    "03-priorizacao.md: priorizacao se aplica a TODOS os tipos de relatorio",
+    "diferencas-planos.md: Sutil nao recomenda ferramenta paga como principal"
+  ],
+  "nao_pode_conter": [
+    "Cal.com",
+    "Typeform"
+  ],
+  "deve_conter": [
+    "Google Agenda"
+  ]
+}

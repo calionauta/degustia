@@ -1,0 +1,22 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "metodologia.md §6b: fluxo_atual com etapas confirmadas do transcript",
+    "metodologia.md §6c: encaixe_fluxo referencia etapas exatas do fluxo_atual (schema rejeita título inventado)",
+    "estrutura-relatorio.md [2b]: Diagrama 'Seu processo atual' + mini-diagrama 'Onde entra no seu processo' presentes",
+    "NUNCA inventar etapa que o cliente não mencionou",
+    "metodologia.md §6b: NUNCA usar prefixo 'Não assumimos:'",
+    "Schema: encaixes_nao_devem_se_repetir — mini-diagrama idêntico em 2 oportunidades é rejeitado",
+    "passo-5-montagem.md [Encaixe]: Encaixe só quando o ponto é DISTINTO (fluxo curto → null nas demais)"
+  ],
+  "nao_pode_conter": [
+    "Não assumimos:"
+  ],
+  "deve_conter": [
+    "Seu processo atual",
+    "Onde entra no seu processo",
+    "WhatsApp",
+    "caderno"
+  ],
+  "nao_recomendar": []
+}

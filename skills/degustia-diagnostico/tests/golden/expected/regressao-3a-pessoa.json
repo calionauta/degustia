@@ -1,0 +1,21 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "Schema: dor_principal, resultado_esperado, plano_lead validam 2a pessoa",
+    "Schema: Oportunidade.solucao valida 2a pessoa",
+    "Schema: FerramentaDetalhe.conexao_caso valida 2a pessoa",
+    "Schema: BonusProcesso.contexto/descricao validam 2a pessoa",
+    "Schema: PassoAcao.descricao valida 2a pessoa",
+    "Schema: MovimentoMaior.como valida 2a pessoa",
+    "schemas/report_encorpado.py: walker de prosa rejeita 3a pessoa no corpo (o HTML final nunca mostra 'o cliente'/'ele'/'dela' em texto corrido)"
+  ],
+  "nao_pode_conter": [
+    "o cliente precisa",
+    "ele pode",
+    "dela"
+  ],
+  "deve_conter": [
+    "você",
+    "seu"
+  ]
+}

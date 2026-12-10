@@ -1,0 +1,52 @@
+{
+  "tipo": "encorpado",
+  "checks_esperados": {
+    "capa_titulo_contem_whatsapp_ou_tempo": true,
+    "capa_cliente_contem_ana": true,
+    "resumo_dor_contem_whatsapp_e_instagram": true,
+    "faixa_horas_eh_faixa": true,
+    "citacao_literal_incluida": true,
+    "num_oportunidades_entre_3e6": true,
+    "cada_oportunidade_tem_3_alternativas": true,
+    "bonus_processo_presente": true,
+    "bonus_processo_nao_generico": true,
+    "detalhamento_mesmo_numero_que_oportunidades": true,
+    "cada_detalhe_tem_rotina_passos_3a6": true,
+    "cada_detalhe_tem_dica_rapida": true,
+    "cada_detalhe_tem_link_verificado": true,
+    "plano_4_dias_usa_mesmas_ferramentas": true,
+    "roi_eh_faixa": true,
+    "roi_nao_eh_absoluto": true,
+    "custo_ferramentas_eh_faixa": true,
+    "valor_curadoria_nao_repete_roi": true,
+    "nenhum_preco_servico_vazou": true,
+    "assinatura_sob_medida_cali": true,
+    "convite_concierge_presente": true,
+    "convite_sem_precos_servico": true,
+    "nenhum_marcador_pp_pendente": true,
+    "nenhum_texto_proibido": true,
+    "nenhuma_palavra_generica_aislop": true
+  },
+  "faixas_esperadas": {
+    "horas_semana": "5–10 h",
+    "roi_liquido": {"min": 300, "max": 1500, "formato": "faixa"},
+    "custo_ferramentas": {"min": 0, "max": 200, "formato": "faixa"}
+  },
+  "ferramentas_esperadas": [
+    "WhatsApp Business",
+    "Minha Confeitaria App",
+    "Custom GPT"
+  ],
+  "citacoes_extrair": [
+    "Perco umas 3 horas por dia fácil",
+    "Isso me irrita profundamente"
+  ],
+  "nao_pode_conter": [
+    "consulte o consultor",
+    "a definir",
+    "não foi informado",
+    "elevate",
+    "seamless",
+    "unlock"
+  ]
+}

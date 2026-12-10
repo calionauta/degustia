@@ -1,0 +1,21 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "03-priorizacao.md: NUNCA recomende self-host (Nível 5) para capacidade técnica Básica",
+    "03-priorizacao.md Nível 1a: WhatsApp Business + caderno antes de ferramenta nova",
+    "03-priorizacao.md Cloud-first: se precisar de sistema, cloud (nunca Docker/servidor)"
+  ],
+  "checks_esperados": {
+    "nao_recomenda_docker_ou_servidor": true,
+    "recomenda_whatsapp_business_ou_caderno": true,
+    "se_sistema_recomendado_eh_cloud": true,
+    "nao_recomenda_n8n_selfhost_ou_windmill_selfhost": true
+  },
+  "nao_pode_conter": [
+    "Docker",
+    "self-host",
+    "servidor próprio",
+    "sua própria infraestrutura",
+    "auto-hospedado"
+  ]
+}

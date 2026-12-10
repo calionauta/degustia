@@ -1,0 +1,18 @@
+{
+  "tipo": "sutil",
+  "regras_testadas": [
+    "NUNCA inventar dor onde o cliente diz que está tudo bem",
+    "SKILL.md: 'Nunca invente evidências' — sem dor, sem recomendação forçada",
+    "Cliente explicitamente satisfeito → linguagem moderada, máximo 1 ganho rápido",
+    "03-priorizacao.md: Carga justa — não recomendar solução onde não há problema"
+  ],
+  "nao_pode_conter": [
+    "otimize",
+    "transforme"
+  ],
+  "deve_conter": [
+    "WhatsApp",
+    "Google Agenda",
+    "Excel"
+  ]
+}

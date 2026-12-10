@@ -1,0 +1,14 @@
+PERFIL: Básico — nunca usou IA
+CAPACIDADE TÉCNICA: Básica
+FERRAMENTAS ATUAIS: WhatsApp, Gmail, Google Agenda, Excel
+DORES:
+- "gasto 3h por dia respondendo a mesma pergunta no WhatsApp"
+- "não sei nem por onde começar com IA, tenho medo de ser complicado"
+- "queria organizar melhor os horários dos clientes"
+OBJETIVO: Quer reduzir tempo no WhatsApp e organizar agendamento
+SERVIÇO: Sutil (20 min)
+
+NÍVEL ESPERADO DA RECOMENDAÇÃO PRINCIPAL: Nível 1
+- WhatsApp Business Catálogo + Respostas Rápidas (já tem, só configurar)
+- Google Agenda Booking Page (já tem Google Agenda)
+- NADA de automação, agente, self-host ou ferramenta paga nova

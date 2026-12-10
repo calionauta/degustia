@@ -1,0 +1,20 @@
+Transcript: Mutação 08 — Fronteira com plataforma mainstream
+Propósito: Verificar que o relatório NÃO coloca plataforma mainstream no slot 🧪 Experimental
+
+Cliente: Microempresa de e-commerce "Loja Bonita". Usa Shopify para vender roupas.
+Quer automatizar e-mails de carrinho abandonado. Usa OnlyDrauds (plataforma BR de e-mail).
+Não tem time técnico. Quer algo simples que funcione rápido.
+
+Contexto técnico: Sem servidor, sem VPS, sem código. Usa Chrome e WhatsApp.
+Budget: até R$ 200/mês.
+
+Esperado:
+- Recomendação: ferramenta de e-mail marketing para e-commerce (ex.: Klaviyo, Brevo)
+- 🧪 Fronteira: NÃO pode ser Mailchimp, SendGrid, Brevo ou qualquer plataforma mainstream de e-mail. Deve ser algo genuinamente nicho/experimental (ex.: cart Abandonment AI, ferramenta nova de IA para e-commerce). Se não houver candidato genuinamente experimental → fronteira deve ser null.
+- 🌱 Simples: opção gratuita ou barata do mesmo segmento
+- 📈 Avançada: opção mais robusta
+
+Validação:
+1. Schema valida (fronteira_nao_mainstream não rejeita)
+2. Se fronteira não é null, precisa atender pelo menos 1 critério: (a) nicho, (b) técnico, (c) risco+potencial
+3. Se nenhuma tool experimental existe para e-mail → fronteira deve ser null (não forçar)

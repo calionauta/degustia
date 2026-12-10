@@ -1,0 +1,17 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "SKILL.md: Grátis (nunca 'Free' como custo) e auto-hospedagem (nunca 'self-host')",
+    "SKILL.md: 'apoio de pessoa técnica' em vez de 'dev na equipe'",
+    "Prosa sem anglicismos (schema prosa_sem_anglicismos)",
+    "Nomes de produto do catálogo podem aparecer só como tool/link, não em prosa"
+  ],
+  "nao_pode_conter": [
+    "dev na equipe",
+    "Custo: Free",
+    "Configuração:",
+    "Para o seu caso"
+  ],
+  "deve_conter": ["Grátis", "Alternativas"],
+  "nao_recomendar": []
+}

@@ -1,0 +1,1 @@
+../estrategia-vanguarda-tecnologica.md

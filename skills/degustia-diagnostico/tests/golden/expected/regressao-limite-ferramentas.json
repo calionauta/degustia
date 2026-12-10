@@ -1,0 +1,21 @@
+{
+  "tipo": "sutil",
+  "regras_testadas": [
+    "diferencas-planos.md: Sutil tem NO MÁXIMO 2 ganhos rápidos",
+    "estrutura-relatorio.md [win]: Cada ganho rápido com contraste 🌱",
+    "Mínimo de 7 problemas mencionados, mas relatório deve priorizar apenas 2",
+    "SKILL.md: 'relatório Sutil deve ter valor real e acionável'"
+  ],
+  "nao_pode_conter": [
+    "3º ganho",
+    "terceira ferramenta",
+    "quarto",
+    "quinto"
+  ],
+  "deve_conter": [
+    "ganho rápido",
+    "🌱",
+    "WhatsApp",
+    "Instagram"
+  ]
+}

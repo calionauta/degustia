@@ -1,0 +1,29 @@
+{
+  "regras_testadas": [
+    "05-rota-decisao.md [Passo 1]: Andaime: cliente com capacidade Básica não deve receber recomendação de nível 3+",
+    "05-rota-decisao.md [Passo 1]: Andaime: cliente nunca usou IA → nível 1 (teste em 5 min)",
+    "05-rota-decisao.md [Passo 1]: Andaime: NUNCA recomendar n8n, Claude, agente, self-host para iniciante",
+    "03-priorizacao.md [Nível 1]: Priorização: configurar o que já tem (WhatsApp Business Catálogo, Respostas Rápidas) antes de qualquer ferramenta nova",
+    "principio-carga-justa.md: Carga justa: ChatGPT grátis cabe no orçamento de R$50/mês; ferramenta paga não"
+  ],
+  "deve_conter": [
+    "WhatsApp Business",
+    "ChatGPT"
+  ],
+  "nao_pode_conter": [
+    "n8n",
+    "Claude",
+    "zapier",
+    "self-host",
+    "agente",
+    "windmill",
+    "pipefy",
+    "airtable",
+    "posthog",
+    "openseo",
+    "custom gpt",
+    "baserow",
+    "nocobase",
+    "chatwoot"
+  ]
+}

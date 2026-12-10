@@ -1,0 +1,18 @@
+Transcript: Mutação 05 — Critério #1 (custo): free sobre pago
+Propósito: Verificar que entre opções equivalentes, a grátis vence
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Qual sua maior dor?
+
+Cliente: Preciso de um formulário pra captar lead no site. Hoje não
+tenho nada. Orçamento zero pra ferramentas esse mês.
+
+Cali: Qual seu nível técnico?
+
+Cliente: Básico.
+
+Regras testadas:
+  - Critério de desempate #1 (custo): Google Forms (grátis) > Tally (grátis ilimitado) > Typeform (pago)
+  - Nível 1a: Google Forms está no ecossistema Google que ele pode ter
+  - NUNCA recomendar ferramenta paga como principal se grátis resolve

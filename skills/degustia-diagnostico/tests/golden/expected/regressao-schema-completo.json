@@ -1,0 +1,22 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "01-schemas.md: Schema: ReportEncorpado deve ter TODOS os campos obrigatórios preenchidos",
+    "Schema: dor_principal, FerramentaDetalhe.conexao_caso, custo, setup, economia, dica_rapida",
+    "Schema: Oportunidade.solucao + 3 alternativas (🌱📈🔬)",
+    "NENHUM campo [[MARCADOR_PENDENTE]] sem preenchimento",
+    "Schema: foco_principal, impacto (valor_hora, horas_semana, economia_mensal)"
+  ],
+  "nao_pode_conter": [
+    "[[",
+    "MARCADOR_PENDENTE",
+    "___",
+    "TODO"
+  ],
+  "deve_conter": [
+    "veterinária",
+    "agendamento",
+    "4h/sem",
+    "R$45"
+  ]
+}

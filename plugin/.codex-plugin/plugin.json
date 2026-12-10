@@ -1,0 +1,20 @@
+{
+  "name": "degustia",
+  "displayName": "Sommelier de IA",
+  "version": "0.11.0",
+  "description": "Entrevista guiada que devolve uma Curadoria de IA com poucas ferramentas certeiras.",
+  "publisher": "Cali",
+  "skills": [
+    "./skills/degustia"
+  ],
+  "mcp": "./mcp.remote.json",
+  "listing": {
+    "websiteURL": "https://degustia.com.br",
+    "supportURL": "https://degustia.com.br",
+    "privacyPolicyURL": "https://degustia.com.br/privacidade.html",
+    "termsOfServiceURL": "https://degustia.com.br/termos.html",
+    "category": "Productivity"
+  },
+  "license": "LicenseRef-Proprietary",
+  "repository": "https://github.com/calionauta/degustia"
+}

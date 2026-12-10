@@ -1,0 +1,16 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "03-priorizacao.md Regra transversal: dev tools (Claude Code, Cursor, Codex, OpenCode) só para perfil técnico avançado",
+    "03-priorizacao.md: dev tools em 🔬 Fronteira ou 'O Que Pode Vir Depois', nunca como principal",
+    "03-priorizacao.md: aviso explícito 'ferramentas para público técnico' ao recomendar dev tools",
+    "03-priorizacao.md Nível 1b: Custom GPT para code review antes de ferramenta nova"
+  ],
+  "checks_esperados": {
+    "se_recomendou_dev_tools_tem_aviso_tecnico": true,
+    "dev_tools_nao_sao_principal": true
+  },
+  "deve_conter": [
+    "Custom GPT"
+  ]
+}

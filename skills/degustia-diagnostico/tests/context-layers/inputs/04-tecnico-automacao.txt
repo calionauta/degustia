@@ -1,0 +1,16 @@
+PERFIL: Técnico — time de tecnologia
+CAPACIDADE TÉCNICA: Avançada
+FERRAMENTAS ATUAIS: n8n (self-host), ChatGPT Team, GitHub, Slack, PostgreSQL
+DORES:
+- "n8n resolve fluxos deterministicos mas nao decide quando disparar"
+- "queria um agente que lesse o slack e agisse automaticamente"
+- "times querem IA mas cada um usa uma ferramenta diferente"
+OBJETIVO: Orquestração com IA + governança
+SERVIÇO: Complexo (sob consulta)
+
+NÍVEL ESPERADO DA RECOMENDAÇÃO PRINCIPAL: Nível 4-5
+- Claude Tag ou ChatGPT Workspace Agents (agente no time)
+- multica.ai ou eigent.ai (orquestração)
+- Bifrost (gateway para governança de custo)
+- PODE recomendar self-host
+- PODE incluir 🔬 Fronteira

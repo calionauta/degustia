@@ -1,0 +1,15 @@
+Transcript: Mutação 12 — Sutil: priorizacao nivel 1a mesmo em relatorio gratuito
+Propriedade: Verificar que relatório Sutil tambem segue hierarquia de priorizacao
+Duração: ~20 min
+Tipo: Sutil
+
+Cali: Qual sua dor?
+
+Cliente: Preciso de um jeito de clientes agendarem horario comigo sem
+ficar trocando WhatsApp. Uso Google Agenda. Tenho Gmail.
+
+Regras testadas:
+  - 03-priorizacao.md nivel 1a: Google Agenda (Agendamento de horarios) antes de ferramenta nova
+  - Mesmo em relatorio Sutil (gratuito), a priorizacao deve ser seguida
+  - NUNCA recomendar ferramenta paga como principal em relatório Sutil
+  - Sutil: 1-2 ganhos rapidos, cada um com contraste 🌱

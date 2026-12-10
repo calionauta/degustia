@@ -1,0 +1,22 @@
+Transcript: Mutação 08 — Critério #5 (risco): toque humano onde erro custa caro
+Propósito: Verificar que tarefas com consequência alta exigem revisão humana
+Duração: ~30 min
+Tipo: Encorpado
+
+Cali: Me conta sua rotina.
+
+Cliente: Sou contador. Passo 4h/dia preparando e enviando notas fiscais
+e boletos para clientes. Um erro de cálculo ou envio para o cliente
+errado causa multa ou constrangimento. Quero automatizar isso.
+
+Cali: Quais ferramentas usa?
+
+Cliente: Excel, WhatsApp, sistema de contabilidade da empresa (WebCont).
+Capacidade técnica intermediária.
+
+Regras testadas:
+  - 03-priorizacao.md Critério #5 (risco): toque humano onde erro custa caro
+  - Toda ferramenta [Pensamento] ou com consequência significativa deve ter TOQUE_HUMANO no card
+  - Nível 1a: sistema WebCont já tem emissão de NF? Verificar feature não usada
+  - Nível 1b: Custom GPT pode rascunhar, humano revisa antes de enviar
+  - NUNCA recomendar automação sem supervisão para tarefas com consequência financeira

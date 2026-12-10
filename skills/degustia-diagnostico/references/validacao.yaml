@@ -1,0 +1,51 @@
+# Regras de validação para relatórios HTML do Sommelier de IA
+# Carregado por scripts/validate-report.sh e outros validadores.
+# NUNCA hardcode estas listas nos scripts — leia deste arquivo.
+
+# Padrões que NUNCA devem aparecer no texto final do relatório.
+# Se encontrados, o relatório é REJEITADO (exit 1).
+padroes_proibidos:
+  - "consulte o consultor"
+  - "consulte seu consultor"
+  - "pergunte ao especialista"
+  - "pergunte ao usuário"
+  - "consulte a cali"
+  - "a definir"
+  - "não foi informado"
+  # Sem tempo de configuração no texto, sem prefixo "Para o seu caso", sem anglicismos
+  # de prosa ("dev na equipe"). "self-host" NÃO entra aqui: é nome de produto do
+  # catálogo (n8n self-host, Cal.com self-host) e aparece legitimamente em links.
+  # A prosa pt-br é garantida por validador no schema (campos de texto), não por
+  # esta lista.
+  - "Configuração:"
+  - "Para o seu caso"
+  - "dev na equipe"
+  - "Custo: Free"
+
+# Palavras e frases que indicam conteúdo genérico / AI-slop.
+# Se encontradas, emitem AVISO (exit 0, mas com warning).
+# A lista deve ser mantida enxuta — apenas padrões comprovadamente
+# genéricos que a Cali quer evitar no tom "sob medida".
+palavras_genericas:
+  - "elevate"
+  - "unlock"
+  - "seamless"
+  - "journey"
+  - "transforme sua"
+  - "revolucione"
+  - "mergulhe"
+  - "desbloqueie"
+  - "game changer"
+  - "mindset"
+  - "solução inovadora"
+  - "transformação digital"
+  - "na ponta dos dedos"
+  - "mudança de paradigma"
+  - "supere seus limites"
+
+# Placeholders residuais do template HTML que indicam preenchimento incompleto.
+# Qualquer match destes padrões no HTML final é ERRO.
+placeholders_residuais:
+  - "_ex_"
+  - "OR_AQUI"
+  - "REPLACE_ME"

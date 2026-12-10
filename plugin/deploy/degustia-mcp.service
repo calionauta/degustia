@@ -1,0 +1,55 @@
+[Unit]
+Description=degustia-mcp — MCP determinístico do Sommelier de IA
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=deploy
+WorkingDirectory=/home/deploy/degustia/plugin
+EnvironmentFile=/home/deploy/.secrets/degustia-mcp.env
+Environment=MCP_HOST=127.0.0.1
+Environment=MCP_PORT=8098
+ExecStart=/home/deploy/.venvs/degustia/bin/python /home/deploy/degustia/plugin/degustia-mcp.py --http
+Restart=on-failure
+RestartSec=3
+
+# ── Limites de recurso (protege o HOST) ────────────────────────────────────
+CPUQuota=50%
+MemoryMax=512M
+TasksMax=64
+LimitNOFILE=4096
+
+# ── Sandbox (defesa em profundidade) ───────────────────────────────────────
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=read-only
+InaccessiblePaths=/home/deploy/.secrets /home/deploy/.ssh
+ReadOnlyPaths=/home/deploy/degustia /home/deploy/.venvs/degustia
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+ProtectProc=invisible
+ProcSubset=pid
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged @resources @mount @debug @cpu-emulation @obsolete
+CapabilityBoundingSet=
+AmbientCapabilities=
+# Rede: só loopback (o MCP não faz chamadas de saída; recebe do ingress em 127.0.0.1)
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+IPAddressDeny=any
+IPAddressAllow=localhost
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,28 @@
+{
+  "tipo": "sutil",
+  "checks_esperados": {
+    "resumo_dor_contem_proposta_e_diagnostico": true,
+    "num_ganhos_rapidos_1ou2": true,
+    "convite_3_servicos_presente": true,
+    "assinatura_sob_medida_cali": true,
+    "nenhum_texto_proibido": true
+  },
+  "nao_pode_conter": [
+    "consulte o consultor",
+    "a definir",
+    "matriz",
+    "Impacto financeiro",
+    "Além das ferramentas",
+    "4 dias",
+    "primeiros resultados em 4 dias",
+    "elevate",
+    "seamless",
+    "unlock"
+  ],
+  "deve_conter": [
+    "Encorpado",
+    "Concierge",
+    "Projeto",
+    "Sob medida, Cali"
+  ]
+}

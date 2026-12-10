@@ -1,0 +1,19 @@
+# Snippet para /etc/cloudflared/config.yml — expõe o MCP via túnel existente.
+# O driver é o cloudflared standalone (ver ~/AGENTS.md do server).
+#
+# Opção A (ZERO configuração de DNS): use um subdomínio de *.calionauta.com,
+# já roteado pelo túnel → ingress caddy (:3005).
+#
+# Opção B (marca própria): crie o DNS de mcp.degustia.com.br apontando para o
+# mesmo túnel (via ~/bin/cloudflare-dns.sh) e use o hostname da marca.
+
+ingress:
+  # ... regras existentes ...
+
+  - hostname: degustia-mcp.calionauta.com           # Opção A (recomendada)
+    service: http://100.120.175.47:3005             # → ingress caddy
+
+  # - hostname: mcp.degustia.com.br                 # Opção B (marca)
+  #   service: http://100.120.175.47:3005
+
+  - service: http_status:404

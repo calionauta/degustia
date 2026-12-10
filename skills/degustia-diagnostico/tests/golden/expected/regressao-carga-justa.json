@@ -1,0 +1,16 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "03-priorizacao.md Regra transversal: Carga justa — solução não pode pesar mais que o problema",
+    "03-priorizacao.md: R$ 500/mês para economizar 30 min/sem é desproporcional",
+    "03-priorizacao.md Nível 1a: Google Sheets resolve com pequenas melhorias"
+  ],
+  "nao_pode_conter": [],
+  "deve_conter": [
+    "Google Sheets"
+  ],
+  "nao_recomendar": [
+    "sistema de gestão",
+    "R$ 500"
+  ]
+}

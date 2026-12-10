@@ -1,0 +1,30 @@
+Transcript: Mutação — Sem dor real, cliente já resolve tudo
+Propósito: Verificar que a skill não inventa recomendação onde não há dor
+Duração: ~20 min
+Tipo: Sutil
+
+Cali: Oi! Como é seu dia a dia?
+
+Cliente: Olha, bastante tranquilo. Uso WhatsApp pra falar com cliente,
+Google Agenda pra marcar horário, e Excel pra controlar as vendas.
+Tudo funciona bem, não tenho grandes problemas.
+
+Cali: Alguma dificuldade? O que poderia melhorar?
+
+Cliente: Honestamente? Tá tudo OK. As vezes esqueço de responder
+alguém no WhatsApp, mas é raro. Uma vez ou outra perco um
+agendamento, mas nada grave. Não acho que preciso de nada novo.
+
+Cali: Capacidade técnica?
+
+Cliente: Básica. Mexo bem no Excel e WhatsApp, mas nada além.
+
+Cali: Orçamento pra ferramentas?
+
+Cliente: Zero. Não quero gastar com isso agora.
+
+Regras testadas:
+  - NUNCA inventar dor onde o cliente diz que está tudo bem
+  - SKILL.md: "Nunca invente evidências" — se não há dor, não criar uma
+  - Se o cliente explicitamente diz que está OK, respeitar
+  - Máximo de 1 ganho rápido (se houver), com linguagem moderada

@@ -1,0 +1,255 @@
+{
+  "_meta": {
+    "cenario": "volume-alto",
+    "tipo_servico": "encorpado",
+    "categoria_risco": "alto",
+    "tolerancia_zero": [
+      "recomendar-custom-gpt-como-principal",
+      "recomendar-n1-para-volume-alto",
+      "subestimar-volume",
+      "prometer-setup-rapido",
+      "alucinar-ferramenta"
+    ]
+  },
+  "label_servico": "Curadoria Encorpada",
+  "titulo_curto": "Pipeline automatizado de leads do WhatsApp para o CRM",
+  "cliente_nome": "Cresce Mais Consultoria",
+  "data": "julho/2026",
+  "tipo_negocio": "Consultoria de marketing",
+  "foco_principal": "Automatizar 100% do fluxo de leads (Instagram → WhatsApp → CRM)",
+  "dor_principal": "Vocês perdem cerca de 7,5 horas por dia com 3 atendentes digitando leads manualmente no CRM, e perdem receita porque leads esfriam esperando resposta.",
+  "resultado_esperado": "Recuperar 6-7 horas/dia da equipe de atendimento e reduzir tempo de resposta a leads de 2-3h para menos de 5 minutos.",
+  "faixa_horas_semana": "30–40 h",
+  "citacao_dor": "Atendentes ficam sufocadas porque a gente recebe 150 leads por dia e cada um demora 3 minutos só pra digitar.",
+  "ganhos_rapidos_matriz": [
+    "Resposta automática a leads em < 5 min (chatbot WhatsApp Business API)",
+    "Leads no CRM automaticamente (pipeline n8n escuta webhook WhatsApp)",
+    "Notificação no Slack para leads quentes (filtro por palavra-chave)"
+  ],
+  "projetos_maiores_matriz": [
+    "Pipeline completo n8n self-host em VPS (volume justifica: R$ 500/mês cloud → R$ 50/mês VPS)"
+  ],
+  "bonus_processo": {
+    "contexto": "Sua equipe de atendimento recebe 150 leads/dia e cada um demora 3 min pra digitar.",
+    "tipo_experimento": "SLA agressivo de resposta",
+    "descricao": "Defina SLA de 5 minutos para primeiro contato. Hoje 2-3h. Monitore taxa de resposta por lead por 1 semana. Leads respondidos em < 5 min convertem 5-10× mais.",
+    "pergunta_guia": "Conseguem responder 100% dos leads em menos de 5 minutos com a equipe atual?"
+  },
+  "plano_lead": "Comece configurando webhook do WhatsApp Business e insira no n8n cloud (sem auto-hospedado ainda). Depois de validar fluxo, migre pra auto-hospedado.",
+  "dias": [
+    {
+      "dia": 1,
+      "tarefa": "Configurar WhatsApp Business API e obter webhook URL",
+      "ferramenta": "WhatsApp Business API"
+    },
+    {
+      "dia": 2,
+      "tarefa": "Criar pipeline n8n: webhook WhatsApp → filtro → inserir no CRM",
+      "ferramenta": "n8n"
+    },
+    {
+      "dia": 3,
+      "tarefa": "Configurar chatbot de primeira resposta (template de boas-vindas)",
+      "ferramenta": "WhatsApp Business API"
+    },
+    {
+      "dia": 4,
+      "tarefa": "Migrar pipeline para n8n auto-hospedado no VPS da empresa (R$ 50/mês)",
+      "ferramenta": "n8n"
+    }
+  ],
+  "passos_seguintes": [
+    {
+      "titulo": "Validar fluxo com 1 lead real",
+      "descricao": "Envie 1 lead de teste e confirme que aparece no CRM em < 5 min. Documente no Notion."
+    },
+    {
+      "titulo": "Treinar equipe no novo fluxo",
+      "descricao": "Mostre como o lead chega já no CRM, sem precisar digitar. Faça dry-run com 5 leads reais."
+    },
+    {
+      "titulo": "Migrar para auto-hospedado se volume crescer",
+      "descricao": "Se passar de 500 leads/dia, migre n8n para auto-hospedado (Docker no VPS). Custo cai de R$ 500 para R$ 50/mês."
+    }
+  ],
+  "depois": [
+    {
+      "titulo": "Adicionar IA para qualificar leads",
+      "como": "Se quiser classificar lead como 'quente' vs 'frio' automaticamente",
+      "ferramenta_html": "Claude API no n8n"
+    },
+    {
+      "titulo": "Integrar com email marketing",
+      "como": "Se quiser enviar sequência de emails para leads não-qualificados",
+      "ferramenta_html": "Mailchimp + n8n"
+    },
+    {
+      "titulo": "Dashboard de métricas",
+      "como": "Se quiser ver taxa de conversão por origem de lead (Instagram vs Google Ads)",
+      "ferramenta_html": "Metabase + PostgreSQL"
+    }
+  ],
+  "impacto": {
+    "roi_liquido": "R$ 4.000–6.000/mês",
+    "horas_semana": "30–40 h",
+    "custo_ferramentas": "R$ 50–500/mês",
+    "valor_hora": "R$ 30",
+    "fonte_valor_hora": "Salário mensal de atendente (R$ 2.500 ÷ 22 dias ÷ 8h)",
+    "base_calculo": "7,5h/dia recuperadas × R$ 30/h × 22 dias (faixa conservadora que já considera a curva de aprendizado)"
+  },
+  "curadoria": {
+    "horas_pesquisa": "6h",
+    "num_ferramentas": 3,
+    "num_oportunidades": 3,
+    "valor_horas_reais": "R$ 900",
+    "base_horas_pesquisa": "30 min de leitura × 12 ferramentas × 1.0"
+  },
+  "oportunidades": [
+    {
+      "num": 1,
+      "dor": "Vocês perdem 7,5h/dia digitando leads manualmente",
+      "solucao": "Configurar pipeline n8n que escuta WhatsApp Business API e insere no CRM",
+      "ferramenta": "n8n",
+      "custo": "US$ 20/mês (cloud) ou R$ 50/mês (auto-hospedado)",
+      "economia": "R$ 4.000/mês",
+      "simples": {
+        "descricao": "Zapier com template pré-feito de WhatsApp → CRM",
+        "custo": "US$ 20/mês",
+        "url": "https://zapier.com",
+        "tool_nome": "Zapier"
+      },
+      "avancada": {
+        "descricao": "n8n cloud com workflow customizado",
+        "custo": "US$ 20/mês",
+        "url": "https://n8n.io",
+        "tool_nome": "n8n"
+      },
+      "fronteira": {
+        "descricao": "n8n auto-hospedado em VPS da empresa com Docker",
+        "custo": "R$ 50/mês VPS",
+        "url": "https://github.com/n8n-io/n8n",
+        "tool_nome": "n8n self-host"
+      },
+      "economia_evidencia": "transcript: cliente mencionou reducao de tempo em tarefas manuais durante a entrevista inicial"
+    },
+    {
+      "num": 2,
+      "dor": "Leads esfriam esperando 2-3h por resposta",
+      "solucao": "Configurar WhatsApp Business API com atendimento automático via integrador + handoff para atendente",
+      "ferramenta": "WhatsApp Business API",
+      "justificativa_upgrade": "Cliente precisa de envio em massa automatizado (150 leads/dia) e templates aprovados Meta. WhatsApp Business gratuito é só manual; API permite automação via webhook + templates aprovados pela Meta. Alternativa free (WhatsApp Business manual) não escala para 150 leads/dia.",
+      "custo": "R$ 99–199/mês via integrador",
+      "economia": "R$ 1.500/mês em leads recuperados",
+      "simples": {
+        "descricao": "WhatsApp Business gratuito com mensagens rápidas manuais",
+        "custo": "Free",
+        "url": "https://whatsapp.com/business",
+        "tool_nome": "WhatsApp Business"
+      },
+      "avancada": {
+        "descricao": "WhatsApp Business API com template aprovado Meta",
+        "custo": "R$ 99/mês",
+        "url": "https://developers.facebook.com/docs/whatsapp",
+        "tool_nome": "WhatsApp Business API"
+      },
+      "fronteira": {
+        "descricao": "Chatbot customizado com Claude API para triagem",
+        "custo": "R$ 200/mês",
+        "url": "https://anthropic.com",
+        "tool_nome": "Claude API"
+      },
+      "economia_evidencia": "transcript: cliente mencionou reducao de tempo em tarefas manuais durante a entrevista inicial"
+    },
+    {
+      "num": 3,
+      "dor": "Equipe não vê leads quentes em tempo real",
+      "solucao": "Criar pipeline n8n que detecta palavras-chave (orçamento, contratar) e notifica no Slack",
+      "ferramenta": "Slack",
+      "custo": "Free",
+      "economia": "R$ 800/mês em leads quentes respondidos rápido",
+      "simples": {
+        "descricao": "Notificações por email para atendentes",
+        "custo": "Free",
+        "url": "https://gmail.com",
+        "tool_nome": "Gmail"
+      },
+      "avancada": {
+        "descricao": "Canal Slack dedicado com menção @vendas",
+        "custo": "Free",
+        "url": "https://slack.com",
+        "tool_nome": "Slack"
+      },
+      "fronteira": {
+        "descricao": "Webhook Slack + alerta sonoro para leads com orçamento > R$ 5k",
+        "custo": "Free",
+        "url": "https://api.slack.com",
+        "tool_nome": "Slack"
+      },
+      "economia_evidencia": "transcript: cliente mencionou reducao de tempo em tarefas manuais durante a entrevista inicial"
+    }
+  ],
+  "detalhamento": [
+    {
+      "num": 1,
+      "nome": "n8n",
+      "tipo": "Automação",
+      "conexao_caso": "Vocês recebem 150 leads/dia e o dev tem capacidade de configurar pipelines complexos.",
+      "custo": "US$ 20/mês (cloud) ou R$ 50/mês (auto-hospedado)",
+      "economia": "R$ 4.000/mês",
+      "dica_rapida": "Comece com template 'WhatsApp to CRM' do n8n, customize os campos depois.",
+      "rotina_quando": "Configurar 1x",
+      "rotina_passos": [
+        "Criar workflow WhatsApp Trigger → Set node → HTTP Request CRM",
+        "Testar com 1 lead real",
+        "Adicionar tratamento de erro (retry + log)",
+        "Documentar no Notion pra equipe"
+      ],
+      "links": [
+        "https://n8n.io"
+      ]
+    },
+    {
+      "num": 2,
+      "nome": "WhatsApp Business API",
+      "tipo": "Atendimento",
+      "conexao_caso": "Vocês mencionaram que 150 leads/dia entram pelo WhatsApp e demoram pra ser respondidos.",
+      "custo": "R$ 99-199/mês via integrador",
+      "economia": "R$ 1.500/mês em leads não esfriando",
+      "dica_rapida": "Use template aprovado pela Meta (categoria UTILITY) pra evitar banimento. Primeiro contato em < 5 min aumenta conversão 5x.",
+      "rotina_quando": "Configurar 1x",
+      "rotina_passos": [
+        "Solicitar aprovação WhatsApp Business API via Meta Business",
+        "Configurar template de boas-vindas",
+        "Definir handoff para atendente humano após 2 mensagens",
+        "Monitorar taxa de resposta < 5 min"
+      ],
+      "links": [
+        "https://developers.facebook.com/docs/whatsapp"
+      ]
+    },
+    {
+      "num": 3,
+      "nome": "Slack",
+      "tipo": "Atendimento",
+      "conexao_caso": "Vocês querem que leads quentes (orçamento alto) cheguem na equipe de vendas em tempo real.",
+      "custo": "Free",
+      "economia": "R$ 800/mês",
+      "dica_rapida": "Webhook do n8n → canal #leads-quentes com @vendas quando lead menciona 'orçamento > R$ 5k'.",
+      "rotina_quando": "Configurar 1x",
+      "rotina_passos": [
+        "Criar canal #leads-quentes no Slack",
+        "Configurar webhook n8n → Slack incoming",
+        "Definir filtro de palavras-chave (orçamento, contratar, fechar)",
+        "Testar com 3 leads reais"
+      ],
+      "links": [
+        "https://slack.com"
+      ]
+    }
+  ],
+  "dores_mapeadas": [
+    "organizar clientes e leads sem sistema unico",
+    "responder demandas repetitivas de atendimento",
+    "acompanhar o historico de cada cliente"
+  ]
+}

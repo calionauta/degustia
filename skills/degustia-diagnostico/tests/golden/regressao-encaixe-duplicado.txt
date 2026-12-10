@@ -1,0 +1,25 @@
+Transcript: Mutação 33 — Encaixe NÃO pode se repetir entre oportunidades
+Propósito: Verificar que cada mini-diagrama "Onde entra no seu processo"
+(encaixe_fluxo) marca um ponto DISTINTO do processo. Quando várias ferramentas
+entram no mesmo trecho do fluxo, o relatório deixa encaixe null nas demais.
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Como funciona hoje o recebimento de pedidos?
+
+Cliente: Cliente chama no WhatsApp, eu anoto o pedido num caderno, e no fim
+do dia repasso pro fornecedor. Sexta confiro a entrega. Só eu na operação,
+capacidade básica.
+
+Cali: O que mais te incomoda nesse fluxo?
+
+Cliente: Esquecer de repassar pro fornecedor. Duas vezes já não cheguei a
+tempo. E demoro pra responder preço quando perguntam.
+
+Regras testadas:
+  - Schema: encaixes_nao_devem_se_repetir — duas oportunidades com o MESMO
+    encaixe (antes/depois) são REJEITADAS
+  - Encaixe só quando o ponto é DISTINTO: fluxo curto → deixa null nas demais
+  - estrutura-relatorio.md 4: mini-diagrama só onde a ferramenta entra num
+    ponto único do processo
+  - O relatório deve gerar HTML válido (schema passa)

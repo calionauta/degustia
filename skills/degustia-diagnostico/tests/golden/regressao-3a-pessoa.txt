@@ -1,0 +1,21 @@
+Transcript: Mutação 13 — Terceira pessoa em campos do relatório
+Propósito: Verificar que a LLM usa "você" (segunda pessoa) em vez de "o cliente" (terceira)
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Fala do seu dia.
+
+Cliente: Eu sou arquiteto. Passo o dia no AutoCAD e Revit. Quero
+usar IA pra ajudar a escrever relatórios de vistoria e propostas
+pra cliente. Perco umas 5h por semana escrevendo texto.
+
+Cali: Ferramentas que usa?
+
+Cliente: ChatGPT Plus, AutoCAD, Revit, Excel. Capacidade técnica
+intermediária.
+
+Regras testadas:
+  - Schema: dor_principal, resultado_esperado, plano_lead, solucao, conexao_caso,
+    BonusProcesso.contexto, BonusProcesso.descricao, PassoAcao.descricao,
+    MovimentoMaior.como devem usar segunda pessoa
+  - NUNCA "o cliente", "ele", "dela" em texto corrido do relatório

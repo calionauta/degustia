@@ -1,0 +1,16 @@
+Transcript: Mutação 11 — Sutil: limites estruturais (sem matriz, ROI, bonus)
+Propósito: Verificar que relatório Sutil NÃO tem seções do Encorpado
+Duração: ~20 min
+Tipo: Sutil
+
+Cali: O que te toma tempo?
+
+Cliente: Passo 1h/dia organizando minha caixa de email. São umas 50
+mensagens por dia, maioria newsletter e promoção. Queria uma forma
+de filtrar automaticamente. Uso Gmail.
+
+Regras testadas:
+  - Diferencas-planos.md: Sutil NÃO inclui matriz, ROI detalhado, bonus de processo, rotina diaria, 4 dias
+  - Sutil: maximo 2 ganhos rapidos, cada um com 1 linha de contraste 🌱
+  - Sutil: convite lista 3 servicos (Encorpado, Concierge, Complexo)
+  - Sutil: deve entregar valor real e acionavel (primeiro passo concreto)

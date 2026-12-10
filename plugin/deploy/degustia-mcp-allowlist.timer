@@ -1,0 +1,9 @@
+[Unit]
+Description=Roda a atualização da allowlist do degustia-mcp diariamente
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+
+[Install]
+WantedBy=timers.target

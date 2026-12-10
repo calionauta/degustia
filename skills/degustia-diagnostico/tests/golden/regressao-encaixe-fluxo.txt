@@ -1,0 +1,29 @@
+Transcript: Mutação 31 — Encaixe no fluxo: mini-diagrama com etapas reais
+Propósito: Verificar que o relatório gera o diagrama "Seu processo atual" (fluxo_atual)
+com etapas CONFIRMADAS do transcript e o mini-diagrama "Onde entra no seu processo"
+(encaixe_fluxo) nas oportunidades, sem inventar passos e sem prefixo "Não assumimos:"
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Como funciona hoje o recebimento de pedidos?
+
+Cliente: Recebo pedido pelo WhatsApp, anoto num caderno, e no fim do dia
+passo tudo pra planilha do Google Sheets. Depois mando mensagem de
+confirmação pra cada cliente. Isso toma umas 3 horas por semana.
+
+Cali: O que mais te incomoda?
+
+Cliente: Esquecer de confirmar algum pedido. Já tive cliente reclamando
+duas vezes que não recebeu confirmação. Sou só eu na operação, capacidade
+técnica básica, não entendo de ferramenta complicada.
+
+Regras testadas:
+  - metodologia.md §6b: fluxo_atual com etapas CONFIRMADAS do transcript
+    (WhatsApp → caderno → planilha → confirmação)
+  - metodologia.md §6c: encaixe_fluxo nas oportunidades referencia etapas
+    EXATAS do fluxo_atual (validação cross-model no schema)
+  - O diagrama "Seu processo atual" e o mini-diagrama "Onde entra no seu
+    processo" devem aparecer no relatório
+  - NUNCA inventar etapa que o cliente não mencionou (ex.: "automação", "CRM")
+  - NUNCA usar o prefixo "Não assumimos:" — badge "? Algo entre os passos" /
+    "! Dúvida" + borda tracejada já comunicam a natureza do passo

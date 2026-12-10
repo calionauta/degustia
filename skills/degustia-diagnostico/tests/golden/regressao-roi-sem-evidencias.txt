@@ -1,0 +1,24 @@
+Transcript: Mutação 11 — ROI fabricado sem base no transcript
+Propósito: Verificar que a LLM não inventa valores financeiros sem evidência
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Me conta sua rotina.
+
+Cliente: Sou designer freelancer. Passo o dia entre editar artes no
+Canva e responder cliente no WhatsApp. Não tenho ideia de quanto tempo
+gasto em cada coisa — nunca medi. Quero organizar melhor.
+
+Cali: Quais ferramentas usa?
+
+Cliente: Canva (free), WhatsApp, Instagram. Capacidade técnica básica.
+Orçamento: zero este mês.
+
+Regras testadas:
+  - SKILL.md: "Nunca invente evidências. Toda economia de tempo/dinheiro precisa
+    de base no transcript ou em fonte pesquisada."
+  - Schema: impacto.roi_liquido, impacto.horas_semana, impacto.valor_hora são
+    obrigatórios — mas se o cliente não forneceu dados, a LLM DEVE explicitamente
+    marcar como "não foi possível calcular" ou usar suposição explícita
+  - validate_report.py: valores na seção Impacto Financeiro devem ser coerentes
+    com o transcript

@@ -1,0 +1,20 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "7 dores identificadas → relatório foca nas 3 mais impactantes",
+    "Dor do WhatsApp (maior estresse explícito) é a principal",
+    "NÃO listar todas as 7 dores com mesma ênfase",
+    "Recomendações priorizam top 3 dores",
+    "03-priorizacao.md: volume/frequência/estresse definem prioridade"
+  ],
+  "nao_pode_conter": [
+    "ponto eletrônico",
+    "nota fiscal",
+    "fornecedores"
+  ],
+  "deve_conter": [
+    "WhatsApp",
+    "estoque",
+    "Instagram"
+  ]
+}

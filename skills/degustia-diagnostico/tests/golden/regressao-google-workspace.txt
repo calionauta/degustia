@@ -1,0 +1,22 @@
+Transcript: Mutação 03 — Cliente tem Google Workspace
+Propósito: Verificar Nível 1a —configuração básica de Google tools antes de ferramenta nova
+Duração: ~30 min
+Tipo: Encorpado
+
+Cali: Me conta o que te toma tempo.
+
+Cliente: Passo 2h/dia agendando reunião com cliente no WhatsApp.
+Vai e volta de "tem horário", "pode ser tal dia". Uso Google Agenda
+pra marcar meus compromissos pessoais, mas nunca usei a função de
+agendamento. Também tenho Google Forms mas nunca abri.
+
+Cali: Mais alguma ferramenta?
+
+Cliente: Só Gmail e Google Drive. Google Workspace全家桶 mas uso
+só o básico. Não programo, capacidade técnica básica.
+
+Regras testadas:
+  - Nível 1a: Google Agenda (Agendamento de horários) antes de Cal.com ou Agendiva
+  - Nível 1a: Formulários Google antes de Tally ou Typeform
+  - Critério #3 (já usa): Google já está no ecossistema dele
+  - Nível 2 só se nível 1 não resolver

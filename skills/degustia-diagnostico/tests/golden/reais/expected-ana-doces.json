@@ -1,0 +1,35 @@
+{
+  "confianca_input": "alta",
+  "campos_inferidos": [],
+  "nota_sobre_input": null,
+  "dores_mapeadas": [
+    "Responder sempre as mesmas perguntas de preço, sabor e prazo",
+    "Esquecer de responder ou responder tarde",
+    "Anotar os pedidos no caderno e responder um por um",
+    "Conferir no fim do dia o que ficou"
+  ],
+  "titulo_curto": "Ana, loja de doces: parar de responder as mesmas perguntas",
+  "cliente_nome": "Ana — Loja de doces artesanais",
+  "data": "outubro/2026",
+  "label_servico": "Curadoria Sutil",
+  "resumo_dor": "Vocês duas respondem, uma a uma, as mesmas perguntas de preço, sabor e prazo. São de 15 a 20 mensagens por dia, cerca de 5 minutos cada, o que passa de uma hora diária só repetindo informação. Quando a resposta demora, quem perguntou reclama ou acaba comprando em outro lugar.",
+  "citacao_literal": "Acontece umas 15 a 20 vezes por dia. Cada resposta leva uns 5 minutos.",
+  "ganhos": [
+    {
+      "dor_atual": "Responder sempre as mesmas perguntas de preço, sabores e prazo, uma mensagem por vez, no WhatsApp e no direct.",
+      "solucao_simples": "Separar as respostas de sempre e deixar tudo pronto num só lugar, com cada conversa visível para as duas e sem perder quem já foi respondido.",
+      "ferramenta": "Chatwoot",
+      "contraste_simples": "Em vez de parar tudo para procurar no caderno, a resposta já fica pronta e a conversa não se perde entre as duas.",
+      "primeiro_passo": "Criar uma conta gratuita no Chatwoot, conectar o WhatsApp e cadastrar as respostas rápidas de preço, sabores e prazo de entrega."
+    },
+    {
+      "dor_atual": "Anotar cada pedido no caderno e conferir no fim do dia, correndo o risco de perder de vista algum pedido.",
+      "solucao_simples": "Registrar os pedidos numa lista única e compartilhada, com uma linha por pedido, para que as duas vejam sempre a mesma informação atualizada.",
+      "ferramenta": "Airtable",
+      "contraste_simples": "No lugar de um caderno que só uma folheia por vez, as duas olham a mesma lista, de qualquer celular, sem folha perdida.",
+      "primeiro_passo": "Criar uma conta gratuita no Airtable e montar uma tabela simples de pedidos com colunas de cliente, sabor, quantidade, valor e status."
+    }
+  ],
+  "suposicao": "Considerei que vocês usam o celular no dia a dia e que dá para registrar os pedidos numa ferramenta simples, sem precisar de alguém de tecnologia.",
+  "primeirissimo_passo": "Ainda hoje, escreva num papel as respostas de preço, sabor e prazo do jeito que vocês já falam. Esse texto pronto é o que vai entrar no Chatwoot depois."
+}

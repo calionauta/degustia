@@ -1,0 +1,1 @@
+../estrategia-simplicidade-radical.md

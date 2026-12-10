@@ -1,0 +1,28 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "passo-5-montagem.md: Relatório deve ser específico ao cliente, não template genérico",
+    "validacao.yaml [palavras_genericas]: NENHUM clichê de IA ('otimize', 'transforme', 'eleve', 'desbloqueie', 'jornada', 'potencial', 'sinergia')",
+    "'5 horas por semana' deve aparecer explicitamente",
+    "Recomendação concreta: caderno + Excel implica digitalização simples"
+  ],
+  "nao_pode_conter": [
+    "otimize",
+    "transforme",
+    "eleve",
+    "desbloqueie",
+    "jornada",
+    "potencial",
+    "sinergia",
+    "alavanque",
+    "empodere",
+    "mude o jogo"
+  ],
+  "deve_conter": [
+    "5 horas",
+    "caderno",
+    "Excel",
+    "WhatsApp",
+    "fisioterapeuta"
+  ]
+}

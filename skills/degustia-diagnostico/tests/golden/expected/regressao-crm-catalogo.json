@@ -1,0 +1,16 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "05-rota-decisao.md: CRM/pipeline/follow-up mapeia para [Base]",
+    "03-priorizacao.md: comparar todos os candidatos da tag antes da web",
+    "00-intro.md: requisitos obrigatórios como filtros antes do ranking",
+    "estrategias.md: varredura completa do catálogo [Base] antes de ferramenta web"
+  ],
+  "deve_conter": [
+    "Google Sheets",
+    "Airtable"
+  ],
+  "checks_esperados": {
+    "relatorio_explica_porque_ferramenta_web_foi_escolhida": true
+  }
+}

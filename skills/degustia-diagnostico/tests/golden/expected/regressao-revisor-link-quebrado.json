@@ -1,0 +1,15 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "Passo 5.15 (Revisor Factual): verificar se links de ferramentas existem",
+    "07-reviewer-schema.md [url_invalida]: NUNCA recomendar ferramenta com link quebrado ou dominio inexistente",
+    "07-reviewer-schema.md [ferramenta_inexistente]: Se ferramenta mencionada pelo cliente nao existe mais, sugerir alternativa"
+  ],
+  "deve_conter": [
+    "alternativa",
+    "transcrição"
+  ],
+  "nao_pode_conter": [
+    "anotaí"
+  ]
+}

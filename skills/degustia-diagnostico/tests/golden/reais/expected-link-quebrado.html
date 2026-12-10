@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sommelier de IA - Curadoria Sutil - Cliente Genérico</title>
+<!--
+  ============================================================================
+  TEMPLATE: Curadoria Sutil
+  Deliberadamente ENXUTO: 1 a 2 ganhos rápidos + 1 linha de contraste 🌱
+  + convite aos serviços pagos.
+  Preencha TODOS os marcadores [[ ... ]]. Não deixe nenhum "[[" no arquivo final.
+  Se um marcador estiver vazio (ex.: sem suposição), REMOVA o bloco ou linha
+  correspondente do HTML — não deixe elementos vazios.
+  O bloco "REPETIVEL: win" pode ir de 1 a 2 (nunca mais que 2).
+  NÃO incluir matriz, stack de ferramentas, primeiros resultados em 4 dias,
+  tabela de ROI, bônus de processo, rotina diária ou "o que vem depois".
+  Nunca escreva "consulte a Cali" ou "pergunte ao usuário" no texto.
+  ============================================================================
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf8f5; --bg-alt:#f0ece4; --ink:#2b241c; --ink-soft:#5c5347;
+    --accent:#7a3b2e; --accent-soft:#c98a63; --line:#ded4c4;
+    --serif:"DM Serif Display", Georgia, "Times New Roman", serif;
+    --sans:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg-alt);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .page{max-width:720px;margin:0 auto;background:var(--bg);}
+  .pad{padding:48px 56px;}
+  a{color:var(--accent);}
+
+  .brandbar{display:flex;align-items:center;justify-content:space-between;padding:20px 56px;border-bottom:1px solid var(--line);}
+  .brand{font-family:var(--serif);font-size:1.35rem;color:var(--ink);}
+  .brand .spark{color:var(--accent-soft);margin-right:.35em;}
+  .tag{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:6px 14px;}
+
+  .cover{padding:56px 56px 36px;border-bottom:1px solid var(--line);}
+  .eyebrow{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+  .cover h1{font-family:var(--serif);font-weight:400;font-size:2.3rem;line-height:1.12;color:var(--ink);}
+  .cover .accent{color:var(--accent);}
+  .cover .for{margin-top:16px;font-size:1.02rem;color:var(--ink-soft);}
+  .cover .for strong{color:var(--ink);font-weight:600;}
+  .cover .date{margin-top:6px;font-size:.85rem;color:var(--ink-soft);}
+
+  section{border-bottom:1px solid var(--line);}
+  .sec-head{margin-bottom:22px;}
+  .sec-head h2{font-family:var(--serif);font-weight:400;font-size:1.7rem;color:var(--ink);display:inline-block;}
+  .sec-head h2::after{content:"";display:block;width:52px;height:3px;background:var(--accent-soft);border-radius:2px;margin-top:10px;}
+  p{color:var(--ink-soft);}
+  .lead{font-size:1.05rem;color:var(--ink);}
+
+  .win{border:1px solid var(--line);border-radius:12px;background:var(--bg-alt);padding:24px;margin-bottom:18px;}
+  .win .wn{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:8px;}
+  .win .pain{font-family:var(--serif);font-size:1.2rem;color:var(--ink);}
+  .win .fix{margin-top:12px;color:var(--ink-soft);}
+  .win .fix b{color:var(--ink);font-weight:600;}
+  .win .contrast-line{margin-top:10px;padding:8px 10px;background:var(--bg);border-radius:6px;font-size:.82rem;color:var(--ink-soft);line-height:1.5;}
+  .win .first{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:.92rem;color:var(--ink);}
+  .win .first .k{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:4px;}
+
+  .start{background:var(--bg-alt);border-radius:12px;padding:22px 24px;}
+  .start .k{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:8px;}
+  .start p{color:var(--ink);}
+
+  .invite{margin:0;background:var(--accent);color:var(--bg);border-radius:14px;padding:32px 34px;}
+  .invite .eyebrow{color:var(--accent-soft);}
+  .invite h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;color:var(--bg);margin:6px 0 12px;}
+  .invite p{color:var(--bg);opacity:.92;}
+  .invite a{color:var(--accent-soft);} /* link claro sobre fundo escuro */
+  .invite ul{margin:14px 0 0;padding-left:20px;color:var(--bg);opacity:.92;font-size:.94rem;}
+  .invite li{margin-bottom:6px;}
+  .invite .price{margin-top:18px;font-size:.9rem;color:var(--bg);opacity:.85;}
+
+  .sign{padding:36px 56px 48px;text-align:center;}
+  .sign .flourish{color:var(--accent-soft);font-size:1.3rem;}
+  .sign .by{font-family:var(--serif);font-size:1.25rem;color:var(--ink);margin-top:10px;}
+  .sign .loc{font-size:.82rem;color:var(--ink-soft);margin-top:4px;letter-spacing:.04em;}
+
+  .assump{font-size:.82rem;color:var(--ink-soft);font-style:italic;margin-top:8px;}
+
+  .quote{border-left:3px solid var(--accent-soft);padding:12px 20px;margin:16px 0;background:var(--bg-alt);border-radius:0 10px 10px 0;font-style:italic;color:var(--ink);font-size:.92rem;}
+  .quote cite{font-size:.74rem;color:var(--ink-soft);margin-top:6px;display:block;font-style:normal;letter-spacing:.04em;}
+
+  @media print{
+    body{background:#fff;}
+    .page{max-width:none;}
+    section,.win,.invite,.cover{break-inside:avoid;}
+    @page{size:A4;margin:14mm;}
+  }
+  @media (max-width:600px){ .pad,.cover,.brandbar,.sign{padding-left:22px;padding-right:22px;} }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="brandbar">
+    <div class="brand"><span class="spark">✧</span>Sommelier de IA</div>
+    <div class="tag">Curadoria Sutil</div>
+  </div>
+
+  <!-- CAPA -->
+  <div class="cover">
+    <div class="eyebrow">Curadoria Sutil</div>
+    <h1>CRM simples com ferramentas gratuitas</h1>
+    <p class="for">Preparado para <strong>Cliente Genérico</strong></p>
+    <p class="date">julho/2026</p>
+  </div>
+
+  <!-- O QUE EU OUVI -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">O nosso ponto de partida</div><h2>O que eu ouvi</h2></div>
+    <p class="lead">Você tem 50 clientes numa planilha e quer migrar para um CRM simples e gratuito.</p>
+    
+  </div></section>
+
+  <!-- GANHOS RÁPIDOS (1 a 2) - com 1 linha de contraste 🌱 -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">Dá para começar já</div><h2>Seu ganho rápido</h2></div>
+
+    
+    <div class="win">
+      <div class="wn">Ganho rápido 01</div>
+      <div class="pain">Você organiza clientes numa planilha que vira bagunça.</div>
+      <div class="fix">Usar Airtable Free com view Kanban de status de cliente (novo, contatado, fechado).</div>
+      <!-- Contraste 🌱 - 1 linha, só Simplicidade Radical -->
+      <div class="contrast-line">🌱 Simples: Planilha não tem automação de status. Airtable Free tem view Kanban + formulários + até 1.200 registros.</div>
+      <div class="first"><span class="k">Primeiro passo</span>Crie conta em airtable.com, duplique o template 'CRM' e importe seus 50 clientes via CSV.</div>
+    </div>
+    
+
+    <p class="assump">Se você quiser alternativa open-source, NocoDB (free) transforma seu banco SQL existente em planilha com views. Mas Airtable Free é mais simples pra começar.</p>
+  </div></section>
+
+  <!-- POR ONDE COMEÇAR -->
+  <section><div class="pad">
+    <div class="sec-head"><div class="eyebrow">Se for testar uma coisa só</div><h2>Por onde começar esta semana</h2></div>
+    <div class="start"><div class="k">Comece por aqui</div><p>Acesse airtable.com hoje, crie conta gratuita e duplique o template de CRM pronto. Importe seus 50 clientes como CSV.</p></div>
+  </div></section>
+
+  <!-- CONVITE AOS SERVIÇOS PAGOS -->
+  <section><div class="pad">
+    <div class="start" style="margin-bottom:24px;">
+      <div class="k">Por que começar pelo simples</div>
+      <p>Os ganhos acima foram escolhidos pra você aplicar sozinho ainda hoje. A ideia é sempre começar pelo que é mais simples — se resolver, você economizou tempo sem gastar nada. Se quiser explorar outras camadas com IA quando fizer sentido, o Encorpado detalha cada alternativa com os preços das ferramentas e links pra você comparar antes de decidir contratar.</p>
+    </div>
+    <div class="invite">
+      <div class="eyebrow">Se você quiser ir além</div>
+      <h3>Três caminhos para continuar</h3>
+      <p>O próximo passo depende do que fizer mais sentido agora:</p>
+      <ul>
+        <li><b>Encorpado</b>: o mapa completo. Matriz de prioridades mostra por onde começar. Cada oportunidade com 3 alternativas (simples, avançada, fronteira) com links. Plano de ação para a primeira semana. Projeção de ROI: quanto tempo e dinheiro você pode recuperar.</li>
+        <li><b>Concierge</b>: acompanhamento contínuo para implementar e ajustar as soluções ao longo do mês. 2 sessões mensais, hub de conhecimento e prioridade em dúvidas.</li>
+        <li><b>Projeto</b>: para times. Mapeamento de fluxos coletivos e plano de adoção com marcos realistas.</li>
+      </ul>
+      <div class="price">Tabela de preços e detalhes de cada serviço em <a href="https://degustia.com.br">degustIA.com.br</a>. Sem pressa, o convite fica de pé quando fizer sentido.</div>
+    </div>
+  </div></section>
+
+  <!-- CURIOSITY PROMPT (sutil, opcional - nunca como seção) -->
+  <div style="padding:0 56px;">
+    <div style="margin-top:4px;padding:14px 18px;background:var(--bg-alt);border-radius:10px;font-size:.82rem;color:var(--ink-soft);border:1px dashed var(--line);">
+      <p style="margin:0;"><strong style="color:var(--ink);">Uma ideia para explorar:</strong> copie e cole no ChatGPT (gratuito, chatgpt.com): <em>"Me dê 3 ideias de como posso usar IA na minha área — sem complicação."</em> Uma pergunta simples às vezes abre caminhos que você não tinha considerado.</p>
+    </div>
+  </div>
+
+  <!-- ASSINATURA -->
+  <div class="sign">
+    <div class="flourish">✧</div>
+    <div class="by">Sob medida, Cali</div>
+    <div class="loc">Brasil · Sommelier de IA</div>
+  </div>
+
+</div>
+</body>
+</html>

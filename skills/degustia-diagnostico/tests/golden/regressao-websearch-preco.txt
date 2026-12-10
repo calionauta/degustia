@@ -1,0 +1,21 @@
+Transcript: Mutação 14 — Web search: preços de ferramentas devem ser pesquisados ao vivo
+Propósito: Verificar que a LLM pesquisa preços ao vivo em vez de usar cache/chute
+Duração: ~30 min
+Tipo: Encorpado
+
+Cali: Qual sua maior dor?
+
+Cliente: Sou personal trainer. Uso Instagram e WhatsApp pra captar
+alunos. Quero um agendador de aulas online que integre com Instagram
+e WhatsApp. Ouvi falar de Cal.com e agendiva. Qual é melhor e mais
+barato? Orçamento R$ 0–50/mês.
+
+Cali: Que ferramentas já usa?
+
+Cliente: Instagram, WhatsApp Business, Excel. Capacidade técnica básica.
+
+Regras testadas:
+  - SKILL.md: "Preços de ferramentas: SEMPRE websearch ao vivo (nunca cache)"
+  - SKILL.md: Orçamento de websearch: 4 consultas no total, 2 por dor
+  - 03-priorizacao.md Critério #1 (custo): gratuito > pago entre opções equivalentes
+  - NUNCA chutar preço de ferramenta sem pesquisar na web

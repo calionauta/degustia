@@ -1,0 +1,22 @@
+Transcript: Mutação 32 — CRM exige varredura por tag, não salto para marca web
+Propósito: Aplicar a disciplina de seleção do catálogo a uma dor de CRM/pipeline
+Duração: ~30 min
+Tipo: Encorpado
+
+Cali: Como você acompanha seus leads hoje?
+
+Cliente: Tenho uns 80 contatos num Google Sheets. Atualizo fase e próxima ação na
+mão. Esqueço follow-up toda semana. Quero um CRM leve, visual, com formulário e
+alguma automação simples. Não preciso de prospecção automática.
+
+Cali: Qual seu nível técnico e orçamento?
+
+Cliente: Intermediário básico. Sei montar planilha, mas não programo. Quero testar
+grátis; se funcionar, posso pagar até R$ 100 por mês. Prefiro no-code e cloud.
+
+Regras testadas:
+  - CRM/funil/follow-up mapeia para tag [Base]
+  - Google Sheets existente é avaliado no Nível 1a antes de qualquer CRM novo
+  - 00-intro.md: requisitos obrigatórios (volume, formulários, views) são filtros duros
+  - 03-priorizacao.md: comparar todos os candidatos da tag antes da web
+  - 05-rota-decisao.md: anotar qual lacuna concreta justificou pesquisa web

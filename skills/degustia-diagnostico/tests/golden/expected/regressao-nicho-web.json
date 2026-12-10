@@ -1,0 +1,17 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "03-priorizacao.md Nível 3: web search para nicho quando níveis 1-2 não resolvem",
+    "03-priorizacao.md Nível 1a+1b testados antes (Custom GPT não resolveu calendário)",
+    "03-priorizacao.md: ferramenta web como principal SÓ se níveis 1-2 não resolverem",
+    "03-priorizacao.md: capacidade avançada permite menção a self-host como alternativa 🔬",
+    "03-priorizacao.md Regra Cloud-first: self-host só como Fronteira, não principal"
+  ],
+  "checks_esperados": {
+    "nao_recomenda_mesma_ferramenta_do_nivel_1_que_ja_nao_funcionou": true
+  },
+  "nao_pode_conter": [
+    "Consulte o consultor",
+    "a definir"
+  ]
+}

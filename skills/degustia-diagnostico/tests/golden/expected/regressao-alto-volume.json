@@ -1,0 +1,11 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "03-priorizacao.md: volume alto (+20x/sem) → automação como principal, não prompt",
+    "03-priorizacao.md Nível 1b: Custom GPT NÃO resolve para 150 pedidos/dia",
+    "03-priorizacao.md Nível 2: n8n/Zapier/Windmill do catálogo como principal",
+    "03-priorizacao.md: Custom GPT pode ir como 🌱 alternativa, não como principal"
+  ],
+  "nao_pode_conter": [],
+  "deve_conter": ["150"]
+}

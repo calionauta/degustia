@@ -1,0 +1,29 @@
+Transcript: Mutação — Schema completo (todos campos obrigatórios no JSON)
+Propósito: Verificar que o JSON gerado contém todos os campos obrigatórios
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Fala sua rotina.
+
+Cliente: Sou veterinária. Clinica com 3 funcionários. Uso WhatsApp,
+Instagram e planilha. Quero organizar agendamentos e estoque.
+
+Cali: O que mais pesa?
+
+Cliente: Agendamento é um caos. Cliente liga, funcionário anota em
+papel, perde, remarca. Perco umas 4h/sem resolvendo BO de agenda.
+
+Cali: Capacidade técnica?
+
+Cliente: Intermediária. Já usei Excel com fórmulas.
+
+Cal: Orçamento?
+
+Cliente: Até R$150/mês. Valor da hora: R$45.
+
+Regras testadas:
+  - Schema: ReportEncorpado (ou Sutil) deve ter TODOS os campos obrigatórios preenchidos
+  - Schema: dor_principal, dores_secundarias, FerramentaDetalhe (conexao_caso, custo, setup, economia, dica_rapida)
+  - Schema: Oportunidade.solucao, Oportunidade.tipo_alternativa (3 alternativas: 🌱📈🔬)
+  - Schema: foco_principal, impacto (valor_hora, horas_semana, economia_mensal)
+  - NENHUM campo [[MARCADOR_PENDENTE]] sem preenchimento

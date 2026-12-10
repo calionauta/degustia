@@ -1,0 +1,17 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "SKILL.md: Nunca invente evidencias — toda economia precisa de base no transcript",
+    "03-priorizacao.md: Suposicoes sempre explicitas",
+    "Schema: impacto.valor_hora e impacto.base_calculo obrigatorios mesmo sem dados do cliente"
+  ],
+  "nao_pode_conter": [
+    "economiza",
+    "R$ 0",
+    "0 h"
+  ],
+  "deve_conter": [
+    "suposição",
+    "base do transcript"
+  ]
+}

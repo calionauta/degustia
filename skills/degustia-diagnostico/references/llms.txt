@@ -1,0 +1,20 @@
+# Catálogo de ferramentas — DegustIA
+
+Leia `CORE/00-workflow.md` para o fluxo completo da skill.
+Leia `CORE/01-schemas.md` para os schemas Pydantic dos relatórios.
+Leia `CORE/03-priorizacao.md` para a hierarquia de priorização.
+Leia `CORE/04-secoes-relatorio.md` para o checklist anti-overlap.
+Leia `CORE/05-rota-decisao.md` para a rota de decisão perfil → nível → tag → ferramenta.
+Leia `CORE/06-conceitos-fundamentais.md` para Projects, Personas e Skills — ~80% das soluções.
+
+Leia `ferramentas/_index.md` para o catálogo completo de ferramentas.
+Leia `ferramentas/00-intro.md` para tags, campos e árvore de decisão.
+Leia `ferramentas/nivel-1.md` se o perfil for Iniciante.
+Leia `ferramentas/nivel-2.md` se o perfil for Usuário de IA.
+Leia `ferramentas/nivel-3.md` se precisar de automação.
+Leia `ferramentas/nivel-4.md` para agentes de equipe.
+Leia `ferramentas/nivel-5.md` para self-host.
+Leia `ferramentas/experimental.md` só para perfil técnico Avançado.
+
+Leia `tool-caveats.md` para notas sobre restrições geográficas e planos.
+Leia `config.yaml` para preços e labels de serviço.

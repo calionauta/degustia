@@ -1,0 +1,254 @@
+{
+  "label_servico": "Curadoria Encorpada",
+  "titulo_curto": "Pipeline completo de follow-up",
+  "cliente_nome": "Marina Duarte",
+  "data": "julho/2026",
+  "tipo_negocio": "Consultoria",
+  "foco_principal": "Reduzir tempo em follow-up com clientes",
+  "dor_principal": "Você perde 6 horas por semana respondendo leads e organizando follow-up.",
+  "resultado_esperado": "Recuperar 4-7 horas por semana pra focar em clientes maiores.",
+  "faixa_horas_semana": "4–7 h",
+  "citacao_dor": "Eu perco 2 horas por dia só organizando follow-ups no WhatsApp.",
+  "ganhos_rapidos_matriz": [
+    "Resposta automática a leads (20 min)",
+    "Tabela de leads no Airtable (1 h)",
+    "Lembretes automáticos (10 min)"
+  ],
+  "projetos_maiores_matriz": [
+    "CRM completo no Airtable (1 semana)"
+  ],
+  "bonus_processo": {
+    "contexto": "Você tem call semanal de 1h com cada cliente pra alinhamento.",
+    "tipo_experimento": "Processo estruturado de call",
+    "descricao": "Roda a call com script padrão de 5 blocos: status, decisões, blockers, próximos passos, recap.",
+    "pergunta_guia": "Você consegue reduzir 15 min da call usando esse script?"
+  },
+  "plano_lead": "Comece criando o Custom GPT de e-mails hoje.",
+  "dias": [
+    {
+      "dia": 1,
+      "tarefa": "Configurar Custom GPT de e-mails com seus 3 templates",
+      "ferramenta": "ChatGPT Plus"
+    },
+    {
+      "dia": 2,
+      "tarefa": "Criar Airtable de leads com view Kanban + automação de status",
+      "ferramenta": "Airtable"
+    },
+    {
+      "dia": 3,
+      "tarefa": "Mapear 5 tasks agendadas de follow-up recorrentes",
+      "ferramenta": "ChatGPT Plus"
+    },
+    {
+      "dia": 4,
+      "tarefa": "Configurar rotina semanal de revisão das tasks de follow-up com Tarefas Agendadas",
+      "ferramenta": "Tarefas Agendadas"
+    }
+  ],
+  "passos_seguintes": [
+    {
+      "titulo": "Validar leads semanalmente",
+      "descricao": "Filtre leads por 3 critérios e marque prioridades de follow-up."
+    },
+    {
+      "titulo": "Documentar processo no Notion",
+      "descricao": "Documente o playbook de follow-up pra replicar com novos clientes."
+    },
+    {
+      "titulo": "Iterar quinzenalmente",
+      "descricao": "Revise o pipeline quinzenalmente e ajuste o que não funcionou."
+    }
+  ],
+  "depois": [
+    {
+      "titulo": "Mover pra HubSpot",
+      "como": "Se volume passar de 500 leads/mês, faça migração completa",
+      "ferramenta_html": "HubSpot"
+    },
+    {
+      "titulo": "Auto-summary de calls",
+      "como": "Se quiser resumir calls automaticamente",
+      "ferramenta_html": "Tactiq"
+    },
+    {
+      "titulo": "Skill dedicada de IA",
+      "como": "Se você quiser expertise profunda no seu domínio, monte uma skill dedicada com o contexto do seu negócio.",
+      "ferramenta_html": "Claude Cowork"
+    }
+  ],
+  "impacto": {
+    "roi_liquido": "R$ 1.500–3.000/mês",
+    "horas_semana": "4–7 h",
+    "custo_ferramentas": "R$ 0–200/mês",
+    "valor_hora": "R$ 150",
+    "fonte_valor_hora": "Salário médio do cargo + custos indiretos",
+    "base_calculo": "Faixa de horas conservadora × valor/hora × 4 semanas (estimativa que já desconta a curva de aprendizado)"
+  },
+  "curadoria": {
+    "horas_pesquisa": "5h",
+    "num_ferramentas": 3,
+    "num_oportunidades": 3,
+    "valor_horas_reais": "R$ 750",
+    "base_horas_pesquisa": "20 min de leitura × 12 ferramentas × 1.0"
+  },
+  "oportunidades": [
+    {
+      "num": 1,
+      "dor": "Você perde 2h/dia em e-mails de clientes",
+      "solucao": "Use Custom GPT com knowledge base dos seus templates",
+      "ferramenta": "ChatGPT Plus",
+      "custo": "US$ 20/mês",
+      "setup": "20 min",
+      "economia": "R$ 800/mês",
+      "justificativa_upgrade": "Cliente precisa de Custom GPTs e memória persistente que só Plus oferece.",
+      "simples": {
+        "descricao": "Use ChatGPT Free com templates colados",
+        "custo": "Free",
+        "setup": "5 min",
+        "url": "https://chat.openai.com",
+        "tool_nome": "ChatGPT Free"
+      },
+      "avancada": {
+        "descricao": "Use ChatGPT Plus com Custom GPTs salvos",
+        "custo": "US$ 20/mês",
+        "setup": "20 min",
+        "url": "https://chat.openai.com",
+        "tool_nome": "ChatGPT Plus"
+      },
+      "fronteira": {
+        "descricao": "Use Claude Cowork com knowledge base da empresa",
+        "custo": "US$ 20/mês",
+        "setup": "1 h",
+        "url": "https://claude.com/cowork",
+        "tool_nome": "Claude Cowork"
+      }
+    },
+    {
+      "num": 2,
+      "dor": "Leads perdidos em WhatsApp",
+      "solucao": "Centralize leads no Airtable com view Kanban",
+      "ferramenta": "Airtable",
+      "custo": "Free",
+      "setup": "1 h",
+      "economia": "R$ 500/mês",
+      "simples": {
+        "descricao": "Use planilha Google Sheets",
+        "custo": "Free",
+        "setup": "15 min",
+        "url": "https://sheets.google.com",
+        "tool_nome": "Google Sheets"
+      },
+      "avancada": {
+        "descricao": "Use Airtable Free com view Kanban",
+        "custo": "Free",
+        "setup": "1 h",
+        "url": "https://airtable.com",
+        "tool_nome": "Airtable"
+      },
+      "fronteira": {
+        "descricao": "Use Baserow self-host com PostgreSQL completo",
+        "custo": "Free + servidor",
+        "setup": "4 h",
+        "url": "https://baserow.io",
+        "tool_nome": "Baserow"
+      }
+    },
+    {
+      "num": 3,
+      "dor": "Follow-ups esquecidos",
+      "solucao": "Use Tasks Agendadas no ChatGPT Plus",
+      "ferramenta": "Tarefas Agendadas",
+      "custo": "US$ 20/mês (junto com ChatGPT Plus)",
+      "setup": "10 min",
+      "economia": "R$ 300/mês",
+      "justificativa_upgrade": "Cliente já tem ChatGPT Plus, então Tarefas Agendadas vem junto; só Free não cobre.",
+      "simples": {
+        "descricao": "Use Google Calendar para lembretes",
+        "custo": "Free",
+        "setup": "5 min",
+        "url": "https://calendar.google.com",
+        "tool_nome": "Google Agenda"
+      },
+      "avancada": {
+        "descricao": "Use Tarefas Agendadas no ChatGPT Plus",
+        "custo": "US$ 20/mês",
+        "setup": "10 min",
+        "url": "https://chat.openai.com",
+        "tool_nome": "ChatGPT Plus"
+      },
+      "fronteira": {
+        "descricao": "Use n8n + WhatsApp Business API",
+        "custo": "R$ 99/mês + setup",
+        "setup": "1 dia",
+        "url": "https://n8n.io",
+        "tool_nome": "n8n + WhatsApp API"
+      }
+    }
+  ],
+  "detalhamento": [
+    {
+      "num": 1,
+      "nome": "ChatGPT Plus",
+      "tipo": "IA",
+      "conexao_caso": "Você mencionou que perde tempo respondendo e-mails repetitivos.",
+      "custo": "US$ 20/mês",
+      "setup": "20 min",
+      "economia": "R$ 800/mês",
+      "dica_rapida": "Cole 3 e-mails reais e peça ao Custom GPT pra sugerir respostas no seu tom.",
+      "rotina_quando": "Toda manhã",
+      "rotina_tempo": "10 min",
+      "rotina_passos": [
+        "Abra o Custom GPT de e-mails",
+        "Cole os e-mails da noite anterior",
+        "Aplique as respostas sugeridas",
+        "Salve 2-3 templates novos que apareceram"
+      ],
+      "links": [
+        "https://chat.openai.com/gpts/editor"
+      ]
+    },
+    {
+      "num": 2,
+      "nome": "Airtable",
+      "tipo": "Base",
+      "conexao_caso": "Você mencionou que leads ficam espalhados em WhatsApp e e-mail.",
+      "custo": "Free",
+      "setup": "1 h",
+      "economia": "R$ 500/mês",
+      "dica_rapida": "Importe sua planilha atual como CSV e configure 3 colunas de status (novo, contatado, fechado).",
+      "rotina_quando": "Toda sexta",
+      "rotina_tempo": "30 min",
+      "rotina_passos": [
+        "Revisar leads da semana",
+        "Atualizar status no Kanban",
+        "Marcar follow-ups pendentes",
+        "Exportar lista de leads quentes pra Task Agendada"
+      ],
+      "links": [
+        "https://airtable.com"
+      ]
+    },
+    {
+      "num": 3,
+      "nome": "Tarefas Agendadas",
+      "tipo": "IA",
+      "conexao_caso": "Você disse que esquece follow-ups importantes.",
+      "custo": "Incluído no ChatGPT Plus",
+      "setup": "10 min",
+      "economia": "R$ 300/mês",
+      "dica_rapida": "Crie 1 task recorrente por tipo de cliente (novo, inativo, fechamento).",
+      "rotina_quando": "Configurar 1x",
+      "rotina_tempo": "5 min",
+      "rotina_passos": [
+        "Abrir ChatGPT Plus > Tasks",
+        "Configurar task recorrente 'Follow-up semanal'",
+        "Definir prompt que resume contexto do cliente",
+        "Revisar outputs toda semana"
+      ],
+      "links": [
+        "https://chat.openai.com"
+      ]
+    }
+  ]
+}

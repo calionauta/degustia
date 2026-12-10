@@ -1,0 +1,291 @@
+{
+  "confianca_input": "alta",
+  "campos_inferidos": null,
+  "nota_sobre_input": null,
+  "dores_mapeadas": [
+    "acompanhar a jornada do aluno sem sistema único",
+    "site pesado para landing de vendas"
+  ],
+  "titulo_curto": "Recomendações para um projeto de comunidade por assinatura",
+  "cliente_nome": "Ana Silva & João Pereira",
+  "data": "19 de agosto de 2026",
+  "tipo_negocio": "Educação / comunidade online",
+  "foco_principal": "gestão de alunos, site, pagamento e acolhida",
+  "label_servico": "Curadoria Encorpada",
+  "dor_principal": "Acompanhar a jornada de cada aluno em ciclos de meses a anos sem um sistema de gestão estruturado. Hoje o acompanhamento é fragmentado (planilha rudimentar em projetos anteriores, canais separados) e não há uma base única de dados. O projeto ainda não lançou, então o sistema precisa ser construído antes da primeira turma.",
+  "resultado_esperado": "Menos trabalho manual com o essencial bem organizado: controle dos alunos em um registro central, página de vendas leve com checkout, plataforma de pagamento com taxa baixa e acolhida padronizada.",
+  "faixa_horas_semana": "6–10 h",
+  "citacao_dor": "a gente vai precisar criar um sistema de gestão dessas pessoas",
+  "ganhos_rapidos_matriz": [
+    "Notion: CRM de alunos com views por marco",
+    "Carrd: landing page leve com checkout"
+  ],
+  "projetos_maiores_matriz": [
+    "n8n: automação da acolhida",
+    "Zoom: integração de presença"
+  ],
+  "oportunidades": [
+    {
+      "num": 1,
+      "dor": "Pelo que entendi, acompanhar a jornada de cada aluno em ciclos de meses a anos sem um sistema centralizado de gestão corre risco de perder marcos e alertas de quem sumiu.",
+      "solucao": "Criar um CRM de alunos no Notion com propriedades de plano, data de entrada, marcos e views filtradas de presença e ausência.",
+      "ferramenta": "Notion",
+      "custo": "R$ 0",
+      "economia": "3–5 h/semana",
+      "economia_evidencia": "transcript: vocês disseram que precisam acompanhar a jornada de cada pessoa ao longo do tempo",
+      "justificativa_upgrade": null,
+      "encaixe_fluxo": null,
+      "simples": {
+        "descricao": "Google Sheets com abas por turma e formatação condicional para marcar ausências manualmente",
+        "custo": "R$ 0",
+        "url": "https://sheets.google.com",
+        "tool_nome": "Google Sheets"
+      },
+      "avancada": {
+        "descricao": "Airtable com automações internas e views de galeria para perfis",
+        "custo": "R$ 0",
+        "url": "https://airtable.com",
+        "tool_nome": "Airtable"
+      },
+      "fronteira": {
+        "descricao": "NocoBase auto-hospedado para controle total de banco de dados relacional sem limite de registros",
+        "custo": "R$ 0",
+        "url": "https://github.com/nocobase/nocobase",
+        "tool_nome": "NocoBase"
+      },
+      "opcao_equivalente": null
+    },
+    {
+      "num": 2,
+      "dor": "Pelo que entendi, o site atual (WordPress) é pesado e sujeito a bugs; a landing page de vendas nova ainda não existe.",
+      "solucao": "Substituir o WordPress por uma landing page leve no Carrd com botão direto para o checkout da plataforma de pagamento.",
+      "ferramenta": "Carrd",
+      "custo": "R$ 8–18/mês",
+      "economia": "2–3 h/semana",
+      "economia_evidencia": "transcript: vocês relataram que o site atual é uma grande lambança e dá bug",
+      "justificativa_upgrade": "O site atual não tem fluxo de venda e o Carrd entrega uma página única leve, sem manutenção técnica.",
+      "encaixe_fluxo": null,
+      "simples": {
+        "descricao": "Notion Sites com subdomínio gratuito, mas domínio próprio é pago e layout pouco adequado para landing de vendas",
+        "custo": "R$ 0",
+        "url": "https://notion.so",
+        "tool_nome": "Notion Sites"
+      },
+      "avancada": {
+        "descricao": "Wix com templates prontos e domínio próprio, mas checkout exige plano mais caro",
+        "custo": "R$ 22/mês",
+        "url": "https://pt.wix.com",
+        "tool_nome": "Wix"
+      },
+      "fronteira": {
+        "descricao": "v0 by Vercel gera landing com IA, mas o plano Hobby é restrito a uso não comercial",
+        "custo": "US$ 20/mês",
+        "url": "https://v0.dev",
+        "tool_nome": "v0"
+      },
+      "opcao_equivalente": null
+    },
+    {
+      "num": 3,
+      "dor": "Pelo que entendi, a plataforma de pagamento precisa ter taxa baixa, pois vocês não querem pagar por funcionalidades que não vão usar.",
+      "solucao": "Adotar a plataforma de pagamento padrão com taxa por venda e PIX na hora, sem mensalidade, com checkout em botão no Carrd.",
+      "ferramenta": "Kiwify",
+      "custo": "8,99% + R$ 2,49 por venda",
+      "economia": "R$ 0 (sem mensalidade) + taxa menor que a atual",
+      "economia_evidencia": "transcript: vocês disseram que a plataforma atual tem taxa muito alta para funcionalidades que não vão usar",
+      "justificativa_upgrade": null,
+      "encaixe_fluxo": null,
+      "simples": null,
+      "avancada": null,
+      "fronteira": null,
+      "opcao_equivalente": {
+        "alternativa": {
+          "descricao": "Eduzz tem a menor taxa entre as grandes plataformas BR (4,9% + R$ 2,49 por venda) e selo de reputação máxima no ReclameAqui. Compensação: comunidade menor entre cursos BR.",
+          "custo": "4,9% + R$ 2,49 por venda",
+          "url": "https://eduzz.com",
+          "tool_nome": "Eduzz"
+        },
+        "criterio_decisao": "Escolham a recomendação principal se popularidade, marketplace de afiliados ativo e PIX na hora forem prioridade; escolham Eduzz se a taxa menor e o selo de reputação pesarem mais."
+      }
+    }
+  ],
+  "bonus_processo": null,
+  "fluxo_atual": [
+    {
+      "titulo": "Visitante acessa a página de vendas",
+      "tipo": "lacuna",
+      "detalhe": "Pelo que entendi, vocês descreveram o fluxo desejado. O site atual (WordPress) é institucional, sem fluxo de venda; a landing nova (Carrd) será configurada no Plano de ação.",
+      "ferramentas": [
+        "WordPress"
+      ]
+    },
+    {
+      "titulo": "Visitante clica no botão que leva ao checkout",
+      "tipo": "lacuna",
+      "detalhe": "Pelo que entendi, vocês descreveram o fluxo desejado (um botão simples que leva ao checkout); hoje não existe.",
+      "ferramentas": []
+    },
+    {
+      "titulo": "Aluno confirma o pagamento da assinatura",
+      "tipo": "lacuna",
+      "detalhe": "Pelo que entendi, vocês imaginam o fluxo desejado (a pessoa confirmando o pagamento); hoje não há produto cadastrado.",
+      "ferramentas": []
+    },
+    {
+      "titulo": "Aluno recebe boas-vindas no WhatsApp",
+      "tipo": "lacuna",
+      "detalhe": "Pelo que entendi, vocês descreveram o fluxo desejado; o fluxo automatizado de boas-vindas ainda não foi configurado.",
+      "ferramentas": [
+        "WhatsApp Business"
+      ]
+    }
+  ],
+  "fluxo_atual_e_processo_desejado": true,
+  "detalhamento": [
+    {
+      "num": 1,
+      "nome": "Notion",
+      "tipo": "Base",
+      "conexao_caso": "Vocês precisam acompanhar jornadas de meses a anos e o Notion já é um modelo dominado.",
+      "custo": "R$ 0",
+      "economia": "3–5 h/semana",
+      "dica_rapida": "Abra o Notion e crie uma página com uma tabela de Nome, Plano, Data de entrada e Último encontro para ver a cara do CRM.",
+      "configuracao_passos": [
+        "Acessar notion.so e criar uma conta.",
+        "Criar uma database full-page chamada CRM com as propriedades principais.",
+        "Criar uma view de Galeria com a foto de perfil.",
+        "Criar uma view de tabela filtrada por ausência acima de 30 dias."
+      ],
+      "toque_humano": null,
+      "evidencia": null,
+      "rotina_quando": "Semanalmente após os encontros",
+      "rotina_passos": [
+        "Abrir a base de alunos",
+        "Atualizar o status dos novos inscritos",
+        "Verificar a view de alertas"
+      ],
+      "links": [
+        "https://notion.so"
+      ],
+      "mes_ano_verificacao": ""
+    },
+    {
+      "num": 2,
+      "nome": "Carrd",
+      "tipo": "Site",
+      "conexao_caso": "Vocês descreveram o WordPress como uma lambança e querem uma página leve para a venda.",
+      "custo": "R$ 8–18/mês",
+      "economia": "2–3 h/semana",
+      "dica_rapida": "Abra carrd.co, crie uma conta e clique em Build your site para ver o editor visual em minutos.",
+      "configuracao_passos": [
+        "Criar conta em carrd.co.",
+        "Assinar o plano Pro Standard.",
+        "Escolher um template de landing page.",
+        "Colar o link de checkout no botão de chamada."
+      ],
+      "toque_humano": null,
+      "evidencia": null,
+      "rotina_quando": "Na criação e em atualizações de planos",
+      "rotina_passos": [
+        "Acessar o painel do Carrd",
+        "Editar blocos de texto",
+        "Publicar e testar no celular"
+      ],
+      "links": [
+        "https://carrd.co"
+      ],
+      "mes_ano_verificacao": ""
+    },
+    {
+      "num": 3,
+      "nome": "Kiwify",
+      "tipo": "Pagamento",
+      "conexao_caso": "Vocês querem uma plataforma de pagamento mais barata que a atual.",
+      "custo": "8,99% + R$ 2,49 por venda",
+      "economia": "R$ 0 (sem mensalidade) + taxa menor",
+      "dica_rapida": "Acesse a dashboard e clique Criar produto para ver o painel de assinatura e o simulador de taxas.",
+      "configuracao_passos": [
+        "Criar conta na plataforma.",
+        "Criar produto do tipo Assinatura.",
+        "Adicionar PIX e cartão.",
+        "Publicar e copiar o link de checkout."
+      ],
+      "toque_humano": null,
+      "evidencia": null,
+      "rotina_quando": "A cada nova venda confirmada",
+      "rotina_passos": [
+        "Receber notificação de venda",
+        "Confirmar pagamento",
+        "Disparar boas-vindas"
+      ],
+      "links": [
+        "https://kiwify.com.br"
+      ],
+      "mes_ano_verificacao": ""
+    }
+  ],
+  "plano_lead": "Plano prático em 4 dias para estruturar o fluxo de entrada e gestão antes do início dos encontros.",
+  "dias": [
+    {
+      "dia": 1,
+      "tarefa": "Montar o CRM de alunos no Notion com campos de entrada, plano, jornada e marcos.",
+      "ferramenta": "Notion"
+    },
+    {
+      "dia": 2,
+      "tarefa": "Criar a página de vendas no Carrd e cadastrar o produto de assinatura na plataforma de pagamento.",
+      "ferramenta": "Carrd"
+    },
+    {
+      "dia": 3,
+      "tarefa": "Configurar o produto de assinatura na plataforma de pagamento e gerar o link de checkout para o Carrd.",
+      "ferramenta": "Kiwify"
+    },
+    {
+      "dia": 4,
+      "tarefa": "Fazer a simulação de ponta a ponta: acessar a página, pagar, receber boas-vindas e conferir o registro no CRM.",
+      "ferramenta": "Notion"
+    }
+  ],
+  "passos_seguintes": [
+    {
+      "titulo": "Validar a primeira turma",
+      "descricao": "Rodar a operação da primeira turma com o fluxo manual apoiado pelas ferramentas para ajustar o processo."
+    },
+    {
+      "titulo": "Monitorar retenção e marcos",
+      "descricao": "Acompanhar semanalmente os alertas de ausência e a evolução dos alunos."
+    },
+    {
+      "titulo": "Avaliar automações avançadas",
+      "descricao": "Quando a comunidade ultrapassar 50 alunos ativos, avaliar automações para conectar checkout e formulário."
+    }
+  ],
+  "depois": [
+    {
+      "titulo": "Automação do onboarding",
+      "como": "Conectar o webhook da plataforma de pagamento para disparar boas-vindas e sincronizar status no Notion.",
+      "ferramenta_html": "n8n"
+    },
+    {
+      "titulo": "Sincronização de presença",
+      "como": "Integrar a API da reunião ao Notion para atualizar a frequência sem exportação manual.",
+      "ferramenta_html": "API + n8n"
+    }
+  ],
+  "impacto": {
+    "roi_liquido": "R$ 2.300–6.000/mês",
+    "horas_semana": "6–10 h",
+    "custo_ferramentas": "R$ 8–98/mês",
+    "valor_hora": "R$ 100–150",
+    "fonte_valor_hora": "Pesquisa web ago/2026",
+    "base_calculo": "Cálculo em faixa conservadora: 6 a 10 h/semana devolvidas (estimativa que já considera a curva de aprendizado e o início em parte manual) × R$ 100 a 150/h × 4 semanas = R$ 2.400 a 6.000/mês. Menos o custo das ferramentas (R$ 8 a 98/mês) → ROI estimado de R$ 2.300 a 6.000/mês."
+  },
+  "curadoria": {
+    "horas_pesquisa": "6–8 h",
+    "num_ferramentas": 3,
+    "num_oportunidades": 3,
+    "valor_horas_reais": "R$ 600–1.200",
+    "base_horas_pesquisa": "Levantamento de catálogo e pesquisa web de preços e análise de transcript."
+  }
+}

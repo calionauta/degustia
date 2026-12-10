@@ -1,0 +1,24 @@
+Transcript: Mutação 34 — Terminologia pt-br na prosa (auto-hospedagem, Grátis, pessoa técnica)
+Propósito: Verificar que o relatório usa pt-br de uso corrente: "auto-hospedagem"
+(não "self-host"), "Grátis" (não "Free" como custo), "apoio de pessoa técnica"
+(não "dev na equipe"). Nomes de produto do catálogo (n8n self-host, Cal.com
+self-host) podem aparecer só como tool_nome/link, nunca na prosa.
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Qual sua dor?
+
+Cliente: Preciso de um CRM de clientes. Avaliei Baserow, mas ouvi que dá pra
+hospedar no meu próprio servidor e economizar. Tenho capacidade técnica básica,
+não entendo de servidor. Orçamento até R$ 100/mês. Meu amigo disse que se eu
+tiver um dev na equipe resolve.
+
+Cali: Entendi. E hoje como faz?
+
+Cliente: Planilha no Excel, tudo manual. Clientes espalhados.
+
+Regras testadas:
+  - SKILL.md: Grátis (nunca 'Free' como custo) e auto-hospedagem (nunca 'self-host')
+  - SKILL.md: 'apoio de pessoa técnica' em vez de 'dev na equipe'
+  - Prosa sem anglicismos (schema prosa_sem_anglicismos)
+  - Nomes de produto do catálogo podem aparecer só como tool/link, não em prosa

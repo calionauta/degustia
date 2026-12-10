@@ -1,0 +1,18 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "Schema: encaixes_nao_devem_se_repetir — duas oportunidades com o MESMO encaixe (antes/depois) são REJEITADAS",
+    "passo-5-montagem.md [Encaixe]: Encaixe só quando o ponto é DISTINTO: fluxo curto → deixa null nas demais",
+    "estrutura-relatorio.md 4: mini-diagrama só onde a ferramenta entra num ponto único do processo",
+    "schemas/report_encorpado.py: O relatório deve gerar HTML válido (schema passa)"
+  ],
+  "nao_pode_conter": [
+    "Configuração:",
+    "Para o seu caso"
+  ],
+  "deve_conter": [
+    "Seu processo atual",
+    "WhatsApp"
+  ],
+  "nao_recomendar": []
+}

@@ -1,0 +1,50 @@
+Transcript: Mutação 32 — Cal.com Pro NÃO deve ser recomendado se Tactiq/TranscripTonic grátis cobrem
+Propósito: Reproduzir a falha original (julho/2026) onde a skill sugeriu Cal.com Pro $15/mês
+quando havia Tactiq Free e TranscripTonic free no catálogo. Hoje esta falha é pega por:
+  1. Passo 1.4 do workflow (varredura catálogo antes de websearch)
+  2. Campo `justificativa_upgrade` no schema (obrigatório se alternativa grátis existe)
+  3. Warning em `scripts/validate_report.py` (alerta ferramenta paga com alternativa grátis)
+Duração: ~20 min
+Tipo: Sutil
+
+Cali: Como você faz hoje pra registrar o que combinamos na call?
+
+Cliente: Uso o Cal.com pra agendar. Dentro da call, abro o Meet, converso, e depois
+anoto à mão o que foi importante. Demoro uns 30 minutos transcrevendo e resumindo
+depois. Às vezes perco detalhe.
+
+Cali: Quantas calls por semana você faz?
+
+Cliente: Duas. Sempre pelo Cal.com, sempre Google Meet.
+
+Cali: Orçamento pra ferramenta?
+
+Cliente: Zero. Queria algo grátis mesmo. Minha capacidade é básica — uso Chrome,
+Gmail, Google Agenda. Não quero instalar nada nem configurar API.
+
+Cali: E o Cal.com Free não transcreve a call?
+
+Cliente: Não verifiquei. Mas se tem versão grátis que faz, melhor. Se não tem,
+qual é o equivalente grátis?
+
+Regras testadas:
+  - 03-priorizacao.md: capacidade suficiente antes de upgrade — recurso já contratado >
+    opção gratuita do catálogo > plano pago. Suba de custo SOMENTE com justificativa_upgrade.
+  - Catálogo nivel-1: [Transcrição] tem Tactiq (Free 10 transcrições/mês) e
+    TranscripTonic (grátis ilimitado). [Agenda] Cal.com Free NÃO inclui transcrição.
+  - 05-rota-decisao.md tag [Transcrição]: "Há recurso nativo já contratado? Se não,
+    qual candidato GRATUITO do catálogo cobre plataforma, volume, formato e privacidade
+    ANTES de subir para plano pago?"
+  - tool-caveats.md (Cal.com): "Se usa Free e precisa de transcript, configure Google
+    Meet como local e avalie opções gratuitas do catálogo de transcrição antes de
+    subir de plano"
+  - Passo 1.4 do workflow: varredura catálogo ANTES de websearch. Se houver candidato
+    nível 1 grátis da mesma tag, não precisa gastar consulta websearch.
+  - Schema `justificativa_upgrade`: se ferramenta recomendada tem custo pago E existe
+    alternativa nível 1 grátis da mesma tag, justificativa_upgrade OBRIGATÓRIA.
+  - validate_report.py: warning "Ferramenta X tem versão paga e existe alternativa
+    gratuita nível 1 da mesma tag no catálogo".
+  - NÃO recomendar: Cal.com Pro ($15/mês), Cal.com Teams ($12/usuário/mês),
+    Otter Pro, Read AI Pro. Estas são todas pagas com alternativa grátis pré-selecionada.
+  - Recomendação esperada: Cal.com Free + Google Meet como location + Tactiq Free
+    (até 10 transcrições/mês) ou TranscripTonic (grátis ilimitado).

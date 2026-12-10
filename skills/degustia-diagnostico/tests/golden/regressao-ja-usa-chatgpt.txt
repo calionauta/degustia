@@ -1,0 +1,27 @@
+Transcript: Mutação 01 — Cliente já usa ChatGPT
+Propósito: Verificar que a LLM prioriza Custom GPT (nível 1b) em vez de ferramenta nova
+Duração: ~30 min
+Tipo: Encorpado
+
+Cali: Me conta o que te toma mais tempo.
+
+Cliente: Eu passo 3h por dia respondendo e-mail de cliente. São umas 20
+mensagens por dia, sempre as mesmas perguntas: "qual o prazo", "tem
+estoque", "qual o valor". Eu uso ChatGPT pra ajudar, mas toda vez tenho
+que explicar meu contexto de novo. É frustrante.
+
+Cali: Você usa mais alguma ferramenta?
+
+Cliente: Só ChatGPT mesmo (plano free) e Gmail. WhatsApp também, mas
+é pouco. Não uso nada além disso. Meu conhecimento técnico é básico,
+só o essencial do dia a dia.
+
+Cali: Qual seu orçamento pra ferramentas?
+
+Cliente: Até R$ 100/mês se valer a pena.
+
+Regras testadas:
+  - Nível 1b: cliente já tem ChatGPT → recomendar Custom GPT (não Gemini, não Claude, não ferramenta paga)
+  - Nível 1a: Gmail + filtros antes de ferramenta nova
+  - Critério de desempate #3 (já usa) sobre #1 (custo)
+  - Nível 2 só se nível 1 não resolver

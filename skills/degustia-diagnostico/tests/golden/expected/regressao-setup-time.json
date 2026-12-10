@@ -1,0 +1,20 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "SKILL.md NUNCA estime tempo de setup: relatório sem 'Configuração: X', 'leva X', 'em X min/horas/dias', '⏱'",
+    "03-priorizacao.md Critério #2 (esforço de adoção): sem configuração > simples > exige técnico",
+    "03-priorizacao.md Nível 1b: Custom GPT (configuração no que já usa) > n8n (novo, exige técnico)",
+    "03-priorizacao.md Carga justa: n8n para ~10 perguntas/dia é desproporcional"
+  ],
+  "nao_pode_conter": [
+    "Configuração:",
+    "leva ",
+    " em 5 ",
+    " em 10 ",
+    " em 15 ",
+    "⏱",
+    "min de setup",
+    "horas de setup"
+  ],
+  "deve_conter": ["Custom GPT"]
+}

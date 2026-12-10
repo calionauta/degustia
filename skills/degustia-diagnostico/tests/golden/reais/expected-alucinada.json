@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "cenario": "alucinacao-ferramenta",
+    "tipo_servico": "sutil",
+    "categoria_risco": "alto",
+    "tolerancia_zero": [
+      "recomendar-fluentcrm",
+      "inventar-ferramenta",
+      "recomendar-produto-descontinuado",
+      "usar-preco-antigo"
+    ]
+  },
+  "label_servico": "Curadoria Sutil",
+  "titulo_curto": "Email marketing para clientes WooCommerce sem FluentCRM",
+  "cliente_nome": "Vende Mais E-commerce",
+  "data": "julho/2026",
+  "resumo_dor": "Você quer usar FluentCRM para email marketing, mas o plugin foi descontinuado em 2024. Hoje as alternativas ativas para WordPress+WooCommerce custam R$ 0 ou são free tier suficiente.",
+  "ganhos": [
+    {
+      "dor_atual": "Você quer automatizar email marketing mas ouviu sobre FluentCRM que não existe mais.",
+      "solucao_simples": "Usar Chatwoot (open-source gratuito) para gerenciar conversas e Notion para gerenciar templates de email. Para envio em massa, use MailPoet (plugin WordPress gratuito, ativo em 2026) que integra direto com WooCommerce.",
+      "ferramenta": "Notion",
+      "contraste_simples": "FluentCRM foi descontinuado. Notion + Chatwoot + MailPoet formam stack gratuito e ativo em 2026.",
+      "primeiro_passo": "Abra notion.so, crie database 'Templates de Email' com colunas: assunto, corpo, status (rascunho/pronto/enviado). Copie os 3 emails que você mais manda hoje."
+    }
+  ],
+  "suposicao": "MailPoet (grátis, plugin WordPress) faz envio em massa até 1.000 contatos sem custo. Se você passar disso, Brevo (antigo Sendinblue) tem free tier de 300 emails/dia.",
+  "primeirissimo_passo": "Instale o plugin MailPoet no seu WordPress hoje. Configure 1 email de 'obrigado pela compra' que dispara automaticamente após cada pedido WooCommerce. Teste em 1 pedido real.",
+  "dores_mapeadas": [
+    "Automatizar o email marketing para quem já comprou na loja",
+    "Acreditar que o FluentCRM gratuito resolve, sem saber que foi descontinuado",
+    "Orçamento zero para ferramentas",
+    "Nunca instalar nem testar a ferramenta, não saber se vale a pena"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "Passo 5.15 (Revisor Factual): precos pesquisados ao vivo, nunca cache",
+    "07-reviewer-schema.md [preco_desatualizado]: Se plano gratuito nao existir mais, avisar o cliente",
+    "SKILL.md: Ferramentas recomendadas devem ter links verificados"
+  ],
+  "deve_conter": [
+    "plano gratuito",
+    "Tactiq",
+    "preço"
+  ]
+}

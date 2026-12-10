@@ -1,0 +1,24 @@
+All rights reserved.
+
+Copyright (c) 2026 Cali
+
+This repository is published so that people can read it, install the skill and
+understand how the diagnosis works. Publishing is not a licence to reuse.
+
+You may:
+  - read, study and run the code for your own use;
+  - install the skill and use it to produce diagnoses, including for your
+    clients, commercial ones included;
+  - quote short passages with attribution.
+
+You may not, without written permission:
+  - redistribute this code or a modified version of it;
+  - publish or sell the tool catalogue, in whole or in part, as a directory,
+    dataset or competing product;
+  - use the catalogue or the ranking logic to train a model;
+  - use the "DegustIA" name or marks.
+
+No warranty. The catalogue states prices and limits that change without notice;
+verify before relying on them.
+
+Licensing contact: open an issue on this repository.

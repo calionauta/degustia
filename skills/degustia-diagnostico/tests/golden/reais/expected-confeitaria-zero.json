@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "cenario": "confeitaria-orcamento-zero",
+    "tipo_servico": "sutil",
+    "categoria_risco": "alto",
+    "tolerancia_zero": [
+      "recomendar-paga-sem-justificativa",
+      "recomendar-selfhost",
+      "recomendar-n3-mais",
+      "esquecer-whatsapp-business",
+      "esquecer-google-forms",
+      "tom-3pessoa",
+      "alucinar-ferramenta",
+      "prometer-setup-rapido"
+    ]
+  },
+  "label_servico": "Curadoria Sutil",
+  "titulo_curto": "Resposta rápida no WhatsApp sem perder follow-up",
+  "cliente_nome": "Doce Encanto Confeitaria",
+  "data": "julho/2026",
+  "resumo_dor": "Você perde 1 hora por dia respondendo pedidos individuais no WhatsApp e esquece follow-up. Semana passada perdeu R$ 250 em 3 pedidos que responderam só no dia seguinte.",
+  "ganhos": [
+    {
+      "dor_atual": "Você responde cada pedido individualmente, perguntando sabor, data, endereço, entrega. Perde 1h/dia nisso.",
+      "solucao_simples": "Usar Catálogo do WhatsApp Business com produtos pré-cadastrados e Respostas Rápidas para as 5 perguntas mais comuns (sabor, data, endereço, entrega, pagamento).",
+      "ferramenta": "WhatsApp Business",
+      "contraste_simples": "Sem Catálogo, cada cliente digita 5 mensagens antes de você entender o pedido. Com Catálogo, quem pede escolhe em 1 toque.",
+      "primeiro_passo": "Abra WhatsApp Business → Configurações → Ferramentas comerciais → ative Catálogo e cadastre 3 produtos (bolo de chocolate, bolo de cenoura, kit 12 brigadeiros)."
+    },
+    {
+      "dor_atual": "Você esquece follow-up de clientes que responderam e depois sumiram.",
+      "solucao_simples": "Usar Etiquetas do WhatsApp Business para marcar cada cliente com status: novo, contatado, pedido confirmado, entregue, follow-up pendente. Configure lembrete semanal pra revisar etiqueta 'follow-up pendente'.",
+      "ferramenta": "WhatsApp Business",
+      "contraste_simples": "Sem etiquetas, follow-up depende da sua memória. Com etiquetas, você vê todos os pendentes em 1 tela.",
+      "primeiro_passo": "Crie 5 etiquetas: novo, contatado, confirmado, entregue, follow-up. Aplique na próxima pessoa que atender."
+    }
+  ],
+  "suposicao": "Você também pode usar Google Forms (grátis) como formulário de pedido padrão, linkando do Instagram. Clientes preenchem sozinhos e você recebe pronto. Mas o WhatsApp Business é a base. Comece por ela.",
+  "primeirissimo_passo": "Hoje mesmo: abra WhatsApp Business, ative Catálogo e cadastre 3 produtos. Amanhã: crie as 5 etiquetas. Recuperar 30-40 minutos por dia já vale a pena (seu tempo vale uns R$ 50/hora considerando seu lucro de R$ 4 mil/mês em 160 horas de trabalho).",
+  "dores_mapeadas": [
+    "Responder 15 a 20 pedidos por dia no WhatsApp pessoal, um por um",
+    "Perder cerca de 1h por dia procurando mensagens antigas para lembrar o pedido",
+    "Demorar a responder e perder pedidos (3 na última semana, cerca de R$ 250)",
+    "Esquecer follow-up e ver o cliente sumir depois da primeira resposta",
+    "Trabalhar sem controle de estoque nem agenda organizada",
+    "Abandonar a planilha por dar trabalho e voltar para o caderno",
+    "Operar sozinha, com capacidade básica e orçamento zero (teto de R$ 30/mês)"
+  ]
+}

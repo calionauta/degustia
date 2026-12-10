@@ -1,0 +1,503 @@
+{
+  "version": "2.0",
+  "descricao": "Expansão de tags do catálogo (HyDE analog sem LLM). Chaves = tags da tabela 'Tags por tipo de problema' de 00-intro.md. NÃO adicionar tags que não existem no intro.md.",
+  "tags": {
+    "IA": {
+      "synonyms": [
+        "inteligência artificial",
+        "llm",
+        "language model",
+        "gpt",
+        "claude",
+        "chatgpt",
+        "gemini",
+        "ia generativa",
+        "ai",
+        "chatbot",
+        "generative ai",
+        "assistant"
+      ],
+      "related_tags": [
+        "Pensamento",
+        "Agente"
+      ]
+    },
+    "Pensamento": {
+      "synonyms": [
+        "análise crítica",
+        "pesquisa",
+        "comparação",
+        "segunda opinião",
+        "deep research",
+        "notebook",
+        "notes",
+        "knowledge base",
+        "thinking",
+        "pkm"
+      ],
+      "related_tags": [
+        "IA",
+        "Analytics"
+      ]
+    },
+    "Automação": {
+      "synonyms": [
+        "automation",
+        "workflow",
+        "zap",
+        "trigger",
+        "webhook",
+        "n8n",
+        "zapier",
+        "fluxo",
+        "pipeline",
+        "no-code automation",
+        "integrations"
+      ],
+      "related_tags": [
+        "Orquestrador",
+        "Dev"
+      ]
+    },
+    "Agente": {
+      "synonyms": [
+        "agent",
+        "autonomous",
+        "coding agent",
+        "claude code",
+        "assistente autônomo",
+        "multicanal",
+        "ai agent",
+        "autonomous agent"
+      ],
+      "related_tags": [
+        "IA",
+        "Dev",
+        "Orquestrador"
+      ]
+    },
+    "Orquestrador": {
+      "synonyms": [
+        "orchestrator",
+        "coordinator",
+        "multica",
+        "conductor",
+        "orquestração",
+        "delegação",
+        "multi-agent",
+        "agent orchestration"
+      ],
+      "related_tags": [
+        "Agente",
+        "Dev"
+      ]
+    },
+    "Dev": {
+      "synonyms": [
+        "developer",
+        "programador",
+        "coding",
+        "code",
+        "engineering",
+        "desenvolvimento",
+        "github",
+        "development",
+        "code editor",
+        "ide",
+        "api",
+        "programming"
+      ],
+      "related_tags": [
+        "Gateway",
+        "Orquestrador"
+      ]
+    },
+    "Base": {
+      "synonyms": [
+        "database",
+        "spreadsheet",
+        "tabela",
+        "airtable",
+        "sheet",
+        "crm",
+        "banco de dados",
+        "planilha",
+        "dados estruturados",
+        "no-code database"
+      ],
+      "related_tags": [
+        "Wiki",
+        "Automação"
+      ]
+    },
+    "Wiki": {
+      "synonyms": [
+        "documentação",
+        "knowledge base",
+        "markdown",
+        "notion",
+        "conhecimento",
+        "docs",
+        "wiki",
+        "documentation"
+      ],
+      "related_tags": [
+        "Base"
+      ]
+    },
+    "Formulário": {
+      "synonyms": [
+        "form",
+        "intake",
+        "lead capture",
+        "tally",
+        "typeform",
+        "formulário",
+        "coleta de dados",
+        "cadastro",
+        "inscrição",
+        "inscricao",
+        "forms",
+        "form builder",
+        "survey"
+      ],
+      "related_tags": [
+        "Base",
+        "Marketing"
+      ]
+    },
+    "Agenda": {
+      "synonyms": [
+        "calendário",
+        "scheduling",
+        "cal.com",
+        "marcação",
+        "booking",
+        "agendamento",
+        "agendar",
+        "marcar",
+        "remarcar",
+        "reagendar",
+        "calendar",
+        "appointments"
+      ],
+      "related_tags": [
+        "Atendimento"
+      ]
+    },
+    "Vídeo": {
+      "synonyms": [
+        "videochamada",
+        "zoom",
+        "meet",
+        "recording",
+        "gravação",
+        "reunião",
+        "video",
+        "video calls",
+        "webinars"
+      ],
+      "related_tags": [
+        "Transcrição"
+      ]
+    },
+    "Transcrição": {
+      "synonyms": [
+        "transcrição",
+        "transcript",
+        "meeting notes",
+        "tactiq",
+        "notas de reunião",
+        "resumo de call",
+        "transcrever",
+        "transcreva",
+        "transcrições",
+        "legendar",
+        "legenda",
+        "ata",
+        "atas",
+        "transcription",
+        "transcribe",
+        "captions"
+    ],
+      "related_tags": [
+        "Vídeo"
+      ]
+    },
+    "Atendimento": {
+      "synonyms": [
+        "customer service",
+        "support",
+        "chat",
+        "zendesk",
+        "suporte",
+        "mensagens de clientes",
+        "whatsapp",
+        "mensagem",
+        "pedido",
+        "atender",
+        "responder",
+        "conversa",
+        "cliente",
+        "clientes",
+        "customer support",
+        "helpdesk",
+        "chat support"
+      ],
+      "related_tags": [
+        "Social",
+        "Agenda"
+      ]
+    },
+    "CMS": {
+      "synonyms": [
+        "site",
+        "website",
+        "landing page",
+        "blog",
+        "conteúdo",
+        "estático",
+        "cms",
+        "website builder",
+        "content management"
+      ],
+      "related_tags": [
+        "Site"
+      ]
+    },
+    "Site": {
+      "synonyms": [
+        "website",
+        "página",
+        "landing",
+        "publishing",
+        "publicação",
+        "página web",
+        "landing page",
+        "site builder"
+      ],
+      "related_tags": [
+        "CMS",
+        "E-commerce"
+      ]
+    },
+    "E-commerce": {
+      "synonyms": [
+        "loja",
+        "shopify",
+        "pagamento",
+        "checkout",
+        "ecommerce",
+        "loja online",
+        "loja virtual",
+        "nuvemshop",
+        "yampi",
+        "cartpanda",
+        "loja integrada",
+        "vender online",
+        "lojinha",
+        "carrinho de compras",
+        "online store",
+        "shop"
+      ],
+      "related_tags": [
+        "CMS",
+        "Base",
+        "Pagamento"
+      ]
+    },
+    "Pagamento": {
+      "synonyms": [
+        "pagamentos",
+        "checkout",
+        "pix",
+        "cartão de crédito",
+        "cartão",
+        "boleto",
+        "gateway de pagamento",
+        "cobrança",
+        "receber pagamento",
+        "recebimento",
+        "infoproduto",
+        "kiwify",
+        "hotmart",
+        "stripe",
+        "venda digital",
+        "assinatura paga",
+        "cobrar",
+        "vender",
+        "pagar",
+        "receber",
+        "financeiro",
+        "controle financeiro",
+        "faturamento",
+        "payments",
+        "billing",
+        "invoicing",
+        "subscription"
+    ],
+      "related_tags": [
+        "E-commerce",
+        "Site"
+      ]
+    },
+    "Gateway": {
+      "synonyms": [
+        "api gateway",
+        "mcp",
+        "oauth",
+        "proxy",
+        "credential injection",
+        "routing",
+        "roteamento",
+        "governança de acesso",
+        "gateway",
+        "catálogo único",
+        "catálogo de ferramentas",
+        "centralizar integrações",
+        "hub de integrações"
+      ],
+      "related_tags": [
+        "Dev",
+        "Orquestrador"
+      ]
+    },
+    "Browser": {
+      "synonyms": [
+        "anti-detect",
+        "camoufox",
+        "headless",
+        "fingerprint",
+        "stealth",
+        "scraping",
+        "raspagem",
+        "navegador",
+        "browser automation",
+        "headless browser"
+      ],
+      "related_tags": [
+        "Dev",
+        "Marketing"
+      ]
+    },
+    "SEO": {
+      "synonyms": [
+        "search engine",
+        "keywords",
+        "backlinks",
+        "serp",
+        "domain authority",
+        "moz",
+        "semrush",
+        "ahrefs",
+        "palavras-chave",
+        "autoridade de domínio",
+        "seo",
+        "search ranking"
+      ],
+      "related_tags": [
+        "Marketing",
+        "Analytics"
+      ]
+    },
+    "Design": {
+      "synonyms": [
+        "design",
+        "imagem",
+        "thumbnail",
+        "canva",
+        "visual",
+        "criação de imagem",
+        "imagens",
+        "arte",
+        "criativo",
+        "criativos",
+        "image generation",
+        "images",
+        "thumbnails"
+    ],
+      "related_tags": [
+        "Social",
+        "Marketing"
+      ]
+    },
+    "Social": {
+      "synonyms": [
+        "redes sociais",
+        "instagram",
+        "linkedin",
+        "twitter",
+        "tiktok",
+        "postagem",
+        "agendamento de posts",
+        "agendar posts",
+        "postar no instagram",
+        "publicar posts",
+        "social media",
+        "content scheduling"
+    ],
+      "related_tags": [
+        "Marketing"
+      ]
+    },
+    "Analytics": {
+      "synonyms": [
+        "métricas",
+        "analytics",
+        "tracking",
+        "posthog",
+        "amplitude",
+        "métricas de produto",
+        "análise de dados",
+        "dashboards",
+        "metrics",
+        "reporting"
+      ],
+      "related_tags": [
+        "Dev",
+        "Marketing"
+      ]
+    },
+    "Marketing": {
+      "synonyms": [
+        "mkt",
+        "growth",
+        "ads",
+        "campaign",
+        "content",
+        "marketing",
+        "gea",
+        "geo",
+        "crescimento",
+        "engajamento",
+        "campaigns",
+        "content marketing"
+      ],
+      "related_tags": [
+        "Social",
+        "SEO",
+        "Sales"
+      ]
+    },
+    "Sales": {
+      "synonyms": [
+        "vendas",
+        "crm",
+        "pipeline",
+        "lead",
+        "prospecting",
+        "outbound",
+        "enrichment",
+        "enriquecimento",
+        "prospecção",
+        "sales",
+        "leads",
+        "follow-up"
+      ],
+      "related_tags": [
+        "Base",
+        "Marketing"
+      ]
+    }
+  }
+}

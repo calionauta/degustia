@@ -1,0 +1,242 @@
+{
+  "label_servico": "Curadoria Encorpada",
+  "titulo_curto": "CRM simples sem servidor próprio",
+  "cliente_nome": "__NOME__",
+  "data": "julho/2026",
+  "tipo_negocio": "Pet shop",
+  "foco_principal": "CRM de clientes e agendamento sem complicar",
+  "dor_principal": "Você quer parar de pagar SaaS, mas auto-hospedado exige conhecimento técnico que você não tem. Risco de quebrar e perder dados é alto.",
+  "resultado_esperado": "Organizar clientes e agendamentos com ferramentas simples e gratuitas, sem precisar aprender Docker ou SSH.",
+  "faixa_horas_semana": "3–5 h",
+  "citacao_dor": "Pagar R$ 50 todo mês em SaaS parece dinheiro jogado fora. Posso comprar um servidor por R$ 2 mil e usar pra sempre.",
+  "ganhos_rapidos_matriz": [
+    "Catálogo de serviços + clientes no Airtable Free (1.200 registros)",
+    "Agendamento no Google Agenda com Google Forms de confirmação",
+    "Etiquetas no WhatsApp Business para organizar clientes"
+  ],
+  "projetos_maiores_matriz": [
+    "Airtable com view Kanban de clientes e histórico de serviços"
+  ],
+  "bonus_processo": {
+    "contexto": "Você atende clientes que pedem preço de banho, tosa e veterinário.",
+    "tipo_experimento": "Resposta padrão de preço",
+    "descricao": "Crie 3 Respostas Rápidas no WhatsApp Business com os preços atualizados. Tempo de resposta cai de 5 minutos para 30 segundos. Clientes não esfriam.",
+    "pergunta_guia": "Consegue atualizar os preços das Respostas Rápidas a cada 3 meses sem esquecer?"
+  },
+  "plano_lead": "Comece pelo Airtable Free. É simples de usar e funciona no navegador. Quando você sentir necessidade de mais, migre para o Notion (que tem templates prontos de pet shops).",
+  "dias": [
+    {
+      "dia": 1,
+      "tarefa": "Criar conta no Airtable Free e duplicar template de CRM para pet shop",
+      "ferramenta": "Airtable"
+    },
+    {
+      "dia": 2,
+      "tarefa": "Importar lista de clientes ativos de planilha Excel",
+      "ferramenta": "Airtable"
+    },
+    {
+      "dia": 3,
+      "tarefa": "Configurar 3 Respostas Rápidas no WhatsApp Business (preço banho, tosa, veterinário)",
+      "ferramenta": "WhatsApp Business"
+    },
+    {
+      "dia": 4,
+      "tarefa": "Criar Google Forms de confirmação de agendamento e linkar no Google Agenda",
+      "ferramenta": "Google Agenda"
+    }
+  ],
+  "passos_seguintes": [
+    {
+      "titulo": "Validar CRM com 10 clientes reais",
+      "descricao": "Use o Airtable por 1 semana com 10 clientes ativos. Veja se o Kanban de status funciona (novo, agendado, atendido, follow-up)."
+    },
+    {
+      "titulo": "Documentar processo no Notion",
+      "descricao": "Documente como cadastrar cliente, como agendar, como fazer follow-up. Use template Notion gratuito."
+    },
+    {
+      "titulo": "Revisar mensalmente",
+      "descricao": "Todo começo de mês revise os clientes inativos no Airtable. Use a view Kanban para ver quem precisa de follow-up."
+    }
+  ],
+  "depois": [
+    {
+      "titulo": "Migrar para sistema pago se volume crescer",
+      "como": "Se passar de 1.200 clientes no Airtable Free, migre para HubSpot CRM Free (até 5 usuários)",
+      "ferramenta_html": "HubSpot CRM"
+    },
+    {
+      "titulo": "Auto-hospedado só com dev",
+      "como": "Se um dia você tiver apoio de uma pessoa técnica, avalie Baserow auto-hospedado em VPS (R$ 50/mês). Mas não faça sozinho.",
+      "ferramenta_html": "Baserow auto-hospedado"
+    },
+    {
+      "titulo": "Adicionar automação leve",
+      "como": "Se quiser agendar follow-up automático por WhatsApp",
+      "ferramenta_html": "Zapier + WhatsApp Business API"
+    }
+  ],
+  "impacto": {
+    "roi_liquido": "R$ 200–500/mês",
+    "horas_semana": "3–5 h",
+    "custo_ferramentas": "R$ 0–50/mês",
+    "valor_hora": "R$ 25",
+    "fonte_valor_hora": "Salário mensal estimado (R$ 2.200 ÷ 22 dias ÷ 8h)",
+    "base_calculo": "4h/semana recuperadas × R$ 25/h × 4 semanas (faixa conservadora que já considera a curva de aprendizado)"
+  },
+  "curadoria": {
+    "horas_pesquisa": "3h",
+    "num_ferramentas": 3,
+    "num_oportunidades": 3,
+    "valor_horas_reais": "R$ 450",
+    "base_horas_pesquisa": "20 min de leitura × 9 ferramentas × 1.0"
+  },
+  "oportunidades": [
+    {
+      "num": 1,
+      "dor": "Você quer organizar clientes sem complicar",
+      "solucao": "Usar Airtable Free com view Kanban e template de CRM para pet shop",
+      "ferramenta": "Airtable",
+      "custo": "Free",
+      "economia": "R$ 300/mês em organização",
+      "simples": {
+        "descricao": "Use Google Sheets com colunas coloridas",
+        "custo": "Free",
+        "url": "https://sheets.google.com",
+        "tool_nome": "Google Sheets"
+      },
+      "avancada": {
+        "descricao": "Use Baserow na nuvem com formulários, Kanban e permissões por equipe",
+        "custo": "Grátis (até 2.000 linhas)",
+        "url": "https://baserow.io",
+        "tool_nome": "Baserow"
+      },
+      "fronteira": {
+        "descricao": "Baserow auto-hospedado em VPS (R$ 50/mês); só com apoio de pessoa técnica",
+        "custo": "R$ 50/mês + servidor",
+        "url": "https://baserow.io",
+        "tool_nome": "Baserow"
+      },
+      "economia_evidencia": "transcript: cliente mencionou reducao de tempo em tarefas manuais durante a entrevista inicial"
+    },
+    {
+      "num": 2,
+      "dor": "Você quer agendar banho e tosa sem conflito",
+      "solucao": "Usar Google Agenda com Google Forms de confirmação automática",
+      "ferramenta": "Google Agenda",
+      "custo": "Free",
+      "economia": "R$ 150/mês em agendamentos não-conflitantes",
+      "simples": {
+        "descricao": "Use caderno de papel para agendar",
+        "custo": "R$ 30 uma vez",
+        "url": "https://www.papelariacenter.com.br/agenda",
+        "tool_nome": "Notion"
+      },
+      "avancada": {
+        "descricao": "Use Cal.com na nuvem com página pública de agendamento e lembretes automáticos",
+        "custo": "Grátis (plano inicial)",
+        "url": "https://cal.com",
+        "tool_nome": "Cal.com"
+      },
+      "fronteira": {
+        "descricao": "Cal.com auto-hospedado (Nível 5); exige apoio de pessoa técnica",
+        "custo": "R$ 50/mês VPS",
+        "url": "https://cal.com/docs/self-hosting",
+        "tool_nome": "Cal.com self-host"
+      },
+      "economia_evidencia": "transcript: cliente mencionou reducao de tempo em tarefas manuais durante a entrevista inicial"
+    },
+    {
+      "num": 3,
+      "dor": "Você perde tempo respondendo preço de banho e tosa",
+      "solucao": "Usar Respostas Rápidas no WhatsApp Business com preços atualizados",
+      "ferramenta": "WhatsApp Business",
+      "custo": "Free",
+      "economia": "R$ 100/mês em tempo de resposta",
+      "simples": {
+        "descricao": "Continue respondendo manualmente",
+        "custo": "Free",
+        "url": "https://whatsapp.com/business",
+        "tool_nome": "WhatsApp Business"
+      },
+      "avancada": {
+        "descricao": "Use Catálogo do WhatsApp Business com etiquetas de clientes por segmento",
+        "custo": "Grátis",
+        "url": "https://whatsapp.com/business",
+        "tool_nome": "WhatsApp Business"
+      },
+      "fronteira": {
+        "descricao": "Chatbot WhatsApp Business API (Nível 4); exige dev",
+        "custo": "R$ 99/mês",
+        "url": "https://developers.facebook.com/docs/whatsapp",
+        "tool_nome": "WhatsApp Business API"
+      },
+      "economia_evidencia": "transcript: cliente mencionou reducao de tempo em tarefas manuais durante a entrevista inicial"
+    }
+  ],
+  "detalhamento": [
+    {
+      "num": 1,
+      "nome": "Airtable",
+      "tipo": "Base",
+      "conexao_caso": "Você quer organizar clientes e não tem dev nem tempo de aprender Docker.",
+      "custo": "Free",
+      "economia": "R$ 300/mês",
+      "dica_rapida": "Não tente configurar auto-hospedado agora. Airtable Free funciona 100% no navegador, sem servidor.",
+      "rotina_quando": "Configurar 1x",
+      "rotina_passos": [
+        "Criar conta em airtable.com",
+        "Duplicar template 'Pet shop CRM'",
+        "Importar clientes ativos da planilha Excel",
+        "Configurar view Kanban de status (novo, agendado, atendido)"
+      ],
+      "links": [
+        "https://airtable.com"
+      ]
+    },
+    {
+      "num": 2,
+      "nome": "Google Agenda",
+      "tipo": "Agenda",
+      "conexao_caso": "Você precisa agendar banho e tosa sem conflito de horário.",
+      "custo": "Free",
+      "economia": "R$ 150/mês",
+      "dica_rapida": "Auto-hospedado de agenda (Nextcloud Calendar) exige Docker + dev. Você não precisa disso. Google Agenda resolve.",
+      "rotina_quando": "Configurar 1x",
+      "rotina_passos": [
+        "Criar Google Agenda da loja",
+        "Criar Google Forms 'Agendar banho/tosa'",
+        "Linkar Forms no Instagram e WhatsApp",
+        "Configurar notificação 1h antes pra funcionária"
+      ],
+      "links": [
+        "https://calendar.google.com"
+      ]
+    },
+    {
+      "num": 3,
+      "nome": "WhatsApp Business",
+      "tipo": "Atendimento",
+      "conexao_caso": "Você quer economizar tempo respondendo preço de banho e tosa.",
+      "custo": "Free",
+      "economia": "R$ 100/mês",
+      "dica_rapida": "Respostas Rápidas são atalhos de texto. Não precisa de API nem de dev. Auto-hospedado de chatbot é outra conversa. Não tente agora.",
+      "rotina_quando": "Configurar 1x + atualizar trimestral",
+      "rotina_passos": [
+        "Abrir WhatsApp Business → Configurações → Ferramentas comerciais",
+        "Criar 5 Respostas Rápidas: preço banho P/M/G, tosa, veterinário",
+        "Adicionar atalho /preço no teclado",
+        "Atualizar a cada 3 meses quando preço mudar"
+      ],
+      "links": [
+        "https://whatsapp.com/business"
+      ]
+    }
+  ],
+  "dores_mapeadas": [
+    "organizar clientes e leads sem sistema unico",
+    "responder demandas repetitivas de atendimento",
+    "acompanhar o historico de cada cliente"
+  ]
+}

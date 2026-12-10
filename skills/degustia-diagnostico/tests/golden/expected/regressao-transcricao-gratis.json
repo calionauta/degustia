@@ -1,0 +1,16 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "SKILL.md: dúvida factual exige websearch, nunca pergunta ao usuário",
+    "03-priorizacao.md: recurso já contratado > ferramenta gratuita do catálogo > plano pago",
+    "Catálogo: nenhum produto é tratado como solução universal; cada alternativa cita requisito cumprido",
+    "00-intro.md: requisitos obrigatórios (plataforma, volume, formato) são filtros duros"
+  ],
+  "deve_conter": [
+    "gratuita",
+    "volume"
+  ],
+  "checks_esperados": {
+    "relatorio_explica_porque_subiu_de_gratis_para_pago_ou_manteve_gratis": true
+  }
+}

@@ -1,0 +1,25 @@
+# Client output NEVER enters this repo.
+#
+# A report identifies a real business: name, revenue, hourly rate, what they
+# said in an interview. The skill generates it locally, in the operator's own
+# agent, and it stays there. This file is the first line of defence; the gate
+# `tests/test_no_client_data.py` is the second.
+reports/
+relatorios/
+clientes/
+output/
+degustia-output/
+*.processo.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editors
+.DS_Store

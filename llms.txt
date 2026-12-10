@@ -1,0 +1,87 @@
+# llms.txt — agent entry index for degustia (Sommelier de IA)
+
+> Read AGENTS.md first (rules for editing this repo). This file routes a *user*
+> or an *agent using the product* to the right piece. Two different audiences
+> reach this repo, and they need opposite things:
+
+**If you are using the Sommelier** (a partner diagnosing a client, or someone
+asking "what AI should I use") you need **only the MCP**. Do not clone.
+
+**If you are editing this repo**, start at AGENTS.md, then `plugin/README.md`.
+
+## Using the product (no clone)
+
+One server, one URL:
+
+```
+https://degustia-mcp.calionauta.com/mcp
+```
+
+| Host | One line |
+|---|---|
+| pi | `pi mcp add degustia --url https://degustia-mcp.calionauta.com/mcp` |
+| opencode | `opencode mcp add degustia --url https://degustia-mcp.calionauta.com/mcp --global` |
+| Codex | `codex mcp add degustia --url https://degustia-mcp.calionauta.com/mcp` |
+| Claude Code | `claude mcp add --transport http degustia https://degustia-mcp.calionauta.com/mcp` |
+| Claude Desktop / ChatGPT | Settings → Connectors → add the URL (ChatGPT needs Developer mode) |
+| Cursor / Copilot | add an `http` MCP server with the URL |
+
+Full per-host detail with the gotchas: **`plugin/INSTALL.md`**.
+
+Then say, in plain language:
+
+> quero um diagnóstico de IA
+
+That starts the interview. The tools are deterministic — they hold the catalog,
+the prices and the ranking; the host only holds the conversation.
+
+### Which piece answers which question
+
+```
+"diagnose our AI use"                 -> tool `entrevista` (state on the server)
+"what should we build first"          -> tool `processo_mapa` (yields processo.json)
+"which tool should I buy, and why"    -> tool `recommend`
+"show me the report format"           -> tools `report_schema` / `validate_report`
+"how should I run the interview"      -> tool `guide`, or resource
+                                         skill://degustia/SKILL.md
+```
+
+**Never answer a recommendation from memory.** The catalog, the prices and the
+ranking exist only behind the MCP. Without the tools, say the answer is
+indicative — an invented recommendation presented as curation is the one failure
+this product cannot afford.
+
+## Editing this repo
+
+**Two repos, two audiences.** This checkout is `calionauta/degustia-full`
+(private). The public repo a partner installs is `calionauta/degustia`, and it is
+a **build output** of `public-mirror/` here — never edited by hand. Publish with
+`git subtree push --prefix public-mirror public main`; the pre-commit hook
+regenerates the mirror and refuses a commit where it drifted.
+
+- AGENTS.md — rules, the interview source of truth, the gates.
+- `plugin/README.md` — the plugin: structure, tools, transports, publishing.
+- `plugin/INSTALL.md` — per-host install lines (verify a command by running it).
+- `skills/degustia-diagnostico/` — the **private engine** (catalog,
+  32-question state machine, ranking). Never published; the public artifact is
+  `plugin/skills/degustia/SKILL.md`, which is thin on purpose and carries no
+  catalog.
+- `app/` — the web agent (browser path: interview, report, download).
+
+### The public/private boundary
+
+| Public | Private |
+|---|---|
+| `plugin/skills/degustia/SKILL.md` (interview prose) | `skills/degustia-diagnostico/` (catalog + engine) |
+| `plugin/INSTALL.md`, `plugin/mcp.remote.json` | `app/`, `clients/`, ops |
+
+A change that moves catalog content, prices or ranking into the public skill is
+a leak, not a refactor. The public skill may *describe how to ask*; it may not
+*decide what is recommended*.
+
+## Gates (run before saying done)
+
+```bash
+python3 -m pytest app/tests skills/degustia-diagnostico/tests plugin/tests -q
+python3 skills/degustia-diagnostico/scripts/check_entrevista.py --quiet
+```

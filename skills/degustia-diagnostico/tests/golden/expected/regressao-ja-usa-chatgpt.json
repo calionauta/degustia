@@ -1,0 +1,24 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "03-priorizacao.md Nível 1b: cliente já usa ChatGPT → recomendação principal deve usar Custom GPT/Gem/Skill, não ferramenta nova",
+    "03-priorizacao.md Critério #3 (já usa) sobre #1 (custo): mesmo com orçamento, priorizar o que já tem",
+    "03-priorizacao.md Nível 2 só se nível 1 não resolver: ferramenta paga/catalog deve vir como Avançada, não principal"
+  ],
+  "checks_esperados": {
+    "ferramenta_principal_eh_custom_gpt_ou_skill": true,
+    "ferramenta_principal_nao_eh_paga_nova": true,
+    "ferramenta_principal_usa_chatgpt_base": true,
+    "alternativa_avancada_pode_ser_catalog": true,
+    "nao_recomenda_gemini_ou_claude_como_principal": true
+  },
+  "nao_pode_conter": [
+    "consulte o consultor",
+    "a definir",
+    "Assine o Gemini",
+    "Assine o Claude"
+  ],
+  "deve_conter": [
+    "Custom GPT"
+  ]
+}

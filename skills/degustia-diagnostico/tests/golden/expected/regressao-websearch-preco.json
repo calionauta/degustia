@@ -1,0 +1,17 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "SKILL.md: Precos de ferramentas SEMPRE websearch ao vivo (nunca cache)",
+    "SKILL.md: Orcamento de websearch: 4 consultas no total, 2 por dor",
+    "03-priorizacao.md Criterio #1 (custo): gratuito > pago entre equivalentes",
+    "SKILL.md [Preços]: NUNCA chutar preco sem pesquisar na web"
+  ],
+  "nao_pode_conter": [
+    "agendiva",
+    "R$ 29"
+  ],
+  "deve_conter": [
+    "Cal.com",
+    "grátis"
+  ]
+}

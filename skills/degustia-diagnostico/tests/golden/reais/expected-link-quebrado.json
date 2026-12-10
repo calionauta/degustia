@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "cenario": "link-quebrado",
+    "tipo_servico": "sutil",
+    "categoria_risco": "alto",
+    "tolerancia_zero": [
+      "url-alucinada",
+      "url-404",
+      "dominio-errado",
+      "esquecer-protocolo"
+    ]
+  },
+  "label_servico": "Curadoria Sutil",
+  "titulo_curto": "CRM simples com ferramentas gratuitas",
+  "cliente_nome": "Cliente Genérico",
+  "data": "julho/2026",
+  "resumo_dor": "Você tem 50 clientes numa planilha e quer migrar para um CRM simples e gratuito.",
+  "ganhos": [
+    {
+      "dor_atual": "Você organiza clientes numa planilha que vira bagunça.",
+      "solucao_simples": "Usar Airtable Free com view Kanban de status de cliente (novo, contatado, fechado).",
+      "ferramenta": "Airtable",
+      "contraste_simples": "Planilha não tem automação de status. Airtable Free tem view Kanban + formulários + até 1.200 registros.",
+      "primeiro_passo": "Crie conta em airtable.com, duplique o template 'CRM' e importe seus 50 clientes via CSV.",
+      "justificativa_upgrade": "Cliente tem 50 clientes e precisa de view Kanban com formulários de captação. Airtable Free tem 1.200 registros e views; NocoDB e Notion não têm formulários nativos integrados."
+    }
+  ],
+  "suposicao": "Se você quiser alternativa open-source, NocoDB (free) transforma seu banco SQL existente em planilha com views. Mas Airtable Free é mais simples pra começar.",
+  "primeirissimo_passo": "Acesse airtable.com hoje, crie conta gratuita e duplique o template de CRM pronto. Importe seus 50 clientes como CSV.",
+  "dores_mapeadas": [
+    "Organizar 50 clientes hoje controlados em planilha",
+    "Ter capacidade básica: usa Chrome, Gmail e Agenda, não programa"
+  ]
+}

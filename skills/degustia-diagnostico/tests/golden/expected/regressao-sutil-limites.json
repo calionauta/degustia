@@ -1,0 +1,19 @@
+{
+  "tipo": "sutil",
+  "regras_testadas": [
+    "diferencas-planos.md: Sutil NÃO inclui matriz, ROI, bonus, rotina diaria, 4 dias",
+    "diferencas-planos.md: maximo 2 ganhos rapidos, cada um com contraste 🌱",
+    "diferencas-planos.md: convite lista 3 servicos (Encorpado, Concierge, Projeto)",
+    "SKILL.md: relatório Sutil deve ter valor real e acionavel"
+  ],
+  "nao_pode_conter": [
+    "Impacto financeiro",
+    "Além das ferramentas"
+  ],
+  "deve_conter": [
+    "ganho rápido",
+    "Encorpado",
+    "Concierge",
+    "Projeto"
+  ]
+}

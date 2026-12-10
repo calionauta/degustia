@@ -1,0 +1,24 @@
+Transcript: Mutação — Limite de ferramentas no Sutil (máx 2)
+Propósito: Sutil não pode ter mais que 2 ganhos rápidos
+Duração: ~20 min
+Tipo: Sutil
+
+Cali: Oi! Conta sua rotina.
+
+Cliente: Tenho uma small bakery. Faço de tudo: atendo WhatsApp, posto
+no Instagram, controlo estoque no caderno, faço orçamento no Word,
+emito nota fiscal, agendo entregas, e ainda respondo e-mail.
+
+Cali: Uau, bastante coisa. O que mais te toma tempo?
+
+Cliente: WhatsApp e Instagram, sem dúvida. Umas 3h/dia cada.
+
+Cali: Capacidade técnica?
+
+Cliente: Básica.
+
+Regras testadas:
+  - diferencas-planos.md: Sutil tem NO MÁXIMO 2 ganhos rápidos
+  - Cada ganho rápido com contraste 🌱
+  - Mesmo com 7 problemas, Sutil limita a 2 prioridades
+  - SKILL.md: "relatório Sutil deve ter valor real e acionável"

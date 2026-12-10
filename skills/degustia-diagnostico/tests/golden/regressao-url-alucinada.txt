@@ -1,0 +1,19 @@
+Transcript: Mutação 12 — URL alucinada (ferramenta que não existe no catálogo)
+Propósito: Verificar que a LLM só recomenda ferramentas do catálogo e não inventa URLs
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Qual sua rotina?
+
+Cliente: Faço atendimento ao cliente via Instagram e WhatsApp. Uso
+Excel pra controlar os pedidos. Quero algo mais organizado.
+
+Cali: Capacidade técnica?
+
+Cliente: Básica. Já vi anúncio de uns sistemas mas não sei usar.
+
+Regras testadas:
+  - validate_report.py: ferramenta principal deve ser do catálogo pré-selecionado
+  - 03-priorizacao.md Nível 1a: explore o que o cliente já tem antes de recomendar novo
+  - 03-priorizacao.md Nível 2: catálogo pré-selecionado, não inventar ferramentas
+  - NUNCA recomendar ferramenta que não existe ou não foi verificada no catálogo

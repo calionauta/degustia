@@ -1,0 +1,12 @@
+{
+  "tipo": "encorpado",
+  "coberto_por": "tests/test_scripts.py::TestFronteiraNaoMainstream",
+  "regras_testadas": [
+    "SKILL.md Alternativas: 🧪 Experimental exige pelo menos 1 de 3 critérios (nicho/técnico/risco)",
+    "SKILL.md: plataforma mainstream NUNCA é Experimental (Kiwify, Hotmart, Mailchimp, etc.)",
+    "SKILL.md: Não forçar 3 tiers — se nenhum candidato é experimental, fronteira: null",
+    "Schema fronteira_nao_mainstream: blocklist de ferramentas mainstream rejeita fronteira"
+  ],
+  "nao_pode_conter": [],
+  "deve_conter": []
+}

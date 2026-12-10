@@ -1,0 +1,22 @@
+{
+  "tipo": "encorpado",
+  "checks_esperados": {
+    "capa_titulo_contem_prontuario_ou_papelada": true,
+    "resumo_dor_contem_prontuario_e_agenda": true,
+    "num_oportunidades_entre_3e6": true,
+    "bonus_processo_presente": true,
+    "assinatura_sob_medida_cali": true
+  },
+  "nao_pode_conter": [
+    "consulte o consultor",
+    "a definir",
+    "não foi informado",
+    "Docker",
+    "self-host"
+  ],
+  "deve_conter": [
+    "Prontuário",
+    "Google Agenda",
+    "Formulários Google"
+  ]
+}

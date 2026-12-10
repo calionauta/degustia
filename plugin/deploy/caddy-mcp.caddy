@@ -1,0 +1,10 @@
+# Snippet para /opt/ingress/Caddyfile — roteia o hostname do MCP ao serviço.
+# O container `ingress` (caddy) roda com host networking e recebe do cloudflared.
+
+degustia-mcp.calionauta.com {
+    reverse_proxy 127.0.0.1:8098
+}
+
+# mcp.degustia.com.br {
+#     reverse_proxy 127.0.0.1:8098
+# }

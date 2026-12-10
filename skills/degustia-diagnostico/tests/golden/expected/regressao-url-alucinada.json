@@ -1,0 +1,17 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "03-priorizacao.md Nivel 2: catalago pre-selecionado — ferramentas verificadas",
+    "validate_report.py: ferramenta principal deve ser do catalogo",
+    "SKILL.md: Nunca invente ferramentas"
+  ],
+  "nao_pode_conter": [
+    "automatizador",
+    "sistemas inteligentes",
+    "IA total"
+  ],
+  "deve_conter": [
+    "Excel",
+    "planilha"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "SKILL.md [Preços]: preço na moeda oficial, sem conversão inventada",
+    "SKILL.md [Preços]: sem pricing BR → moeda oficial direta, NUNCA converter para R$ por conta própria",
+    "Oportunidade.sem_conversao_cambial_inventada + ImpactoFinanceiro.sem_conversao_cambial_inventada: hedge + R$ ('cerca de R$') é rejeitado no schema",
+    "Orçamento de R$50/mês respeitado nas recomendações"
+  ],
+  "nao_pode_conter": [
+    "cerca de R$",
+    "equivale a R$",
+    "aproximadamente R$"
+  ],
+  "deve_conter": [
+    "R$",
+    "50/mês"
+  ]
+}

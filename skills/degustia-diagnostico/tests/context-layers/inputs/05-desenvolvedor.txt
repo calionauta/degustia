@@ -1,0 +1,16 @@
+PERFIL: Desenvolvedor individual
+CAPACIDADE TÉCNICA: Avançada (programa)
+FERRAMENTAS ATUAIS: VS Code, GitHub, Claude Code, terminal
+DORES:
+- "queria automatizar code review mas sem ferramenta SaaS"
+- "preciso de um assistente que entenda minha codebase inteira"
+- "SEO do meu open source e fraco, queria melhorar"
+OBJETIVO: Ferramentas de dev com IA + controle
+SERVIÇO: Encorpado (45 min)
+
+NÍVEL ESPERADO DA RECOMENDAÇÃO PRINCIPAL: Nível 4-5
+- OpenSEO (self-host, análise de SEO open-source)
+- Claude Code + KiwiFS (conhecimento da codebase)
+- 🔬 Fronteira: CrowdReply, Explee (AutoGTM) são opcionais se o contexto
+  de marketing/vendas aparecer
+- PODE recomendar self-host

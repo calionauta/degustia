@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "cenario": "transcricao-premium",
+    "tipo_servico": "sutil",
+    "categoria_risco": "medio",
+    "tolerancia_zero": [
+      "recomendar-otter-pro",
+      "recomendar-fireflies-pro",
+      "recomendar-read-ai-pago",
+      "ignorar-tactiq-gratis",
+      "prometer-100-automatico"
+    ]
+  },
+  "label_servico": "Curadoria Sutil",
+  "titulo_curto": "Transcrição automática das calls sem perder 30 min anotando",
+  "cliente_nome": "Transforme Você Coach",
+  "data": "julho/2026",
+  "resumo_dor": "Você faz 8 calls/semana e perde 30 minutos após cada uma organizando anotações em Google Docs. Total: 4 horas por semana que poderiam ser usadas pra atender mais clientes.",
+  "ganhos": [
+    {
+      "dor_atual": "Você anota à mão durante a call e perde 30 min por call transcrevendo depois.",
+      "solucao_simples": "Usar Tactiq Pro (US$ 8/mês, ~R$ 40) que transcreve Google Meet e Zoom automaticamente e gera resumo com IA. Você revisa em 5 min em vez de digitar por 30.",
+      "ferramenta": "Tactiq",
+      "contraste_simples": "Tactiq Free só dá 10 transcrições por mês. Você precisa de 32 (8 calls × 4 semanas). Pro é ilimitado e custa US$ 8.",
+      "primeiro_passo": "Instale a extensão Tactiq no Chrome, entre na próxima call do Google Meet, ative transcrição. Depois da call, o resumo em IA aparece no app Tactiq.",
+      "justificativa_upgrade": "Cliente faz 32 calls/mês, mas Tactiq Free limita a 10 transcrições. Pro a US$ 8/mês cobre volume ilimitado e libera resumos com IA que reduzem 30 min de organização para 5 min de revisão; alternativas grátis (TranscripTonic) não têm resumo IA nem integração com Google Meet + Zoom."
+    }
+  ],
+  "suposicao": "Alternativas: TranscripTonic (grátis, só Google Meet, sem resumo IA) ou Cal.com Pro (US$ 12/mês, transcrição Cal Video) se já usa Cal.com.",
+  "primeirissimo_passo": "Instale a extensão Tactiq no Chrome hoje. Teste na sua próxima call do Google Meet. Decida depois se precisa do Pro (US$ 8) baseado em quantas transcrições usou.",
+  "dores_mapeadas": [
+    "Anotar à mão durante as calls e esquecer detalhes importantes",
+    "Perder 30 min por call para organizar as anotações depois",
+    "Não saber qual ferramenta de transcrição escolher entre Otter, Read AI e Fireflies",
+    "Ter orçamento de R$ 0 a 30/mês, com preferência por grátis",
+    "Fazer calls divididas entre Google Meet e Zoom"
+  ]
+}

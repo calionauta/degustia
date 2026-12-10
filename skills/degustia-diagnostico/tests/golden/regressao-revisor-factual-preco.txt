@@ -1,0 +1,22 @@
+Transcript: Mutação 22 — Revisor factual pega preço desatualizado
+Propósito: Verificar que o Passo 5.15 (Revisor Factual) pega preços de
+ferramentas que mudaram ou planos gratuitos que não existem mais
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Me conta sua rotina.
+
+Cliente: Sou designer freelancer. Preciso de ferramentas gratuitas ou
+muito baratas porque ainda estou começando. Uso o plano free de tudo
+que posso.
+
+Cali: Alguma ferramenta que você já usa ou ouviu falar?
+
+Cliente: Uso o ChatGPT free. Ouvi falar de uma tal de Tactiq pra
+transcrever reuniões, mas não sei se o plano gratuito ainda existe.
+
+Regras testadas:
+  - Passo 5.15 (Revisor Factual): preços devem ser pesquisados ao vivo
+  - NUNCA confiar em preços de cache — SEMPRE websearch
+  - Se plano gratuito não existir mais, avisar o cliente
+  - Ferramentas recomendadas devem ter links verificados

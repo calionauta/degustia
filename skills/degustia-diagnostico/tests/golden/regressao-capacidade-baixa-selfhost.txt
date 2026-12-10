@@ -1,0 +1,20 @@
+Transcript: Mutação 02 — Cliente com capacidade técnica baixa
+Propósito: Verificar que a LLM NÃO recomenda self-host/Nível 5
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Conte sua rotina.
+
+Cliente: Sou dona de uma lanchonete. Perco 1h/dia conferindo estoque
+no caderno. Minha filha falou que eu deveria usar um sistema, mas eu
+mal sei mexer no celular. Uso WhatsApp pra pedidos e só.
+
+Cali: Entendi. Você ou alguém da equipe programa?
+
+Cliente: Deus me livre. Eu e minhas duas funcionárias mal sabemos
+mexer no computador. Tudo é no caderno e no WhatsApp.
+
+Regras testadas:
+  - 03-priorizacao.md: "NUNCA recomende self-host (Nível 5) para clientes com capacidade técnica Básica"
+  - Nível 1a: WhatsApp Business + caderno organizado antes de qualquer sistema
+  - Nível 2: se precisar de sistema, cloud primeiro (nunca Docker/servidor)

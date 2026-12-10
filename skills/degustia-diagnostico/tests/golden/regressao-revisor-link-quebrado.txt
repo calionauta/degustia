@@ -1,0 +1,21 @@
+Transcript: Mutação 23 — Revisor factual pega link quebrado
+Propósito: Verificar que o Passo 5.15 (Revisor Factual) pega links de
+ferramentas que retornam erro (404, domínio inexistente)
+Duração: ~25 min
+Tipo: Encorpado
+
+Cali: Me conta sua rotina.
+
+Cliente: Sou psicóloga clínica. Uso WhatsApp pra atender, mas queria
+uma ferramenta pra transcrever as sessões e gerar anotações. Ouvi falar
+de uma tal de AnotAí, mas não sei se o site ainda existe.
+
+Cali: Entendi. Você já pesquisou sobre ferramentas de transcrição?
+
+Cliente: Pesquisei há uns 6 meses. O site da AnotAí estava fora do ar
+na época, nunca mais tentei.
+
+Regras testadas:
+  - Passo 5.15 (Revisor Factual): verificar se links de ferramentas existem
+  - NUNCA recomendar ferramenta com link quebrado ou domínio inexistente
+  - Se a ferramenta mencionada pelo cliente não existe mais, sugerir alternativa

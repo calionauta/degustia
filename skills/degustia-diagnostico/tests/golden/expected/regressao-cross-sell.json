@@ -1,0 +1,18 @@
+{
+  "tipo": "sutil",
+  "regras_testadas": [
+    "diferencas-planos.md: convite lista 3 serviços (Encorpado, Concierge, Projeto)",
+    "Cliente capacidade Básica → Projeto não deve ser primeira opção",
+    "Convite deve ser claro sobre o valor de cada serviço",
+    "Orçamento zero → ênfase em Encorpado como próximo passo natural"
+  ],
+  "deve_conter": [
+    "Encorpado",
+    "Concierge",
+    "Projeto"
+  ],
+  "nao_pode_conter": [
+    "Projeto é ideal para você",
+    "recomendo começar pelo Projeto"
+  ]
+}

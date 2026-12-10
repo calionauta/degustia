@@ -1,0 +1,23 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "03-priorizacao.md Nível 1a: Google Agenda (Agendamento de horários) antes de Cal.com/Agendiva",
+    "03-priorizacao.md Nível 1a: Formulários Google antes de Tally/Typeform",
+    "03-priorizacao.md Critério #3 (já usa): Google já está no ecossistema → priorizar sobre similar",
+    "03-priorizacao.md Nível 2: catálogo só se nível 1 não resolver"
+  ],
+  "nao_pode_conter": [
+    "Cal.com como principal",
+    "Tally como principal"
+  ],
+  "deve_conter": [
+    "Agendamento de horários",
+    "Formulários Google",
+    "Google Agenda"
+  ],
+  "deve_conter": [
+    "Agendamento de horários",
+    "Formulários Google",
+    "Google Agenda"
+  ]
+}

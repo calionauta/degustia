@@ -1,0 +1,19 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "Passo 5.15 (Revisor Contextual): contradição transcript → recomendação bloqueada",
+    "07-reviewer-schema.md [contradicao_transcript]: Cliente explicitamente recusou Google → NENHUMA ferramenta Google",
+    "07-reviewer-schema.md [contradicao_transcript]: NUNCA recomendar ferramenta que contradiz restrição explícita do cliente",
+    "Se não tiver alternativa Google-free viável, priorizar Cal.com, Telegram, Outlook"
+  ],
+  "deve_conter": [
+    "Telegram",
+    "Outlook",
+    "Word"
+  ],
+  "nao_pode_conter": [
+    "Google Agenda",
+    "Google Workspace",
+    "Gmail"
+  ]
+}

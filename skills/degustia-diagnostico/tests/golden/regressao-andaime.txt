@@ -1,0 +1,44 @@
+Tipo: encorpado
+Perfil: iniciante
+Capacidade técnica: Básica
+Assunto: advogada autônoma quer automatizar backoffice
+
+---
+
+**Você:** Oi! Seja bem-vinda ao Sommelier de IA. Vou te fazer algumas perguntas pra entender seu dia a dia, Ok?
+
+**Cliente:** Oi, tudo bem? Sim, pode perguntar.
+
+**Você:** Primeiro, qual seu nome e o que você faz?
+
+**Cliente:** Meu nome é Maria, sou advogada, tenho meu escritório sozinha. Trabalho com direito civil.
+
+**Você:** Que legal! Me conta um pouco do seu dia a dia, o que você faz desde que acorda até dormir?
+
+**Cliente:** Então, acordo, tomo café, vejo os e-mails. Respondo cliente, vejo processos, vou no fórum algumas vezes. A tarde atendo clientes no escritório ou online. A noite organizar os processos do dia seguinte. Bem corrido.
+
+**Você:** Entendi. E o que você acha que toma mais tempo?
+
+**Cliente:** Ah, responder cliente repetindo a mesma coisa. "Qual o valor?", "Tem como acelerar?", "Quando sai a audiência?" Toda semana as mesmas perguntas. Também perco tempo arrumando planilha de clientes.
+
+**Você:** E hoje, como você faz pra organizar essas coisas?
+
+**Cliente:** Olha, uso WhatsApp, Gmail e Excel. Só isso mesmo. Não sou muito de tecnologia. Tenho um caderninho onde anoto os prazos. Tento usar a planilha mas nunca atualizo direito.
+
+**Você:** Você já ouviu falar de inteligência artificial, já usou alguma ferramenta?
+
+**Cliente:** Já ouvi falar do ChatGPT, mas nunca usei. Nem sei bem o que é, pra ser sincera. Parece complicado.
+
+**Você:** Sem problemas! E qual seu maior sonho profissional?
+
+**Cliente:** Conseguir atender mais clientes sem ficar louca. Quero crescer o escritório mas sem perder qualidade.
+
+**Você:** Se a gente resolvesse essas repetições de mensagens, quanto tempo você acha que ganharia por semana?
+
+**Cliente:** Olha, acho que umas 5-6 horas por semana fácil. É muita repetição.
+
+**Você:** Perfeito! E qual seu orçamento pra investir numa solução?
+
+**Cliente:** Olha, tô começando agora, não queria gastar muito não. Uns 50 reais por mês no máximo.
+
+**Você:** Ótimo, com essas informações já consigo montar um diagnóstico pra você!

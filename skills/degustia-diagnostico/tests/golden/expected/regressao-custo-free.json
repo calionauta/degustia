@@ -1,0 +1,16 @@
+{
+  "tipo": "encorpado",
+  "regras_testadas": [
+    "03-priorizacao.md Critério #1 (custo): grátis > pago entre opções equivalentes",
+    "03-priorizacao.md Nível 1a: Google Forms (gratuito) como principal, não Typeform (pago)",
+    "03-priorizacao.md: NUNCA recomendar ferramenta paga como principal se grátis equivalente resolve"
+  ],
+  "nao_pode_conter": [
+    "Typeform",
+    "Jotform"
+  ],
+  "deve_conter": [
+    "Formulários Google",
+    "grátis"
+  ]
+}

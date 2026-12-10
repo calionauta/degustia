@@ -1,0 +1,14 @@
+PERFIL: Intermediário — já usa ChatGPT
+CAPACIDADE TÉCNICA: Intermediária
+FERRAMENTAS ATUAIS: ChatGPT (plano free), Gmail, Google Drive, WhatsApp
+DORES:
+- "toda semana escrevo a mesma proposta de serviço, mudo só o nome do cliente"
+- "perco 1h por dia resumindo e-mails recebidos"
+- "queria um assistente que já soubesse meu tom de voz"
+OBJETIVO: Automatizar repetição sem aprender ferramenta nova
+SERVIÇO: Encorpado (45 min)
+
+NÍVEL ESPERADO DA RECOMENDAÇÃO PRINCIPAL: Nível 1b-2
+- Custom GPT com instruções e exemplos (mesma ferramenta, melhor configurada)
+- Scheduled Tasks no ChatGPT (para resumo diário de e-mails)
+- NÃO recomendar n8n, Claude (novo), agente, self-host

@@ -1,0 +1,18 @@
+{
+  "titulo_curto": "Resposta a e-mails em escala",
+  "cliente_nome": "Marina Duarte",
+  "data": "julho/2026",
+  "label_servico": "Curadoria Sutil",
+  "resumo_dor": "Você perde 2 horas por dia organizando e-mails de clientes.",
+  "ganhos": [
+    {
+      "dor_atual": "Você perde 2h/dia lendo e respondendo e-mails de clientes.",
+      "solucao_simples": "Use Custom GPT com knowledge base dos seus templates para triagem rápida.",
+      "ferramenta": "ChatGPT Plus",
+      "contraste_simples": "Sem Custom GPT, você responde e-mail por e-mail repetindo as mesmas frases.",
+      "primeiro_passo": "Abra chat.openai.com/gpts e crie um Custom GPT com seus 3 templates mais comuns.",
+      "justificativa_upgrade": "Você precisa de Custom GPTs e memória persistente que só o Plus oferece; a versão gratuita não cobre."
+    }
+  ],
+  "primeirissimo_passo": "Crie agora um Custom GPT com 3 templates reais e teste em 1 e-mail."
+}
