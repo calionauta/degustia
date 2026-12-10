@@ -43,7 +43,7 @@ sys.path.insert(0, str(SKILL_DIR))
 
 from scripts.render import validar_com_schema, renderizar
 
-GOLDEN_DIR = SKILL_DIR / "tests" / "golden" / "reais"
+GOLDEN_DIR = SKILL_DIR / "tests" / "golden" / "cenarios"
 
 # URLs alucinadas comuns que LLMs podem inventar
 URLS_ALUCINADAS = [
@@ -215,7 +215,7 @@ def main():
 
     pairs = _find_pairs()
     if not pairs:
-        print("❌ Nenhum par transcript-*.md + expected-*.json em tests/golden/reais/")
+        print("❌ Nenhum par transcript-*.md + expected-*.json em tests/golden/cenarios/")
         sys.exit(1)
 
     print(f"🧪 Validando {len(pairs)} golden tests REAIS:")

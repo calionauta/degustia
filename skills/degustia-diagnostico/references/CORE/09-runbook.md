@@ -15,7 +15,7 @@ Se algo aqui ficar desatualizado, é falha do autor. Atualize junto com o códig
 | **CI push/PR (GitHub)** | `git push` ou pull request | Tudo acima + `pytest tests/` + `validate-recommendation-policy` + `check-cards` + `run-golden-reais` + `red-proof` + structural | ~1min | ✅ **bloqueia merge** se falhar |
 | **Fixtures de regressão (LLM)** | Mudou regra de julgamento / antes de usar com cliente real | `run-regressao-opencode.py --core` (invoca LLM para gerar relatório e comparar com o card) | ~1.5-2.5h | ❌ sob demanda — o gate determinístico cobre o essencial |
 
-> `run-golden-reais.py` é **determinístico** (lê `tests/golden/reais/*.json` + HTML commitado; nenhuma chamada de LLM, nenhuma API key). Por isso é portão de CI, não sanity mensal. Quem precisa de LLM são as 30 fixtures de regressão sem HTML commitado.
+> `run-golden-reais.py` é **determinístico** (lê `tests/golden/cenarios/*.json` + HTML commitado; nenhuma chamada de LLM, nenhuma API key). Por isso é portão de CI, não sanity mensal. Quem precisa de LLM são as 30 fixtures de regressão sem HTML commitado.
 
 **Regra prática:** se editou arquivo da skill, rode **pre-commit** antes de commitar. Se for edição grande (schema novo, ferramenta nova), rode **CI completo** local antes de push.
 

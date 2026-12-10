@@ -539,11 +539,11 @@ class TestEvidenciaEFluxo:
         from scripts.render import renderizar
         import json as _json
         base = _json.loads(
-            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "reais"
+            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "cenarios"
              / "expected-iniciante-selfhost.json").read_text(encoding="utf-8")
         )
         data = {k: v for k, v in base.items() if not k.startswith("_")}
-        transcript = (Path(__file__).resolve().parent.parent / "tests" / "golden" / "reais"
+        transcript = (Path(__file__).resolve().parent.parent / "tests" / "golden" / "cenarios"
                       / "transcript-iniciante-selfhost.md").read_text(encoding="utf-8")
         frases = [s.strip() for s in re.split(r"[.!?]\s", transcript) if len(s.strip()) > 30]
         for i, det in enumerate(data["detalhamento"]):
@@ -559,7 +559,7 @@ class TestEvidenciaEFluxo:
         from scripts.render import renderizar
         import json as _json
         base = _json.loads(
-            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "reais"
+            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "cenarios"
              / "expected-iniciante-selfhost.json").read_text(encoding="utf-8")
         )
         data = {k: v for k, v in base.items() if not k.startswith("_")}
@@ -573,7 +573,7 @@ class TestEvidenciaEFluxo:
         from scripts.render import renderizar
         import json as _json
         base = _json.loads(
-            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "reais"
+            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "cenarios"
              / "expected-iniciante-selfhost.json").read_text(encoding="utf-8")
         )
         data = {k: v for k, v in base.items() if not k.startswith("_")}
@@ -594,7 +594,7 @@ class TestEvidenciaEFluxo:
         from scripts.render import renderizar
         import json as _json
         base = _json.loads(
-            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "reais"
+            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "cenarios"
              / "expected-iniciante-selfhost.json").read_text(encoding="utf-8")
         )
         data = {k: v for k, v in base.items() if not k.startswith("_")}
@@ -615,7 +615,7 @@ class TestEvidenciaEFluxo:
     def _golden_sem_meta(self):
         import json as _json
         base = _json.loads(
-            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "reais"
+            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "cenarios"
              / "expected-iniciante-selfhost.json").read_text(encoding="utf-8")
         )
         return {k: v for k, v in base.items() if not k.startswith("_")}
@@ -732,7 +732,7 @@ class TestOportunidadesUx:
     def _load(self):
         import json as _json
         base = _json.loads(
-            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "reais"
+            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "cenarios"
              / "expected-iniciante-selfhost.json").read_text(encoding="utf-8")
         )
         return {k: v for k, v in base.items() if not k.startswith("_")}
@@ -1395,9 +1395,9 @@ class TestUxRound2:
         assert not vazios, f"rótulo vazio para: {vazios}"
 
     def test_runner_golden_nao_tem_mais_regex_fraca(self):
-        """A regex fraca de 3ª pessoa foi removida do run-golden-reais.py — o
+        """A regex fraca de 3ª pessoa foi removida do run-golden-cenarios.py — o
         tom agora é validado exclusivamente pelo schema (walker de prosa)."""
-        src = (SKILL_DIR / "tests" / "run-golden-reais.py").read_text(encoding="utf-8")
+        src = (SKILL_DIR / "tests" / "run-golden-cenarios.py").read_text(encoding="utf-8")
         assert "PADROES_3PESSOA" not in src, "regex fraca deve ter sido removida"
         # O runner não pode mais ter a lista de padrões como CÓDIGO executável
         # (a menção no docstring é apenas histórico).
@@ -1437,7 +1437,7 @@ class TestUxRound2:
         trecho tem erro de transcrição, a skill deve escolher outro trecho ou
         omitir. Este teste é AGNÓSTICO: roda para qualquer par
         transcript-*.md + expected-*.json nos diretórios de exemplo do repo
-        (tests/golden/reais/ e tests/golden/fixtures/)."""
+        (tests/golden/cenarios/ e tests/golden/fixtures/)."""
         import json as _json
         from pathlib import Path as _P
         golden = _P(__file__).resolve().parent.parent / "tests" / "golden"
@@ -1533,7 +1533,7 @@ class TestSolucaoSemDuplicacao:
         from scripts.render import renderizar
         import json as _json
         base = _json.loads(
-            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "reais"
+            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "cenarios"
              / "expected-iniciante-selfhost.json").read_text(encoding="utf-8")
         )
         data = {k: v for k, v in base.items() if not k.startswith("_")}
@@ -1551,7 +1551,7 @@ class TestSolucaoSemDuplicacao:
         from scripts.render import renderizar
         import json as _json
         base = _json.loads(
-            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "reais"
+            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "cenarios"
              / "expected-iniciante-selfhost.json").read_text(encoding="utf-8")
         )
         data = {k: v for k, v in base.items() if not k.startswith("_")}
@@ -1568,7 +1568,7 @@ class TestSolucaoSemDuplicacao:
         from scripts.render import renderizar, _mes_ano_atual_pt_br
         import json as _json
         base = _json.loads(
-            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "reais"
+            (Path(__file__).resolve().parent.parent / "tests" / "golden" / "cenarios"
              / "expected-iniciante-selfhost.json").read_text(encoding="utf-8")
         )
         data = {k: v for k, v in base.items() if not k.startswith("_")}

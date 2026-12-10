@@ -102,7 +102,7 @@ Quando **remover** campo:
 - **Testes 100% agnósticos:** removido `test_alumiou_evidencias_sao_literal_do_transcript`
   (referenciava cliente real e arquivos fora do repo). Substituído por
   `test_evidencias_dos_goldens_sao_literal_do_transcript` que valida QUALQUER
-  par transcript-*.md + expected-*.json em tests/golden/reais/ e fixtures/.
+  par transcript-*.md + expected-*.json em tests/golden/cenarios/ e fixtures/.
   Criada fixture fictícia `transcript-exemplo-evidencias.md` + expected (sem
   cliente real, versionada no repo).
 - **Citações com julgamento (SKILL.md):** regra consolidada — citação literal

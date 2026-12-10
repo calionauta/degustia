@@ -6,7 +6,7 @@ Gate: precisão@3 ≥ 80% (3 de 4 acertos por caso, no mínimo 8 de 10 no total)
 
 Casos rotulados de duas fontes:
   1. GOLDEN REAIS — dor real do transcript + ferramenta que o relatório
-     realmente recomendou (tests/golden/reais/expected-*.json). É o ground
+     realmente recomendou (tests/golden/cenarios/expected-*.json). É o ground
      truth do negócio: "para essa dor, o curador recomendou X".
   2. CURADORIA N4 — casos de routing típicos do Passo 1.4 (gateways,
      SEO/enrichment, browser anti-detect). Valida que o ranker não regride.
@@ -52,7 +52,7 @@ K = 3        # top-K que conta como acerto
 
 # ── Casos rotulados ─────────────────────────────────────────────────────
 # (nome, dor, tag, perfil, custo_max, ferramenta_esperada, fonte)
-# Fonte "golden-*" = dor/ferramenta extraídos de tests/golden/reais/expected-*.json
+# Fonte "golden-*" = dor/ferramenta extraídos de tests/golden/cenarios/expected-*.json
 CASES = [
     # — Golden reais: iniciante-selfhost (perfil Iniciante) —
     (
