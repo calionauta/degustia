@@ -286,3 +286,25 @@ def test_mmr_max_2_por_cluster():
         f"O MMR deveria limitar o cluster (Gateway, 4) a 2; "
         f"got {len(gw)}: {[r['nome'] for r in gw]}"
     )
+
+
+def test_rank_expoe_relacoes():
+    """`substituido_por`/`substitui`/`complementa` chegam ao consumidor.
+
+    Regressão: os campos existiam só no index.json — o ranker os descartava, e
+    a informação "há alternativa padrão no catálogo" morria antes da escolha.
+    """
+    results = run_rank("gateway de LLM com governança e observabilidade", "Gateway", k=8)
+    por_nome = {r["nome"]: r for r in results}
+
+    bifrost = por_nome.get("Bifrost")
+    assert bifrost is not None, f"Bifrost fora do top-8: {sorted(por_nome)}"
+    assert bifrost.get("substituido_por") == ["New API"], (
+        "Bifrost.substituido_por não chegou ao ranker: "
+        f"{bifrost.get('substituido_por')!r}"
+    )
+
+    for r in results:
+        assert ("substitui" in r) == bool(r.get("substitui")), (
+            f"{r['nome']}: campo 'substitui' emitido vazio — ruído no JSON"
+        )

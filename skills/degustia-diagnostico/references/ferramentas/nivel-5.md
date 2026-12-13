@@ -704,7 +704,7 @@ quando_nao:
   - "cliente sem capacidade de manter serviço self-host com banco de dados"
   - "precisa de orquestração de workflows (use n8n ou Windmill)"
 complementa: [n8n self-host, Windmill self-host]
-substitui: []
+substitui: [Bifrost]
 substituido_por: []
 features:
   - "OpenAI, Anthropic, Gemini e Responses"
@@ -868,6 +868,85 @@ regiao: [Global]
   é MIT e não tem limite de sistemas.
   (Self-host: Community grátis sob MIT — `docker run -p 7655:7655
   rcourtman/pulse`. Pro e MSP são pagos; verificar preços na web.)
+
+---
+nome: SolidPing
+tag: [Dev]
+nivel: 5
+custo_min: 0
+custo_max: 45
+moeda: EUR
+periodo: mes
+plano_free: true
+plano_free_limitacao: "AGPL-3.0: self-host grátis e ilimitado (sem recurso retido). Hospedado: free com 100 monitores, 5 membros e 1 domínio de status page, sem cartão; planos pagos de €5 a €45/mês. SMS/voz só no self-host."
+url: "https://github.com/fclairamb/solidping"
+descricao_curta: "Monitoramento de uptime self-host (1 binário Go): 46 tipos de checagem, status page pública, plantão on-call e alerta em 16 canais, grátis sob AGPL-3.0."
+perfil_minimo: Intermediario
+tags_secundarios: [Analytics, Automação]
+quando_usar:
+  - "precisa saber que site, API ou servidor caiu antes do cliente reclamar"
+  - "quer checar HTTPS, DNS, certificado SSL e validade de domínio, não só ping"
+  - "precisa de status page pública com atualização de incidente"
+  - "precisa de plantão (on-call) com escalonamento e rotação, sem pagar Better Stack"
+  - "quer monitorar de várias regiões, ou de dentro da rede privada do cliente via agent"
+  - "já usa Uptime Kuma, Gatus ou UptimeRobot e quer migrar com importador"
+quando_nao:
+  - "precisa de APM com trace e erro por requisição (é uptime, não observabilidade de app)"
+  - "licença AGPL-3.0 é impedimento legal para o cliente"
+  - "quer só CPU, RAM e disco de 2-3 VPS (Beszel resolve com menos peças)"
+  - "cliente não tem perfil técnico para manter serviço self-host"
+complementa: [Beszel]
+substitui: []
+substituido_por: []
+features:
+  - "46 tipos de checagem"
+  - "workers multi-região"
+  - "agentes privados (rede interna)"
+  - "status pages com domínio próprio"
+  - "incidentes e on-call com escalonamento"
+  - "16 canais de alerta"
+  - "REST API e endpoint MCP"
+  - "PostgreSQL ou SQLite"
+  - "Terraform, Ansible e SDKs"
+  - "AGPL-3.0"
+licenca: "AGPL-3.0"
+regiao: [Global]
+---
+- **[Dev] SolidPing** — monitoramento de uptime self-host, de endpoint e de
+  infra, num binário Go só.
+  **O que faz:** agenda checagens que rodam em workers distribuídos (ou em
+  agents instalados dentro da rede do cliente) sobre 46 tipos: HTTP/HTTPS com
+  assert de status, corpo, JSON e header; TCP, UDP, ICMP, DNS e DNSBL; SSL,
+  validade de domínio, NTP; bancos (PostgreSQL, MySQL, MSSQL, Oracle,
+  ClickHouse, MongoDB, Redis); SMTP, IMAP, POP3 e recebimento real de e-mail;
+  SSH, RDP, FTP, gRPC, Kafka, RabbitMQ, MQTT; Docker, systemd, Kubernetes,
+  recursos de host, Prometheus. Fecha o ciclo com **heartbeat** (alerta quando o
+  cron para de pingar), **status page** pública com domínio próprio e
+  atualização de incidente, e **on-call** com rotação, override, feed iCal e
+  escalonamento em vários passos — inclusive no plano grátis.
+  **Quando usar:** quando a pergunta é "está no ar?" e não "por que está
+  lento?". É o caso de cliente com site, loja, API ou integração que só
+  descobre a queda pelo WhatsApp de um usuário. O diferencial é juntar num
+  produto só o que normalmente exige três assinaturas: checagem externa,
+  status page com marca e plantão escalonado. Monitorar de outra região (ou de
+  dentro da rede privada, via agent) responde a pergunta que o ping feito do
+  próprio servidor não responde.
+  **Diferencial vs Beszel/Pulse:** Beszel e Pulse medem o **host** (CPU, RAM,
+  disco, containers) e servem para capacidade; SolidPing mede o **endpoint e o
+  certificado** e serve para disponibilidade e comunicação de incidente. Os
+  dois convivem: Beszel acha o disco cheio, SolidPing avisa que o site parou.
+  **Quando evitar:** não é APM — para trace e erro por requisição a resposta é
+  outra camada. A licença é AGPL-3.0: se o cliente distribui software ou tem
+  política que barra copyleft, self-host do SolidPing não passa pela revisão
+  jurídica (o serviço hospedado não tem esse problema, porque lá não há
+  distribuição). Versão ainda 0.x (v0.68.0 em dez/2026): API muda de release
+  para release, então não trate como plataforma congelada.
+  (Self-host: `docker run --pull always -p 4000:4000 -v solidping-data:/data
+  ghcr.io/fclairamb/solidping` — SQLite por padrão, PostgreSQL em produção.
+  Hospedado: free de 100 monitores e 5 membros; pago de €5 a €45/mês. Os 46
+  tipos e o on-call valem em todos os planos; o que muda é volume de checagem,
+  monitores e quantos domínios de status page. SMS e voz não estão nos planos
+  hospedados — só self-host com as credenciais do próprio cliente.)
 
 ### DICA_RAPIDA — Nível 5
 

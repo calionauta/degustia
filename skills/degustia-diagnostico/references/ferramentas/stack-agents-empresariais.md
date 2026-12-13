@@ -65,19 +65,28 @@ servidor que o time controla, via daemon do Multica + CLIs de agents locais
 
 ### 2. Executor (gateway MCP de ferramentas) — N4 no catálogo
 
-- Gateway MCP (não dispatcher): qualquer client MCP aponta pra um endpoint e
-  alcança todos os tools conectados.
-- Importa MCP, OpenAPI, GraphQL ou custom — normalizados pra "um nome, um
-  input, um output schema".
-- **Context efficiency:** o modelo vê 1 tool (`execute`) em vez de milhares
-  (~1.044 tokens vs ~278.800); schema é buscado só na chamada.
-- **Sandbox JS:** tool calls rodam em runtime JS isolado; secrets injetados
-  host-side na chamada, nunca no sandbox nem no modelo.
+- Vem de “um endpoint MCP por agente” para **contas + apps**: a conta
+  (API key/OAuth) é salva 1x, cada **app** (programa TypeScript) transforma
+  essas contas em tools, e todo agente alcança as apps pelo mesmo endpoint
+  `/mcp`.
+- Uma app pode importar OpenAPI, fazer proxy de um MCP remoto, chamar API na
+  mão, guardar dados, servir UI própria, rodar em background e pedir
+  aprovação antes do que é arriscado.
+- **Context efficiency:** o `tools/list` é fixo independente do número de apps
+  (`skills`, `search`, `describe`, `call`, `execute`, `resume`) — no v1 eram
+  ~1.044 tokens contra ~278.800 de expor tudo.
+- **Codemode:** `execute` roda JS sobre as apps e devolve só o resultado
+  filtrado; credenciais são injetadas host-side na chamada, nunca no modelo.
 - **Segurança preservada:** mantém semântica (GET vs DELETE, destructiveHint)
-  — agentes auto-rodam o seguro, pedem aprovação pro destrutivo.
-- Distribuição: Desktop (MIT), CLI (`npm i -g executor`), Cloud
-  (executor.sh/cloud). Self-host disponível. Pode importar OpenKnowledge
-  como tool MCP.
+  — agentes auto-rodam o seguro, pedem aprovação pro destrutivo; aprovação
+  pode ir pelo agente, pelo navegador ou pelo próprio client MCP.
+- **Versão:** 2.0 em beta (`executor@beta` = 2.0.0-beta.90, 13/dez/2026);
+  estável no npm (`executor@latest`) = 1.6.x. Dados v1 e v2 separados.
+- Distribuição: Desktop/Local (MIT), CLI (`npm i -g executor`), Cloud
+  (app.executor.sh, MCP em mcp.executor.sh/mcp) e self-host em 1 container
+  Docker. Pode importar OpenKnowledge como tool MCP.
+- Preço: Cloud grátis até 3 membros; Team US$ 15/membro/mês; Enterprise
+  (SSO/SAML, SCIM, audit log) sob consulta. Self-host MIT grátis.
 - Docs: https://executor.sh/docs
 
 ### 3. Multica (orquestrador de agents) — N4 no catálogo

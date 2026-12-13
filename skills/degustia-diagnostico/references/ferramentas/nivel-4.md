@@ -414,13 +414,13 @@ nome: Executor
 tag: [Gateway]
 nivel: 4
 custo_min: 0
-custo_max: 0
+custo_max: 15
 moeda: USD
 periodo: mes
 plano_free: true
-plano_free_limitacao: "Free tier cloud. Self-host MIT."
+plano_free_limitacao: "Cloud grátis até 3 membros com integrações ilimitadas; Team US$ 15/membro/mês. Self-host MIT grátis (1 container Docker)."
 url: "https://executor.sh"
-descricao_curta: "Catalogo centralizado de integracoes (MCP/OpenAPI/GraphQL) para agentes de IA, com autenticacao e politicas por ferramenta. BYOK obrigatório."
+descricao_curta: "Camada de integração para agentes: apps em TypeScript transformam contas (API key/OAuth) em tools expostas por um endpoint MCP único, sem credencial no modelo."
 perfil_minimo: Intermediario
 
 # Campos estruturados (ver SCHEMA.md)
@@ -429,6 +429,7 @@ quando_usar:
   - "cliente tem agentes que acessam sistemas reais (CRM, planilhas, e-mail, banco) sem expor chaves"
   - "múltiplos agentes compartilhando o mesmo catálogo de tools"
   - "skills de IA que precisam de tools externas sem chaves no prompt"
+  - "quer que o próprio agente escreva e publique uma app nova (com versão e rollback)"
   - "BYOK é aceitável (cliente tem as contas)"
 quando_nao:
   - "só precisa de Google Workspace (gws CLI resolve)"
@@ -438,42 +439,58 @@ complementa: [n8n, Bifrost, gws CLI, OpenTag]
 substitui: []
 substituido_por: []
 features:
-  - "MCP gateway"
-  - "OpenAPI import"
-  - "GraphQL import"
-  - "JS sandbox"
-  - "BYOK"
-  - "policies per tool"
-  - "audit logs"
-  - "MIT self-host"
+  - "apps em TypeScript"
+  - "MCP endpoint único (/mcp)"
+  - "code mode (search, describe, call, execute)"
+  - "contas reusadas entre apps"
+  - "aprovação por tool (auto, agente, navegador)"
+  - "catálogo de apps publicadas"
+  - "scoped connections por cliente MCP"
+  - "deploy com versão e rollback"
+  - "self-host Docker"
+  - "MIT"
 licenca: "MIT"
 regiao: [Global]
 ---
 - **[Gateway] Executor.sh** — Gateway de ferramentas para agentes de IA.
-  **Camada:** Gateway de ferramentas (MCP). Cataloga, autentica e
-  expõe APIs (OpenAPI, GraphQL, MCP, Google Discovery, JS custom)
-  como tools MCP para QUALQUER agente compatível com MCP.
-  **O que faz:** um catálogo centralizado de integrações. Configure
-  uma vez as credenciais e permissões de cada API; todo agente
-  (Claude Code, ChatGPT, Cursor, OpenCode) enxerga as mesmas
-  ferramentas sem configurar nada. Substitui o MCP avulso de cada
-  agente por UM ponto central.
+  **Camada:** Gateway de ferramentas (MCP). Guarda as **contas**
+  (API key, OAuth) e as liga a **apps** — programas TypeScript que
+  transformam essas contas em tools expostas por UM endpoint MCP.
+  **O que faz:** conecte a conta uma vez; toda app que usa o mesmo
+  provedor reaproveita a credencial, e o agente nunca a vê (o
+  Executor a injeta dentro da app). A app pode importar um spec
+  OpenAPI, fazer proxy de um MCP remoto, chamar API na mão, guardar
+  dados, servir UI própria, rodar em background e pedir aprovação
+  antes do que é arriscado. Substitui o MCP avulso de cada agente
+  por UM ponto central.
   **Quando usar:** cliente tem agentes de IA que precisam acessar
   sistemas reais (CRM, planilhas, e-mail, banco de dados) sem expor
   chaves. Ou tem múltiplos agentes e quer UM catálogo de tools.
-  **Diferencial:** gateway de FERRAMENTAS (não de LLM). Políticas
-  por tool (approve/block/confirm). Open-source MIT. CLI, desktop
-  ou cloud. Roda local sem servidor.
+  **Diferencial:** gateway de FERRAMENTAS (não de LLM). O agente
+  recebe uma superfície fixa de tools (`skills`, `search`,
+  `describe`, `call`, `execute`, `resume`) em vez de milhares de
+  tools — `execute` roda um programa JS sobre as apps e devolve só
+  o resultado filtrado. Aprovação por tool (sempre, nunca, ou só
+  quando o input parece arriscado). Open-source MIT. CLI, desktop,
+  cloud ou self-host em 1 container Docker. Roda local sem servidor.
+  **Versão (2026-12):** a linha **2.0 está em beta**
+  (`executor@beta`, 2.0.0-beta.90, 13/dez/2026) — é a que traz o
+  modelo de apps acima, o endpoint `/mcp` com code mode e o
+  self-host. O estável no npm (`executor@latest`) segue na linha
+  **1.6.x** (1.6.11). Dados do v1 e do v2 ficam separados
+  (`~/.executor/v2`), então testar o beta não quebra a instalação
+  atual.
   **Executor.sh + n8n:** complementares. n8n orquestra o pipeline;
   Executor.sh expõe as integrações para os agentes via MCP.
   n8n NÃO substitui Executor.sh — n8n não fala MCP nativamente.
-  **Executor.sh + Bifrost:** complementares. Executor.sh é executor
-  local de tools (roda comandos, 40+ skills); Bifrost é gateway
-  distribuído (roteia LLMs + agrega tools MCP com governança). Para
-  uso local, Executor.sh basta; para exposição MCP com autenticação/
-  filtro/health, Bifrost MCP Gateway. Os 3 (n8n + Executor.sh +
-  Bifrost) juntos fazem sentido: n8n orquestra, Executor.sh expõe
-  tools localmente, Bifrost roteia LLM e pode aggregator MCP.
+  **Executor.sh + Bifrost:** complementares. Executor.sh é a camada
+  de tools e credenciais (o que o agente pode chamar e com qual
+  conta); Bifrost é gateway de tráfego (roteia LLMs + agrega
+  servidores MCP com governança). Para uso local, Executor.sh basta;
+  para expor MCP com autenticação/filtro/health entre times,
+  Bifrost MCP Gateway. Os 3 (n8n + Executor.sh + Bifrost) juntos
+  fazem sentido: n8n orquestra, Executor.sh expõe tools, Bifrost
+  roteia LLM e pode agregar MCP.
   **Para skills de cliente (recomendação principal):**
   sempre que uma skill de IA (Custom GPT, Claude Skill, Gem)
   precisar acessar ferramentas externas, use Executor.sh como
@@ -496,7 +513,12 @@ regiao: [Global]
   via OpenAPI/Discovery sem o gws. MAS se for Google-only, gws
   é mais direto (já vem com 40+ skills). Os dois podem ser usados
   juntos: Executor.sh cataloga gws como uma tool.
-  (npm: executor, web: executor.sh. GitHub: github.com/UsefulSoftwareCo/executor)
+  **Preço (2026-12):** Cloud grátis até 3 membros com integrações
+  ilimitadas; Team US$ 15/membro/mês; Enterprise (self-host com
+  SSO/SAML, SCIM, audit log) sob consulta. Self-host MIT grátis.
+  (npm: executor@latest = 1.6.x; executor@beta = 2.0. Web:
+  executor.sh, cloud: app.executor.sh, MCP: mcp.executor.sh/mcp.
+  GitHub: github.com/UsefulSoftwareCo/executor, MIT.)
 ---
 nome: Bifrost
 tag: [Gateway]
@@ -525,7 +547,7 @@ quando_nao:
   - "precisa de orquestração de workflows (use n8n, não Bifrost)"
 complementa: [n8n, Executor, Treg]
 substitui: [LiteLLM]
-substituido_por: []
+substituido_por: [New API]
 features:
   - "LLM gateway (23+ provedores)"
   - "MCP Gateway (agrega servidores MCP, filtro por VK, health monitoring)"
@@ -564,12 +586,12 @@ regiao: [Global]
   time/chave virtual), orçamento, guardrails e log único. Controle de
   custo e métricas de uso costumam ser justamente o motivo de adotar
   mesmo sem fallback entre provedores.
-  **Diferencial vs Executor.sh:** Executor.sh é um executor de tools
-  local (roda comandos, gerencia processos, 40+ skills prontas).
-  Bifrost é um GATEWAY distribuído (roteia LLMs e expõe tools MCP
-  com autenticação/filtro/health). Para uso local com execução de
-  comandos, Executor.sh é mais direto. Para exposição de tools MCP
-  com governança empresarial, Bifrost MCP Gateway é a opção.
+  **Diferencial vs Executor.sh:** Executor.sh é a camada de tools e
+  credenciais (apps que encapsulam as contas e são chamadas pelo
+  agente via MCP). Bifrost é um GATEWAY de tráfego (roteia LLMs e
+  expõe servidores MCP com autenticação/filtro/health). Para dar
+  integrações ao agente, Executor.sh é mais direto. Para exposição
+  de tools MCP com governança empresarial, Bifrost MCP Gateway.
   **Bifrost + n8n:** complementares. n8n orquestra workflows;
   Bifrost roteia LLMs e serve como MCP Gateway. Template "n8n+Bifrost"
   no Railway. Bifrost substitui LiteLLM, não n8n.
@@ -580,6 +602,10 @@ regiao: [Global]
   gateway distribuído.
   **Bifrost NÃO substitui:** n8n (orquestrador de workflows),
   gws CLI (acesso Google).
+  **Alternativa padrão:** quando o cliente precisa distribuir acesso (cobrar
+  assinatura, quota por usuário, console para leigos) ou não aceita a
+  complexidade do Bifrost, **New API** é a alternativa padrão self-host
+  (AGPL-3.0, banco próprio).
   (Cloud: getmaxim.ai/bifrost. GitHub: github.com/maximhq/bifrost.)
 
 ---

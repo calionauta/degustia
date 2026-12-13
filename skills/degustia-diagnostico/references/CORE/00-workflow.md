@@ -150,6 +150,16 @@ retornar vazio, siga o fluxo padrão (index.json → lacunas → websearch).
 O ranker é determinístico e sem dependências — serve também como
 verificação cruzada do grep mental por tag/custo.
 
+Quando um candidato trouxer relação, ela decide a escolha:
+
+- `substituido_por` — existe **alternativa padrão** no catálogo para essa
+  ferramenta. Se a recomendação for o candidato A e a alternativa B resolver
+  sem as desvantagens de A, recomende B e diga por quê.
+- `substitui` — o inverso, visto do lado de quem entra no lugar.
+- `complementa` — resolvem partes **diferentes** do problema; não são
+  concorrentes e podem ser recomendados juntos (é o caso típico
+  orquestrador + gateway + monitor).
+
 ## Passo 1.5 · Pesquisar alternativas (orçamento rígido)
 
 **REGRAS DE OURO (da Melhoria 3):**

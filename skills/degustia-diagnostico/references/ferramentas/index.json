@@ -2375,18 +2375,20 @@
         "gws CLI",
         "OpenTag"
       ],
-      "custo_max": 0,
+      "custo_max": 15,
       "custo_min": 0,
-      "descricao_curta": "Catalogo centralizado de integracoes (MCP/OpenAPI/GraphQL) para agentes de IA, com autenticacao e politicas por ferramenta. BYOK obrigatório.",
+      "descricao_curta": "Camada de integração para agentes: apps em TypeScript transformam contas (API key/OAuth) em tools expostas por um endpoint MCP único, sem credencial no modelo.",
       "features": [
-        "MCP gateway",
-        "OpenAPI import",
-        "GraphQL import",
-        "JS sandbox",
-        "BYOK",
-        "policies per tool",
-        "audit logs",
-        "MIT self-host"
+        "apps em TypeScript",
+        "MCP endpoint único (/mcp)",
+        "code mode (search, describe, call, execute)",
+        "contas reusadas entre apps",
+        "aprovação por tool (auto, agente, navegador)",
+        "catálogo de apps publicadas",
+        "scoped connections por cliente MCP",
+        "deploy com versão e rollback",
+        "self-host Docker",
+        "MIT"
       ],
       "licenca": "MIT",
       "moeda": "USD",
@@ -2395,7 +2397,7 @@
       "perfil_minimo": "Intermediario",
       "periodo": "mes",
       "plano_free": true,
-      "plano_free_limitacao": "Free tier cloud. Self-host MIT.",
+      "plano_free_limitacao": "Cloud grátis até 3 membros com integrações ilimitadas; Team US$ 15/membro/mês. Self-host MIT grátis (1 container Docker).",
       "quando_nao": [
         "só precisa de Google Workspace (gws CLI resolve)",
         "1 agente + 1 integração simples (MCP direto do agente basta)",
@@ -2405,6 +2407,7 @@
         "cliente tem agentes que acessam sistemas reais (CRM, planilhas, e-mail, banco) sem expor chaves",
         "múltiplos agentes compartilhando o mesmo catálogo de tools",
         "skills de IA que precisam de tools externas sem chaves no prompt",
+        "quer que o próprio agente escreva e publique uma app nova (com versão e rollback)",
         "BYOK é aceitável (cliente tem as contas)"
       ],
       "regiao": [
@@ -2468,7 +2471,9 @@
       "substitui": [
         "LiteLLM"
       ],
-      "substituido_por": [],
+      "substituido_por": [
+        "New API"
+      ],
       "tag": [
         "Gateway"
       ],
@@ -3543,7 +3548,9 @@
       "regiao": [
         "Global"
       ],
-      "substitui": [],
+      "substitui": [
+        "Bifrost"
+      ],
       "substituido_por": [],
       "tag": [
         "Gateway",
@@ -3662,6 +3669,61 @@
         "Automação"
       ],
       "url": "https://github.com/rcourtman/Pulse"
+    },
+    {
+      "complementa": [
+        "Beszel"
+      ],
+      "custo_max": 45,
+      "custo_min": 0,
+      "descricao_curta": "Monitoramento de uptime self-host (1 binário Go): 46 tipos de checagem, status page pública, plantão on-call e alerta em 16 canais, grátis sob AGPL-3.0.",
+      "features": [
+        "46 tipos de checagem",
+        "workers multi-região",
+        "agentes privados (rede interna)",
+        "status pages com domínio próprio",
+        "incidentes e on-call com escalonamento",
+        "16 canais de alerta",
+        "REST API e endpoint MCP",
+        "PostgreSQL ou SQLite",
+        "Terraform, Ansible e SDKs",
+        "AGPL-3.0"
+      ],
+      "licenca": "AGPL-3.0",
+      "moeda": "EUR",
+      "nivel": 5,
+      "nome": "SolidPing",
+      "perfil_minimo": "Intermediario",
+      "periodo": "mes",
+      "plano_free": true,
+      "plano_free_limitacao": "AGPL-3.0: self-host grátis e ilimitado (sem recurso retido). Hospedado: free com 100 monitores, 5 membros e 1 domínio de status page, sem cartão; planos pagos de €5 a €45/mês. SMS/voz só no self-host.",
+      "quando_nao": [
+        "precisa de APM com trace e erro por requisição (é uptime, não observabilidade de app)",
+        "licença AGPL-3.0 é impedimento legal para o cliente",
+        "quer só CPU, RAM e disco de 2-3 VPS (Beszel resolve com menos peças)",
+        "cliente não tem perfil técnico para manter serviço self-host"
+      ],
+      "quando_usar": [
+        "precisa saber que site, API ou servidor caiu antes do cliente reclamar",
+        "quer checar HTTPS, DNS, certificado SSL e validade de domínio, não só ping",
+        "precisa de status page pública com atualização de incidente",
+        "precisa de plantão (on-call) com escalonamento e rotação, sem pagar Better Stack",
+        "quer monitorar de várias regiões, ou de dentro da rede privada do cliente via agent",
+        "já usa Uptime Kuma, Gatus ou UptimeRobot e quer migrar com importador"
+      ],
+      "regiao": [
+        "Global"
+      ],
+      "substitui": [],
+      "substituido_por": [],
+      "tag": [
+        "Dev"
+      ],
+      "tags_secundarios": [
+        "Analytics",
+        "Automação"
+      ],
+      "url": "https://github.com/fclairamb/solidping"
     }
   ],
   "fonte": "references/ferramentas/nivel-{1,2,3,4,5}.md (frontmatter YAML) + tool-caveats.md. Gerado por scripts/build-index.py a partir dos frontmatters — NÃO editar manualmente.",

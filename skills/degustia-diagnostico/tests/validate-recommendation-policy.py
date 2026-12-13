@@ -1261,4 +1261,39 @@ if _problemas_entry:
         + "\n  ".join(_problemas_entry[:15])
     )
 
+# Regra 53: `substitui` e `substituido_por` são o MESMO fato visto dos dois
+# lados. Fixar só um lado deixa a relação invisível na entry que o relatório
+# costuma citar primeiro (quem lê 'New API' não sabia que ele substitui o
+# Bifrost). Alvo fora do catálogo (LiteLLM, Composio, Buffer…) não tem entry
+# para espelhar — esses ficam de fora.
+_by_nome = {}
+for _p in _n1n5:
+    for _fm in _entries_de(_p):
+        _by_nome.setdefault(_fm.get("nome"), []).append(_fm)
+
+_assimetrias: list[str] = []
+for _n, _fms in _by_nome.items():
+    for _fm in _fms:
+        for _campo, _inverso in (
+            ("substitui", "substituido_por"),
+            ("substituido_por", "substitui"),
+        ):
+            for _alvo in _fm.get(_campo) or []:
+                for _outro in _by_nome.get(_alvo, []):
+                    # Entry legada (N1–N3) não tem o bloco de relações — não há
+                    # onde espelhar, e cobrar isso viraria ruído de migração.
+                    if not any(k in _outro for k in _RELACOES):
+                        continue
+                    if _n not in (_outro.get(_inverso) or []):
+                        _assimetrias.append(
+                            f"{_n!r}.{_campo} cita {_alvo!r}, mas "
+                            f"{_alvo!r}.{_inverso} não cita {_n!r}"
+                        )
+if _assimetrias:
+    raise AssertionError(
+        "Relações assimétricas (Regra 53) — o mesmo fato precisa estar das "
+        "duas pontas, senão só uma das entries o mostra:\n  "
+        + "\n  ".join(sorted(set(_assimetrias))[:10])
+    )
+
 print("✅ Recommendation policy checks passed")

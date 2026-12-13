@@ -306,7 +306,7 @@ def rank(dor: str, tag: str | None, perfil: str = "Avancado",
         custo_label = "free" if tool.get("plano_free") else (
             f"${tool.get('custo_min', 0)}-{tool.get('custo_max', 0)}/mo"
         )
-        candidatos.append({
+        candidato = {
             "nome": tool.get("nome", ""),
             "score": round(score, 2),
             "perfil_minimo": tool.get("perfil_minimo", "Iniciante"),
@@ -323,7 +323,14 @@ def rank(dor: str, tag: str | None, perfil: str = "Avancado",
                 f"match: {', '.join(matched[:8]) or 'tag'} "
                 f"(score {score:.2f})"
             ),
-        })
+        }
+        # Relações só aparecem quando existem: `substituido_por` é o que diz
+        # "há alternativa padrão no catálogo" — sem isso aqui, o campo existe
+        # no index e nunca chega a quem escolhe a ferramenta.
+        for _rel in ("substitui", "substituido_por", "complementa"):
+            if tool.get(_rel):
+                candidato[_rel] = tool[_rel]
+        candidatos.append(candidato)
 
     candidatos.sort(key=lambda c: (-c["score"], c["nome"]))
     return mmr_diversify(candidatos, k)

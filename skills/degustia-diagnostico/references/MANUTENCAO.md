@@ -153,7 +153,16 @@ fazem a mesma coisa** e para montar stack. Preencha os três:
   roteamento e credencial.
 - `substitui` — mesma função, escolha excludente. Raro; use quando é uma troca
   direta. Ex.: Bifrost `substitui: [LiteLLM]`.
-- `substituido_por` — o inverso.
+- `substituido_por` — o inverso. Marca a entry que tem **alternativa padrão**
+  no catálogo: quem lê o Bifrost vê `substituido_por: [New API]` e sabe para
+  onde ir quando o Bifrost não cabe.
+
+Os dois lados precisam estar preenchidos (Regra 53): quem `substitui` também
+precisa aparecer no `substituido_por` do alvo, senão a relação só existe na
+entry que o relatório talvez não cite. Alvo de entry legada (sem o bloco de
+relações) fica de fora da cobrança. O ranker devolve as três relações no JSON
+de `rank_candidates.py` — se você adicionar uma relação e ela não aparecer ali,
+o campo é decoração.
 
 **Use o nome canônico exato** do catálogo (Regra 35). Se a ferramenta é
 externa ao catálogo (LiteLLM, Playwright), o nome livre é aceito.
