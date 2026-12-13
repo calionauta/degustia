@@ -33,19 +33,42 @@ primeiro esboço). Guarde os gotchas — eles custam tempo.
 
 ## Publicar uma mudança de código (o caso comum)
 
-O repo não publica o MCP: **o CI só publica a landing**. Deploy do MCP é manual.
+O repo não publica o MCP: **o CI só publica a landing**. O deploy do MCP é
+**automático a partir da tag**, por um timer no servidor.
+
+### Como funciona
+
+`degustia-mcp-deploy.timer` roda a cada 15 min (system timer, `User=deploy`) e
+executa `/home/deploy/bin/degustia-deploy.sh` — a versão de
+`plugin/deploy/deploy-on-release.sh`, atualizada por ele mesmo a cada deploy.
+
+O script:
+
+1. clona (`~/repos/degustia`) ou faz `fetch --tags` do repo público;
+2. pega a **última tag `v*`** (só tag: commit no `main` não entra no ar);
+3. sai em silêncio se ela é igual à do marker
+   `~/.local/state/degustia-mcp/deployed-tag`;
+4. faz `rsync` (sem `--delete`) de `plugin/` e de `skills/degustia-diagnostico/`
+   para `~/degustia/`, reinicia o serviço e espera o `/health` responder a
+   versão da tag. Só então o marker avança — se falhar, a próxima execução
+   tenta de novo.
+
+Consequência prática: **cortar a release é o deploy.** `git push` + tag + release
+no GitHub e o servidor se atualiza dentro de 15 min, sem sessão SSH. Para ver o
+que aconteceu: `journalctl -u degustia-mcp-deploy.service -n 20`.
+
+### Deploy manual (break-glass: antes do timer, tag fora do repo, debug)
 
 ```bash
-# 1) do clone (~/repos/degustia) para o diretório que o serviço roda (~/degustia)
-rsync -a --exclude '__pycache__' plugin/ ~/degustia/plugin/
-rsync -a --exclude '__pycache__' --exclude 'degustia-output' --exclude 'tests' \
+~/bin/degustia-deploy.sh            # idempotente: só age se houver tag nova
+~/bin/degustia-deploy.sh --force    # reaplica a tag corrente (rsync + restart)
+
+# ou o caminho à mão, do clone (~/repos/degustia) para o dir que o serviço roda:
+rsync -a --exclude '__pycache__' --exclude 'tests' plugin/ ~/degustia/plugin/
+rsync -a --exclude '__pycache__' --exclude 'tests' --exclude 'degustia-output' \
   skills/degustia-diagnostico/ \
   ~/degustia/skills/degustia-diagnostico/
-
-# 2) o processo roda o código lido no import: precisa reiniciar
 sudo systemctl restart degustia-mcp.service
-
-# 3) confirmar (sem precisar de allowlist: /health é livre)
 curl -s http://127.0.0.1:8098/health          # local
 curl -s https://degustia-mcp.calionauta.com/health   # pelo ingress
 ```

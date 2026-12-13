@@ -1,0 +1,11 @@
+[Unit]
+Description=Deploy do degustia-mcp quando sai tag nova no repo público
+Documentation=https://github.com/calionauta/degustia/blob/main/plugin/deploy/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=deploy
+WorkingDirectory=/home/deploy
+ExecStart=/home/deploy/bin/degustia-deploy.sh
