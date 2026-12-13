@@ -6,11 +6,11 @@ Wants=network-online.target
 [Service]
 Type=simple
 User=deploy
-WorkingDirectory=/home/deploy/degustia/plugin
+WorkingDirectory=/home/deploy/.local/share/degustia-deploy/live/plugin
 EnvironmentFile=/home/deploy/.secrets/degustia-mcp.env
 Environment=MCP_HOST=127.0.0.1
 Environment=MCP_PORT=8098
-ExecStart=/home/deploy/.venvs/degustia/bin/python /home/deploy/degustia/plugin/degustia-mcp.py --http
+ExecStart=/home/deploy/.venvs/degustia/bin/python /home/deploy/.local/share/degustia-deploy/live/plugin/degustia-mcp.py --http
 Restart=on-failure
 RestartSec=3
 
@@ -27,7 +27,7 @@ PrivateDevices=true
 ProtectSystem=strict
 ProtectHome=read-only
 InaccessiblePaths=/home/deploy/.secrets /home/deploy/.ssh
-ReadOnlyPaths=/home/deploy/degustia /home/deploy/.venvs/degustia
+ReadOnlyPaths=/home/deploy/.local/share/degustia-deploy/live /home/deploy/.venvs/degustia
 ProtectKernelTunables=true
 ProtectKernelModules=true
 ProtectKernelLogs=true

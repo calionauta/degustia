@@ -8,16 +8,25 @@
 #
 # O diretório de deploy não é clone: é árvore sincronizada por rsync SEM
 # `--delete`. O diretório da skill guarda artefato de runtime que não está no
-# repo; `--delete` apagaria. O clone fica em ~/repos/degustia.
+# repo; `--delete` apagaria.
+#
+# O clone de máquina mora em ~/.local/share/degustia-deploy/repo, NUNCA em
+# ~/repos/degustia: o script troca de tag com `switch --force`, e apontá-lo para
+# um checkout humano come commits locais (ou deixa o checkout em HEAD
+# desanexado — aconteceu em 2026-12-13).
+#
+# O script NÃO se atualiza sozinho. Já foi assim e o efeito foi o oposto do
+# esperado: um deploy reiniciava a cópia instalada com a versão da TAG, apagando
+# melhoria que ainda não tinha sido cortada em release. Mudou o script? `install
+# -m 755 plugin/deploy/deploy-on-release.sh ~/bin/degustia-deploy.sh` e commite.
 set -euo pipefail
 
 REPO_URL="${DEGUSTIA_REPO_URL:-https://github.com/calionauta/degustia.git}"
-CLONE="${DEGUSTIA_CLONE_DIR:-$HOME/repos/degustia}"
-DEST="${DEGUSTIA_DEPLOY_DIR:-$HOME/degustia}"
+CLONE="${DEGUSTIA_CLONE_DIR:-$HOME/.local/share/degustia-deploy/repo}"
+DEST="${DEGUSTIA_DEPLOY_DIR:-$HOME/.local/share/degustia-deploy/live}"
 SERVICE="${DEGUSTIA_SERVICE:-degustia-mcp.service}"
 HEALTH="${DEGUSTIA_HEALTH_URL:-http://127.0.0.1:8098/health}"
 MARKER="$HOME/.local/state/degustia-mcp/deployed-tag"
-SELF="$HOME/bin/degustia-deploy.sh"
 
 force=0
 case "${1:-}" in
@@ -64,13 +73,5 @@ fi
 
 mkdir -p "$(dirname "$MARKER")"
 printf '%s\n' "$tag" >"$MARKER"
-
-# Atualiza a cópia instalada do próprio script (o processo em execução segue no
-# inode antigo, então o `mv` atômico não corrompe a execução corrente).
-if [ -f "$CLONE/plugin/deploy/deploy-on-release.sh" ]; then
-  mkdir -p "$(dirname "$SELF")"
-  install -m 755 "$CLONE/plugin/deploy/deploy-on-release.sh" "$SELF.tmp"
-  mv -f "$SELF.tmp" "$SELF"
-fi
 
 echo "$(date -Is) deploy $tag ok (health $got)"

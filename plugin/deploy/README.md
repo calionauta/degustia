@@ -10,7 +10,7 @@ primeiro esboço). Guarde os gotchas — eles custam tempo.
 
 | Peça | Onde |
 |---|---|
-| Código | `/home/deploy/degustia/plugin` + `/home/deploy/degustia/skills/degustia-diagnostico` |
+| Código | `~/.local/share/degustia-deploy/live/` — deploy output (`plugin/` + `skills/degustia-diagnostico/`), não é checkout |
 | Secrets | `/home/deploy/.secrets/degustia-mcp.env` (chmod 600) |
 | Serviço | `/etc/systemd/system/degustia-mcp.service` (bind `127.0.0.1:8098`) |
 | Ingress | `/home/deploy/Caddyfile.final` → host `degustia-mcp.calionauta.com` → `127.0.0.1:8098` |
@@ -39,19 +39,25 @@ O repo não publica o MCP: **o CI só publica a landing**. O deploy do MCP é
 ### Como funciona
 
 `degustia-mcp-deploy.timer` roda a cada 15 min (system timer, `User=deploy`) e
-executa `/home/deploy/bin/degustia-deploy.sh` — a versão de
-`plugin/deploy/deploy-on-release.sh`, atualizada por ele mesmo a cada deploy.
+executa `/home/deploy/bin/degustia-deploy.sh`, cópia de
+`plugin/deploy/deploy-on-release.sh`. **O script não se atualiza sozinho:** mudou
+o deploy, rode `install -m 755 plugin/deploy/deploy-on-release.sh
+~/bin/degustia-deploy.sh` e commite. (Já se atualizava na primeira versão, e o
+resultado era o oposto do esperado: um deploy reiniciava o script com a versão da
+*tag*, apagando melhoria que ainda não tinha virado release.)
 
 O script:
 
-1. clona (`~/repos/degustia`) ou faz `fetch --tags` do repo público;
+1. clona (`~/.local/share/degustia-deploy/repo`) ou faz `fetch --tags` do repo
+   público. Esse clone é da máquina de deploy, **nunca `~/repos/degustia`**: ele
+   troca de tag com `switch --force`, que come commits locais;
 2. pega a **última tag `v*`** (só tag: commit no `main` não entra no ar);
 3. sai em silêncio se ela é igual à do marker
    `~/.local/state/degustia-mcp/deployed-tag`;
 4. faz `rsync` (sem `--delete`) de `plugin/` e de `skills/degustia-diagnostico/`
-   para `~/degustia/`, reinicia o serviço e espera o `/health` responder a
-   versão da tag. Só então o marker avança — se falhar, a próxima execução
-   tenta de novo.
+   para `~/.local/share/degustia-deploy/live/`, reinicia o serviço e espera o
+   `/health` responder a versão da tag. Só então o marker avança — se falhar, a
+   próxima execução tenta de novo.
 
 Consequência prática: **cortar a release é o deploy.** `git push` + tag + release
 no GitHub e o servidor se atualiza dentro de 15 min, sem sessão SSH. Para ver o
@@ -63,11 +69,12 @@ que aconteceu: `journalctl -u degustia-mcp-deploy.service -n 20`.
 ~/bin/degustia-deploy.sh            # idempotente: só age se houver tag nova
 ~/bin/degustia-deploy.sh --force    # reaplica a tag corrente (rsync + restart)
 
-# ou o caminho à mão, do clone (~/repos/degustia) para o dir que o serviço roda:
-rsync -a --exclude '__pycache__' --exclude 'tests' plugin/ ~/degustia/plugin/
+# ou o caminho à mão, de qualquer checkout para o dir que o serviço roda:
+rsync -a --exclude '__pycache__' --exclude 'tests' plugin/ \
+  ~/.local/share/degustia-deploy/live/plugin/
 rsync -a --exclude '__pycache__' --exclude 'tests' --exclude 'degustia-output' \
   skills/degustia-diagnostico/ \
-  ~/degustia/skills/degustia-diagnostico/
+  ~/.local/share/degustia-deploy/live/skills/degustia-diagnostico/
 sudo systemctl restart degustia-mcp.service
 curl -s http://127.0.0.1:8098/health          # local
 curl -s https://degustia-mcp.calionauta.com/health   # pelo ingress
@@ -126,22 +133,22 @@ O sintoma de que falta, sem ler o env: entrevista longa que falha em restart
 com `<estado inválido>`, e nada nos testes locais (eles rodam num processo só). Se a versão não mudou depois do restart, o sync não chegou ou o
 serviço não subiu (veja `journalctl -u degustia-mcp.service -n 30`).
 
-### Cuidado: o timer de allowlist também reinicia o serviço
+### O timer de allowlist (não habilitado neste host)
 
 `degustia-mcp-allowlist.timer` roda às **00:00 UTC** e, **quando a allowlist da
-OpenAI muda**, o script faz `systemctl restart degustia-mcp`. Consequência: um
-código já copiado para o diretório de deploy pode entrar no ar sozinho nesse
-ciclo. Não é perigoso (o restart é idêntico), mas significa que **"commitei" não
-é "está no ar"** — confira sempre pela versão em `/health`.
+OpenAI muda**, o script faz `systemctl restart degustia-mcp`. **Medido em
+2026-12-13: está `disabled` neste servidor** — não há restart noturno. Se for
+habilitado, um código já copiado para o diretório de deploy entra no ar nesse
+ciclo sem passar pelo timer de release.
 
 ## Repetir o deploy do zero
 
 ```bash
-# 1) código (da sua máquina)
-rsync -az plugin/ deploy@server.calionauta.com:~/degustia/plugin/
+# 1) código (da sua máquina) — caminho do diretório de deploy
+rsync -az plugin/ deploy@server.calionauta.com:~/.local/share/degustia-deploy/live/plugin/
 rsync -az --exclude '__pycache__' --exclude 'degustia-output' --exclude 'tests' \
   skills/degustia-diagnostico/ \
-  deploy@server.calionauta.com:~/degustia/skills/degustia-diagnostico/
+  deploy@server.calionauta.com:~/.local/share/degustia-deploy/live/skills/degustia-diagnostico/
 
 # 2) secrets (no server)
 install -m 600 /dev/null ~/.secrets/degustia-mcp.env   # preencher a partir do .env.example
