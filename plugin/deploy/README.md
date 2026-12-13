@@ -46,6 +46,35 @@ o deploy, rode `install -m 755 plugin/deploy/deploy-on-release.sh
 resultado era o oposto do esperado: um deploy reiniciava o script com a versão da
 *tag*, apagando melhoria que ainda não tinha virado release.)
 
+### Cortar a release
+
+A tag **tem** de casar com `VERSAO`: o script compara a tag com o `versao` que o
+`/health` responde, e se não casarem o marker nunca avança — o timer reintenta a
+cada 15 min para sempre. Então:
+
+```bash
+# 1) subir a versão (fonte: plugin/degustia-mcp.py) e os dois manifests
+#    VERSAO="0.x.y" em plugin/degustia-mcp.py, plugin/plugin.json,
+#    plugin/.codex-plugin/plugin.json — plugin/tests/test_manifests.py confere
+
+# 2) gates (exit != 0 = não commitar)
+PATH=$PWD/.venv/bin:$PATH skills/degustia-diagnostico/scripts/check-catalogo.sh
+PATH=$PWD/.venv/bin:$PATH python3 -m pytest plugin/tests/ skills/degustia-diagnostico/tests/ -q
+python3 tests/test_no_client_data.py
+
+# 3) commit, push, tag, release
+git commit -am "chore(release): 0.x.y — <o que muda>" && git push origin main
+git tag -a v0.x.y -m "v0.x.y — <o que muda>" && git push origin v0.x.y
+gh release create v0.x.y --title "v0.x.y — <o que muda>" --notes "<o que muda>"
+```
+
+O timer pega a tag em até 15 min. Para não esperar:
+`sudo systemctl start degustia-mcp-deploy.service` — é a mesma unidade, sem
+`--force`, então o teste continua valendo.
+
+Um `.venv` local resolve os gates: `pydantic`, `pytest` **e `pyyaml`** (o
+`test_scripts.py` importa `yaml`; sem ele a coleta inteira falha).
+
 O script:
 
 1. clona (`~/.local/share/degustia-deploy/repo`) ou faz `fetch --tags` do repo

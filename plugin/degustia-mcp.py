@@ -66,7 +66,7 @@ PYTHON = os.environ.get("DEGUSTIA_PYTHON") or sys.executable
 
 # Versão do artefato: sobe junto com o código e aparece no /health, para
 # responder "a versão nova está no ar?" sem precisar de acesso à allowlist.
-VERSAO = "0.12.0"
+VERSAO = "0.12.1"
 PROTOCOL_VERSION = os.environ.get("MCP_PROTOCOL_VERSION", "2026-07-28")
 INICIO = time.time()   # marcado no import; re-marcado quando o HTTP sobe
 TOKEN = os.environ.get("DEGUSTIA_MCP_TOKEN", "")

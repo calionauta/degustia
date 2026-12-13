@@ -20,6 +20,7 @@ degustia-output/
 .venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # OS / editors
 .DS_Store
