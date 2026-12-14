@@ -3027,7 +3027,7 @@
         "A2A 1.0",
         "Agent Plugins 1.0",
         "Web UI",
-        "memoria SQLite+FTS5",
+        "memoria: arquivos 2.2k + FTS5",
         "5 arquiteturas"
       ],
       "licenca": "MIT",
@@ -3040,13 +3040,14 @@
       "plano_free_limitacao": "MIT, US$ 0 — paga só a API do LLM (OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter ou modelo local).",
       "quando_nao": [
         "precisa de orquestração de coding agents com PR/worktree (use Multica ou OpenHands)",
-        "quer TUI de coding full-screen no terminal — o core não traz TUI"
+        "quer TUI de coding full-screen no terminal — o core não traz TUI",
+        "precisa de memória semântica (embedding) nativa — aqui só via plugin externo (Mem0, Honcho, Hindsight, Supermemory)"
       ],
       "quando_usar": [
         "agente pessoal 24/7 com privacidade total em hardware barato (Pi, RISC-V, MIPS, Android)",
         "quer 19+ canais e Web UI de operação sem montar stack própria",
         "gateway mode: expor a IA por MCP/A2A para outros agents, ou orquestrar multi-agent no mesmo binário",
-        "quer memória local (SQLite + FTS5) e skills instaláveis sem depender de nuvem"
+        "quer memória local sem nuvem: contexto compactado em SQLite/FTS5 (opcional) + fatos em MEMORY.md/USER.md"
       ],
       "regiao": [
         "Global"

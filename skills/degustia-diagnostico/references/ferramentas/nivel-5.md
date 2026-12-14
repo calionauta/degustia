@@ -110,10 +110,11 @@ quando_usar:
   - "agente pessoal 24/7 com privacidade total em hardware barato (Pi, RISC-V, MIPS, Android)"
   - "quer 19+ canais e Web UI de operação sem montar stack própria"
   - "gateway mode: expor a IA por MCP/A2A para outros agents, ou orquestrar multi-agent no mesmo binário"
-  - "quer memória local (SQLite + FTS5) e skills instaláveis sem depender de nuvem"
+  - "quer memória local sem nuvem: contexto compactado em SQLite/FTS5 (opcional) + fatos em MEMORY.md/USER.md"
 quando_nao:
   - "precisa de orquestração de coding agents com PR/worktree (use Multica ou OpenHands)"
   - "quer TUI de coding full-screen no terminal — o core não traz TUI"
+  - "precisa de memória semântica (embedding) nativa — aqui só via plugin externo (Mem0, Honcho, Hindsight, Supermemory)"
 complementa: [Mercury Agent self-host]
 substitui: []
 substituido_por: []
@@ -126,7 +127,7 @@ features:
   - "A2A 1.0"
   - "Agent Plugins 1.0"
   - "Web UI"
-  - "memoria SQLite+FTS5"
+  - "memoria: arquivos 2.2k + FTS5"
   - "5 arquiteturas"
 licenca: "MIT"
 regiao: [Global]
@@ -145,15 +146,36 @@ regiao: [Global]
   **30+ providers** com roteamento por regra (barato para pergunta simples),
   **MCP nativo**, **Agent Plugins 1.0** (skill + MCP empacotados), **A2A 1.0**
   (agente chama e é chamado por outro agente), visão para imagem/arquivo,
-  memória local **Seahorse** (SQLite + FTS5), skills do ClawHub, cron e web
-  search. **Gateway mode:** vira backend de IA via MCP/A2A/REST.
+  skills do ClawHub, cron e web search. **Gateway mode:** vira backend de IA
+  via MCP/A2A/REST.
+  **Memória (três camadas, nenhuma vetorial):**
+  1. **Fatos duráveis** — a tool `memory` escreve em `memory/MEMORY.md`
+     (máx. **2 200 chars**: ambiente, projetos, decisões, lições) e `USER.md`
+     (máx. **1 375 chars**: quem é o usuário). Entra no system prompt como
+     snapshot congelado no início da sessão — a escrita aparece na sessão
+     seguinte, e é o que mantém o cache de prompt quente. Estourou o teto?
+     A tool devolve `success: false` com quanto liberar, nada é descartado
+     em silêncio. Ligada por padrão.
+  2. **Contexto curto (Seahorse, opcional)** — `context_manager: "seahorse"`
+     (o default é `legacy`, sem banco). Indexa **só o transcript das sessões**
+     (JSONL é a fonte; SQLite é índice derivado) com **FTS5 tokenizer
+     trigram** — busca *lexical*, sem embedding — compacta turnos antigos em
+     sumário com orçamento `context_window − max_tokens`, protege as últimas
+     **32** unidades da compactação e devolve detalhe por `short_grep` /
+     `short_expand`. **Sem criptografia.**
+  3. **Semântica: só externa** — Mem0, Honcho, Hindsight ou Supermemory pelo
+     cliente MCP + hooks de Agent Plugin (`recall` antes do LLM, `capture`
+     depois do turno). Com isso dá para compilar `no_seahorse` e deixar o
+     externo ser a fonte da verdade.
   **Quando usar:** cliente que quer agente pessoal 24/7 com privacidade total
   em hardware barato (Pi/RISC-V/Android) — dados 100% locais, sem nuvem, e
   canais asiáticos (QQ, LINE, WeCom, DingTalk, Feishu) nativos.
   **Quando evitar:** cliente que precisa de orquestração de coding agents com
-  PR/worktree (Multica, OpenHands) ou de TUI de coding full-screen — o core
-  não traz TUI. Para memória "Second Brain" consolidada com autopilot e 31+
-  tools prontos, Mercury Agent é o pacote mais completo.
+  PR/worktree (Multica, OpenHands), de TUI de coding full-screen — o core não
+  traz TUI — ou de **memória semântica nativa**: aqui memória local é lexical
+  (FTS5) e com teto de caracteres; embedding só via plugin externo. Para
+  memória "Second Brain" consolidada com autopilot e 31+ tools prontos,
+  Mercury Agent é o pacote mais completo.
   **PicoClaw vs Mercury (decisão rápida):**
   - Hardware limitado (Pi/RISC-V/Android, <512MB RAM), 19+ canais, MCP/A2A
     → **PicoClaw** (Go, 10-20 MB, ~99% menor e ~400x mais rápido no boot).
