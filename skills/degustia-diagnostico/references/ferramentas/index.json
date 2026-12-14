@@ -3017,34 +3017,36 @@
       ],
       "custo_max": 0,
       "custo_min": 0,
-      "descricao_curta": "Assistente pessoal de IA ultra-leve em Go: single binary <10MB RAM, 16+ canais, roda em $10 Pi/RISC-V/Android, self-host privado.",
+      "descricao_curta": "Assistente pessoal de IA em Go, fork ativo do PicoClaw: 10-20 MB de RAM, 19+ canais, MCP e A2A, um binário em RISC-V/ARM/MIPS/x86.",
       "features": [
         "single binary",
-        "<10MB RAM",
-        "16+ canais",
-        "multi-LLM",
-        "memória de longo prazo",
-        "cron",
-        "web search",
-        "code assistant",
-        "gateway MCP/REST"
+        "10-20 MB RAM",
+        "19+ canais",
+        "30+ providers",
+        "MCP nativo",
+        "A2A 1.0",
+        "Agent Plugins 1.0",
+        "Web UI",
+        "memoria SQLite+FTS5",
+        "5 arquiteturas"
       ],
-      "licenca": "MIT-compatible",
+      "licenca": "MIT",
       "moeda": "USD",
       "nivel": 5,
       "nome": "PicoClaw",
       "perfil_minimo": "Intermediario",
       "periodo": "mes",
       "plano_free": true,
-      "plano_free_limitacao": "MIT-compatible, $0; paga só LLM API (OpenAI, Claude, DeepSeek, Gemini, Ollama local...).",
+      "plano_free_limitacao": "MIT, US$ 0 — paga só a API do LLM (OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter ou modelo local).",
       "quando_nao": [
-        "precisa de memória estruturada (Second Brain), skill system rico ou 31+ tools (use Mercury Agent)",
-        "precisa de orquestração de coding agents (use Multica) ou automações de agents (OpenHands)"
+        "precisa de orquestração de coding agents com PR/worktree (use Multica ou OpenHands)",
+        "quer TUI de coding full-screen no terminal — o core não traz TUI"
       ],
       "quando_usar": [
-        "agente pessoal 24/7 com privacidade total em hardware barato (Pi/RISC-V/Android)",
-        "canais asiáticos (QQ, LINE, WeCom, DingTalk, Feishu) cobertos nativamente",
-        "gateway mode: expor IA via MCP/REST para outros agents"
+        "agente pessoal 24/7 com privacidade total em hardware barato (Pi, RISC-V, MIPS, Android)",
+        "quer 19+ canais e Web UI de operação sem montar stack própria",
+        "gateway mode: expor a IA por MCP/A2A para outros agents, ou orquestrar multi-agent no mesmo binário",
+        "quer memória local (SQLite + FTS5) e skills instaláveis sem depender de nuvem"
       ],
       "regiao": [
         "Global"
@@ -3058,7 +3060,7 @@
         "Dev",
         "Orquestrador"
       ],
-      "url": "https://picoclaw.io"
+      "url": "https://github.com/afjcjsbx/picoclaw"
     },
     {
       "complementa": [],

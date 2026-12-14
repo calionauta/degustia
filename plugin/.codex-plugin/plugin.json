@@ -1,7 +1,7 @@
 {
   "name": "degustia",
   "displayName": "Sommelier de IA",
-  "version": "0.12.1",
+  "version": "0.12.2",
   "description": "Entrevista guiada que devolve uma Curadoria de IA com poucas ferramentas certeiras.",
   "publisher": "Cali",
   "skills": [

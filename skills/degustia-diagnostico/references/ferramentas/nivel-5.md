@@ -100,68 +100,68 @@ custo_max: 0
 moeda: USD
 periodo: mes
 plano_free: true
-plano_free_limitacao: "MIT-compatible, $0; paga só LLM API (OpenAI, Claude, DeepSeek, Gemini, Ollama local...)."
-url: "https://picoclaw.io"
-descricao_curta: "Assistente pessoal de IA ultra-leve em Go: single binary <10MB RAM, 16+ canais, roda em $10 Pi/RISC-V/Android, self-host privado."
+plano_free_limitacao: "MIT, US$ 0 — paga só a API do LLM (OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter ou modelo local)."
+url: "https://github.com/afjcjsbx/picoclaw"
+descricao_curta: "Assistente pessoal de IA em Go, fork ativo do PicoClaw: 10-20 MB de RAM, 19+ canais, MCP e A2A, um binário em RISC-V/ARM/MIPS/x86."
 perfil_minimo: Intermediario
 
 tags_secundarios: [Dev, Orquestrador]
 quando_usar:
-  - "agente pessoal 24/7 com privacidade total em hardware barato (Pi/RISC-V/Android)"
-  - "canais asiáticos (QQ, LINE, WeCom, DingTalk, Feishu) cobertos nativamente"
-  - "gateway mode: expor IA via MCP/REST para outros agents"
+  - "agente pessoal 24/7 com privacidade total em hardware barato (Pi, RISC-V, MIPS, Android)"
+  - "quer 19+ canais e Web UI de operação sem montar stack própria"
+  - "gateway mode: expor a IA por MCP/A2A para outros agents, ou orquestrar multi-agent no mesmo binário"
+  - "quer memória local (SQLite + FTS5) e skills instaláveis sem depender de nuvem"
 quando_nao:
-  - "precisa de memória estruturada (Second Brain), skill system rico ou 31+ tools (use Mercury Agent)"
-  - "precisa de orquestração de coding agents (use Multica) ou automações de agents (OpenHands)"
+  - "precisa de orquestração de coding agents com PR/worktree (use Multica ou OpenHands)"
+  - "quer TUI de coding full-screen no terminal — o core não traz TUI"
 complementa: [Mercury Agent self-host]
 substitui: []
 substituido_por: []
 features:
   - "single binary"
-  - "<10MB RAM"
-  - "16+ canais"
-  - "multi-LLM"
-  - "memória de longo prazo"
-  - "cron"
-  - "web search"
-  - "code assistant"
-  - "gateway MCP/REST"
-licenca: "MIT-compatible"
+  - "10-20 MB RAM"
+  - "19+ canais"
+  - "30+ providers"
+  - "MCP nativo"
+  - "A2A 1.0"
+  - "Agent Plugins 1.0"
+  - "Web UI"
+  - "memoria SQLite+FTS5"
+  - "5 arquiteturas"
+licenca: "MIT"
 regiao: [Global]
 ---
 - **[Agente] PicoClaw** — Assistente pessoal de IA ultra-leve, self-host,
-  escrito em Go.
-  **Camada:** agente pessoal multi-canal em hardware mínimo. Single
-  binary sem dependências: <10MB de RAM, boot <1s (até em CPU 0.6GHz
-  single-core), roda em Raspberry Pi Zero ($10), RISC-V, ARM64, x86_64,
-  Android (APK/Termux) ou Docker.
-  **O que faz:** 16+ canais de chat (Telegram, Discord, Slack, DingTalk,
-  Feishu, WeCom, LINE, QQ e mais); multi-LLM com troca por config
-  (OpenAI, Claude, DeepSeek, Gemini, Mistral, Doubao, Qwen, Kimi,
-  Ollama local, qualquer OpenAI-compat); memória de longo prazo;
-  agendamento/cron; web search; modo code assistant (completion,
-  debug, docs — código fica local). **Gateway mode:** vira backend de
-  IA via protocolo MCP e REST API — outros agents/tools podem
-  consumir.
-  **Quando usar:** cliente que quer agente pessoal 24/7 com privacidade
-  total em hardware barato (Pi/RISC-V/Android) — custo ~$10 de
-  hardware, dados 100% locais, sem nuvem. Canais asiáticos (QQ,
-  LINE, WeCom, DingTalk, Feishu) são cobertos nativamente.
-  **Quando evitar:** cliente que precisa de memória estruturada
-  (Second Brain), skill system rico, scheduler com autopilot ou 31+
-  tools internos — para isso existe Mercury Agent (mais pesado, 6
-  canais: Telegram/Discord/Slack/Signal/Web/CLI). Para orquestração
-  de coding agents, Multica; para automações de agents, OpenHands.
+  escrito em Go. Esta entry acompanha o **fork `afjcjsbx/picoclaw`** (v0.5.9,
+  dez/2026), que é o que roda hoje: repo próprio, com Web UI, plugins e A2A
+  que o upstream não tem.
+  **Camada:** agente pessoal multi-canal em hardware mínimo. Um binário
+  estático de 48,1 MiB (build macOS ARM64 padrão), boot < 1s até em core de
+  0,6 GHz, **10-20 MB de RAM** (RSS ocioso 37,9 MiB; footprint ~19 MiB),
+  em RISC-V, ARM, MIPS, x86-64 e LoongArch — placa de US$ 10 serve, Android
+  (APK/Termux) e Docker também.
+  **O que faz:** **19+ canais** (Telegram, Discord, Slack, WhatsApp, Matrix,
+  WeChat, QQ, LINE, WeCom, DingTalk, Feishu, VK, OneBot, MQTT, Delta Chat),
+  **30+ providers** com roteamento por regra (barato para pergunta simples),
+  **MCP nativo**, **Agent Plugins 1.0** (skill + MCP empacotados), **A2A 1.0**
+  (agente chama e é chamado por outro agente), visão para imagem/arquivo,
+  memória local **Seahorse** (SQLite + FTS5), skills do ClawHub, cron e web
+  search. **Gateway mode:** vira backend de IA via MCP/A2A/REST.
+  **Quando usar:** cliente que quer agente pessoal 24/7 com privacidade total
+  em hardware barato (Pi/RISC-V/Android) — dados 100% locais, sem nuvem, e
+  canais asiáticos (QQ, LINE, WeCom, DingTalk, Feishu) nativos.
+  **Quando evitar:** cliente que precisa de orquestração de coding agents com
+  PR/worktree (Multica, OpenHands) ou de TUI de coding full-screen — o core
+  não traz TUI. Para memória "Second Brain" consolidada com autopilot e 31+
+  tools prontos, Mercury Agent é o pacote mais completo.
   **PicoClaw vs Mercury (decisão rápida):**
-  - Hardware limitado (Pi/RISC-V/Android, <512MB RAM) ou canais
-    asiáticos (QQ/LINE/WeCom) → **PicoClaw** (Go, <10MB, 16+ canais,
-    gateway MCP/REST).
-  - Servidor normal + precisa de memória Second Brain, skill system,
-    autopilot, 31+ tools, 6 canais ocidentais → **Mercury** (Node,
-    mais pesado, sem MCP).
-  - Ambos são self-host e pagam só LLM API; PicoClaw é ~99% menor
-    e ~400x mais rápido no boot.
-  (Web: picoclaw.io. GitHub: github.com/sipeed/picoclaw. MIT-compatible.)
+  - Hardware limitado (Pi/RISC-V/Android, <512MB RAM), 19+ canais, MCP/A2A
+    → **PicoClaw** (Go, 10-20 MB, ~99% menor e ~400x mais rápido no boot).
+  - Servidor normal + Second Brain pronto, skill system, autopilot, 31+ tools
+    → **Mercury** (Node, mais pesado; 6 canais ocidentais, sem MCP).
+  - Ambos são self-host e pagam só LLM API.
+  (GitHub: github.com/afjcjsbx/picoclaw. Docs do fork:
+  afjcjsbx.github.io/picoclaw.)
 ---
 nome: heypi
 tag: [Agente]
